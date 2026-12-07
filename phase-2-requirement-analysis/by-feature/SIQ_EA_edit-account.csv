@@ -1,0 +1,12 @@
+SIQ ID,REQ,Question,Answer,Status,Tester name
+SIQ_EA_01,F55-F57,"What are default values or placeholders for the ""edit account"" form?",,Open,Yousef
+SIQ_EA_02,F55-F57,"Does ""account number"" field accept spaces?",,Open,Yousef
+SIQ_EA_03,F55-F57,"What data type does the ""account number"" accept? for example does it accept float numbers?",,Open,Yousef
+SIQ_EA_04,F55-F57,"What's the Accepted length for ""account number"" ?",,Open,Yousef
+SIQ_EA_05,F55-F57,"In F29: Does the ""account number"" have to associate with the manager logged in or with any valid manager on the system?",,Open,Yousef
+SIQ_EA_06,F55-F57,whats the expected result after pressing submit with valid form data?,,Open,Yousef
+SIQ_EA_07,"F28,F29","What type of erros appear when the form submission is invalid (field specific inline or generic popup or something else)?
+Does error appear instantly after input or after pressing ""submit"" button?  
+whats the error message text?  
+Are fields with issues or invalid inputs highlighted after a error or failed submission",,Open,Yousef
+SIQ_EA_08,F55-F57,"Whats the exact functionality of the ""reset"" button? Does it clear all fields or just reset to default values? Does it work on certain fields or all the form?",,Open,Yousef

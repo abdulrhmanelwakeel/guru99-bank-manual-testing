@@ -1,0 +1,172 @@
+TestCase ID,Test Cases Title / Objective,Env,Pre-condition,Steps,Test Data,Expected Results,Post Cond,TC Status,Attachment,Requirement ID,Type,Tester,Review Comments,,,,,,,,,,,,
+WDR_001,Verify Withdrawal is available only to the Manager role,"Windows 11, Chrome 27","open The Guru99 Bank application
+ Valid Manager A and Customer credentials. The module URL is known from an authorized Manager session.","1. Log in as Manager A and confirm Withdrawal is visible and opens.
+ 2. Check Account Number, Amount, Description, Submit and Reset are available.
+ 3. Log out and log in as a Customer.
+ 4. Check that Withdrawal is absent from the Customer menu.
+ 5. Try opening the Withdrawal URL directly as the Customer.",Role = Manager; Customer,Manager can open the form. Customer cannot see or access the module; no cash transaction can be initiated.,N/A,In Review,,"SRS Sec. 2, 3.1; SIQ_DW_01",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_002,Verify successful Withdrawal with the minimum amount (1) and correct transaction result,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000.","1. Open Withdrawal from the Manager home page.
+ 2. Enter Account Number, Amount and Description from Test Data.
+ 3. Click Submit.
+ 4. Inspect the success message and transaction details.
+ 5. Open Balance Enquiry and check the new balance immediately.
+ 6. Open Mini Statement and locate the transaction.
+ 7. Open Customized Statement with a date range including the transaction and a qualifying amount filter; locate the transaction.","Account Number = 123456
+ Amount = 1
+ Description = Cash 123","Transaction succeeds for amount 1. New balance = 4,999. Success result includes a transaction ID, correct account number, amount, transaction date/time and new balance. Balance Enquiry shows 4,999 immediately; both statements immediately show the matching transaction and new balance where specified by SIQ_DW_15. No additional identity verification or confirmation page is required.","Restore the test account balance and transaction history to the pre-test snapshot using the approved test-data reset, so the next test starts with the original account state.",In Review,,"SRS Sec. 2, 3.1; F13, F15, F14; SIQ_DW_07, SIQ_DW_11, SIQ_DW_12; SIQ_DW_14, SIQ_DW_15; SIQ_DW_04",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_003,Verify successful Withdrawal with the maximum amount (999999) and correct transaction result,"Windows 11, Chrome 27","Manager A is logged in. Account 123457 is Active (Current); its customer was created by Manager A. Opening balance = 1,000,000.","1. Open Withdrawal from the Manager home page.
+ 2. Enter Account Number, Amount and Description from Test Data.
+ 3. Click Submit.
+ 4. Inspect the success message and transaction details.
+ 5. Open Balance Enquiry and check the new balance immediately.
+ 6. Open Mini Statement and locate the transaction.
+ 7. Open Customized Statement with a date range including the transaction and a qualifying amount filter; locate the transaction.","Account Number = 123457
+ Amount = 999999
+ Description = Cash 123","Transaction succeeds for amount 999,999. New balance = 1. Success result includes a transaction ID, correct account number, amount, transaction date/time and new balance. Balance Enquiry shows 1 immediately; both statements immediately show the matching transaction and new balance where specified by SIQ_DW_15. No additional identity verification or confirmation page is required.","Restore the test account balance and transaction history to the pre-test snapshot using the approved test-data reset, so the next test starts with the original account state.",In Review,,"SRS Sec. 2, 3.1; F13, F15, F14; SIQ_DW_07, SIQ_DW_11; SIQ_DW_14, SIQ_DW_15",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_004,Verify Withdrawal accepts amounts immediately inside the minimum and maximum boundaries,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000.","1. Open Withdrawal from the Manager home page.
+ 2. Submit amount 2 using a suitable account balance.
+ 3. Repeat with amount 999998 using a controlled account with sufficient funds.
+ 4. Verify each transaction result and updated balance.",Amount = 2; 999998 (use accounts with sufficient available balances),Both amounts are accepted when the account has sufficient funds; each successful withdrawal is recorded once and the balance is updated correctly.,"Restore the test account balance and transaction history to the pre-test snapshot using the approved test-data reset, so the next test starts with the original account state.",In Review,,"SRS Sec. 2, 3.1; F13, F15, F14; SIQ_DW_07; SIQ_DW_15",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_006,Verify Withdrawal accepts an existing six-digit Account Number with leading zeros,"Windows 11, Chrome 27","Manager A is logged in. Account 001234 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000.","1. Open Withdrawal from the Manager home page.
+ 2. Enter Account Number, Amount and Description from Test Data.
+ 3. Click Submit.
+ 4. Inspect the success message and transaction details.
+ 5. Check Balance Enquiry and Mini Statement immediately; compare with the opening balance and transaction record.","Account Number = 001234
+ Amount = 100
+ Description = Cash 123","Transaction succeeds for amount 100. New balance = 4,900. Balance Enquiry and Mini Statement reflect exactly one transaction immediately.","Restore the test account balance and transaction history to the pre-test snapshot using the approved test-data reset, so the next test starts with the original account state.",In Review,,"SRS Sec. 2, 3.1; F13, F15, F14; SIQ_DW_05; SRS T104-T106; SIQ_DW_15",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_007,Verify Withdrawal treats amount 000100 as numeric 100,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000.","1. Open Withdrawal from the Manager home page.
+ 2. Enter Account Number, Amount and Description from Test Data.
+ 3. Click Submit.
+ 4. Inspect the success message and transaction details.
+ 5. Check Balance Enquiry and Mini Statement immediately; compare with the opening balance and transaction record.","Account Number = 123456
+ Amount = 000100
+ Description = Cash 123","Transaction succeeds for amount 100. New balance = 4,900. Balance Enquiry and Mini Statement reflect exactly one transaction immediately.","Restore the test account balance and transaction history to the pre-test snapshot using the approved test-data reset, so the next test starts with the original account state.",In Review,,"SRS Sec. 2, 3.1; F13, F15, F14; SIQ_DW_07; SIQ_DW_15",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_008,Verify Withdrawal accepts Description lengths at all valid boundaries,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000.","1. Open Withdrawal from the Manager home page.
+ 2. Enter a valid Account Number and an amount that can be withdrawn.
+ 3. Submit separately with Description lengths of 1, 2, 49 and 50 characters.
+ 4. Use a fresh controlled fixture for each successful transaction.","Description lengths = 1, 2, 49 and 50 characters; valid account and withdrawable amount",Each tested valid Description boundary is accepted and each successful withdrawal is recorded once.,"Restore the test account balance and transaction history to the pre-test snapshot using the approved test-data reset, so the next test starts with the original account state.",In Review,,"SRS Sec. 2, 3.1; F13, F15, F14; SIQ_DW_04; SRS T110; SIQ_DW_15",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_012,Verify Withdrawal rejects a blank Account Number,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is an Active reference account created for Manager A's customer; opening balance = 5,000. Authorized transaction evidence is available if required.","1. Open Withdrawal from the Manager home page.
+ 2. Enter Account Number, Amount and Description from Test Data.
+ 3. Move focus away from Account Number and observe its validation.
+ 4. Click Submit without correcting the invalid value.
+ 5. Verify the error remains and no success result appears.
+ 6. Verify no transaction is created for the invalid account input (using authorized transaction evidence if needed).","Account Number = [empty]
+ Amount = 100
+ Description = Cash 123",Generic red validation message under Account Number; field highlighted on blur and rechecked on Submit. No transaction is created.,N/A,In Review,,"SRS T104; SIQ_DW_09, SIQ_DW_20, SIQ_DW_21",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_013,Verify Withdrawal rejects Account Numbers outside the required six-digit length,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is an Active reference account created for Manager A's customer; opening balance = 5,000. Authorized transaction evidence is available if required.","1. Open Withdrawal.
+ 2. Submit a five-digit Account Number.
+ 3. Repeat with a seven-digit Account Number.",Account Number = 12345; 1234567,Both values are rejected; no withdrawal is processed and the account balance remains unchanged.,N/A,In Review,,"SIQ_DW_05; SIQ_DW_09, SIQ_DW_20, SIQ_DW_21",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_015,Verify Withdrawal rejects invalid characters and whitespace in Account Number,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is an Active reference account created for Manager A's customer; opening balance = 5,000. Authorized transaction evidence is available if required.","1. Open Withdrawal.
+ 2. Submit an Account Number containing letters.
+ 3. Repeat with special characters, an embedded space, a leading space and a trailing space.
+ 4. Correct the value to a valid six-digit Account Number and resubmit.",Invalid Account Number variants: 12A456; 12@456; 123 456; ' 123456'; '123456 '; valid correction = 123456,Every invalid variant is rejected without processing a transaction. The corrected valid account number is accepted.,"Restore the test account balance and transaction history to the pre-test snapshot using the approved test-data reset, so the next test starts with the original account state.",In Review,,"SRS T106; SIQ_DW_05; SIQ_DW_09, SIQ_DW_20, SIQ_DW_21; SIQ_DW_05",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_020,Verify Withdrawal rejects a blank amount,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000.","1. Open Withdrawal from the Manager home page.
+ 2. Enter Account Number, Amount and Description from Test Data.
+ 3. Move focus away from Amount and observe its validation.
+ 4. Click Submit without correcting the invalid value.
+ 5. Verify the error remains and no success result appears.
+ 6. Check Balance Enquiry and Mini Statement for the valid account.","Account Number = 123456
+ Amount = [empty]
+ Description = Cash 123","Generic red validation message under Amount; field highlighted on blur and rechecked on Submit. No transaction is created. Balance remains 5,000; no new matching statement entry.",N/A,In Review,,"SRS T107; SIQ_DW_09, SIQ_DW_20, SIQ_DW_21",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_021,"Verify Withdrawal rejects zero, negative and above-maximum amounts","Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000.","1. Open Withdrawal.
+ 2. Submit amount 0.
+ 3. Repeat with -1 and 1000000.","Amount = 0, -1, 1000000",All three amounts are rejected; no withdrawal is processed and the account balance is unchanged.,N/A,In Review,,"SIQ_DW_07; SIQ_DW_09, SIQ_DW_20, SIQ_DW_21",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_024,Verify Withdrawal rejects non-integer and incorrectly formatted amounts,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000.","1. Open Withdrawal.
+ 2. Submit each invalid amount separately: decimal, decimal-formatted whole number, alphabetic, comma-formatted, currency-prefixed and whitespace-containing values.","Amount variants = 10.5; 10.0; abc; 1,000; $100; 1 00",Each invalid amount is rejected and no withdrawal is processed.,N/A,In Review,,"SRS T109; SIQ_DW_06, SIQ_DW_23, SIQ_DW_24; SIQ_DW_09, SIQ_DW_20, SIQ_DW_21",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_030,Verify Withdrawal rejects Description values outside the allowed length,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000.","1. Open Withdrawal.
+ 2. Submit an empty Description.
+ 3. Repeat with a Description containing 51 characters.",Description = empty; 51 characters,Both values are rejected; no withdrawal is processed.,N/A,In Review,,"SRS T110; SIQ_DW_04; SIQ_DW_09, SIQ_DW_20, SIQ_DW_21",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_032,Verify Withdrawal rejects Description with leading whitespace or special characters,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000.","1. Open Withdrawal.
+ 2. Submit a Description beginning with a space.
+ 3. Repeat with special characters.",Description variants = ' Cash'; 'Cash@123',Both invalid Description values are rejected and no withdrawal is processed.,N/A,In Review,,"SIQ_DW_04; SIQ_DW_09, SIQ_DW_20, SIQ_DW_21",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_034,Verify Withdrawal rejects an account associated with another Manager,"Windows 11, Chrome 27","Manager A is logged in. Active account 234567 belongs to a customer created by Manager B; opening balance = 5,000.","1. Open Withdrawal from the Manager home page.
+ 2. Enter Account Number, Amount and Description from Test Data.
+ 3. Click Submit.
+ 4. Observe the business-error popup and verify that no success result is displayed.
+ 5. Use an authorized account owner/Manager to check Balance Enquiry and Mini Statement (or authorized evidence if account is inaccessible).","Account Number = 234567
+ Amount = 100
+ Description = Cash 123","Generic business-error popup. Transaction is rejected; no transaction is created. Account balance remains 5,000; no matching new statement entry.",N/A,In Review,,"SRS F15; SIQ_DW_02, SIQ_DW_03; SIQ_DW_20, SIQ_DW_21",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_035,Verify Withdrawal rejects a non-existent six-digit Account Number,"Windows 11, Chrome 27",Manager A is logged in. Confirm account 888888 has never existed. Authorized transaction evidence is available if UI cannot verify absence of a transaction.,"1. Open Withdrawal from the Manager home page.
+ 2. Enter Account Number, Amount and Description from Test Data.
+ 3. Click Submit.
+ 4. Observe the business-error popup and verify that no success result is displayed.
+ 5. Check authorized transaction evidence to confirm that no matching transaction was created.","Account Number = 888888
+ Amount = 100
+ Description = Cash 123",Generic business-error popup. Transaction is rejected; no transaction is created.,N/A,In Review,,"SRS F13; SIQ_DW_10; SIQ_DW_20, SIQ_DW_21",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_036,Verify Withdrawal rejects accounts belonging to deleted accounts or deleted customers,"Windows 11, Chrome 27",Manager A is logged in. Account 345678 was deleted; its customer still exists. Authorized transaction evidence is available if UI cannot verify absence of a transaction.,"1. Open Withdrawal.
+ 2. Submit an account that has been deleted.
+ 3. Repeat with an account belonging to a deleted customer.",Account state = deleted; customer state = deleted,Both account states are rejected; no withdrawal is processed.,N/A,In Review,,"SIQ_DW_10, SIQ_DW_11; SIQ_DW_20, SIQ_DW_21",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_038,Verify Withdrawal rejects an existing non-Active account,"Windows 11, Chrome 27","Manager A is logged in. Account 567890 exists, belongs to Manager A's customer, is non-Active (not deleted); opening balance = 5,000.","1. Open Withdrawal from the Manager home page.
+ 2. Enter Account Number, Amount and Description from Test Data.
+ 3. Click Submit.
+ 4. Observe the business-error popup and verify that no success result is displayed.
+ 5. Use an authorized account owner/Manager to check Balance Enquiry and Mini Statement (or authorized evidence if account is inaccessible).","Account Number = 567890
+ Amount = 100
+ Description = Cash 123","Generic business-error popup. Transaction is rejected; no transaction is created. Account balance remains 5,000; no matching new statement entry.",N/A,In Review,,"SIQ_DW_11; SIQ_DW_20, SIQ_DW_21",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_039,Verify Withdrawal accepts amount one unit below the available balance,"Windows 11, Chrome 27",Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 500.,"1. Open Withdrawal from the Manager home page.
+ 2. Enter Account Number, Amount and Description from Test Data.
+ 3. Click Submit.
+ 4. Inspect the success message and transaction details.
+ 5. Check Balance Enquiry and Mini Statement immediately; compare with the opening balance and transaction record.","Account Number = 123456
+ Amount = 499
+ Description = Cash 123",Transaction succeeds for amount 499. New balance = 1. Balance Enquiry and Mini Statement reflect exactly one transaction immediately.,"Restore the test account balance and transaction history to the pre-test snapshot using the approved test-data reset, so the next test starts with the original account state.",In Review,,"SRS Sec. 2, 3.1; F13, F15, F14; SRS F14; SIQ_DW_07; SIQ_DW_15",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_040,Verify Withdrawal accepts amount exactly equal to the available balance,"Windows 11, Chrome 27",Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 500.,"1. Open Withdrawal from the Manager home page.
+ 2. Enter Account Number, Amount and Description from Test Data.
+ 3. Click Submit.
+ 4. Inspect the success message and transaction details.
+ 5. Check Balance Enquiry and Mini Statement immediately; compare with the opening balance and transaction record.","Account Number = 123456
+ Amount = 500
+ Description = Cash 123",Transaction succeeds for amount 500. New balance = 0. Balance Enquiry and Mini Statement reflect exactly one transaction immediately.,"Restore the test account balance and transaction history to the pre-test snapshot using the approved test-data reset, so the next test starts with the original account state.",In Review,,"SRS Sec. 2, 3.1; F13, F15, F14; SRS F14; SIQ_DW_07; SIQ_DW_15",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_041,"Verify Withdrawal rejects amounts exceeding the available balance, including a zero-balance account","Windows 11, Chrome 27",Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 500.,"1. Use an account with a known positive balance and attempt to withdraw one unit above that balance.
+ 2. Use an account with zero balance and attempt to withdraw the minimum amount of 1.","Scenario A: amount = available balance + 1; Scenario B: available balance = 0, amount = 1",Both withdrawals are rejected as insufficient funds; neither creates a transaction or changes the account balance.,N/A,In Review,,"SRS F14; SIQ_DW_07; SIQ_DW_20, SIQ_DW_21",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_043,Verify Withdrawal shows all mandatory-field errors together on Submit,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000.","1. Open Withdrawal from the Manager home page.
+ 2. Leave all three fields empty.
+ 3. Click Submit.
+ 4. Inspect all three fields and check the account balance/statement.","Account Number = [empty]
+ Amount = [empty]
+ Description = [empty]","All three fields show generic red errors under each field and are highlighted simultaneously. No transaction is created; reference balance remains 5,000.",N/A,In Review,,"SRS T104, T107, T110; SIQ_DW_09, SIQ_DW_20, SIQ_DW_21",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_044,Verify Withdrawal Reset clears values and existing field errors,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000.","1. Open Withdrawal from the Manager home page.
+ 2. Enter Account Number, Amount and Description from Test Data.
+ 3. Tab out of the invalid amount field; confirm an error is visible.
+ 4. Click Reset.
+ 5. Inspect all fields and validation styling; check balance.","Account Number = 123456
+ Amount = 0
+ Description = Cash 123","All three field values, errors and highlights are cleared. No transaction is created; balance remains 5,000.",N/A,In Review,,SRS Sec. 3.1; SIQ_DW_08,Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_045,Verify refreshing the Withdrawal form before Submit clears entered values,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000.","1. Open Withdrawal from the Manager home page.
+ 2. Enter Account Number, Amount and Description from Test Data.
+ 3. Refresh the browser without clicking Submit.
+ 4. Inspect the form, then check balance and statement.","Account Number = 123456
+ Amount = 100
+ Description = Cash 123","A fresh empty form is displayed; balance remains 5,000 and no transaction is created.",N/A,In Review,,SIQ_DW_22,Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_046,Verify Withdrawal is not duplicated by repeated submission or refresh after success,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000.","1. Submit a valid Withdrawal by double-clicking Submit.
+ 2. Verify only one transaction is created.
+ 3. Refresh the page after the successful transaction.
+ 4. Verify the transaction is not submitted again.",Valid account and withdrawable amount; double-click Submit; refresh after success,Exactly one withdrawal transaction is recorded. Refreshing the completed result does not create a duplicate transaction.,"Restore the test account balance and transaction history to the pre-test snapshot using the approved test-data reset, so the next test starts with the original account state.",In Review,,SIQ_DW_17,Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_048,Verify unauthenticated users are redirected when accessing Withdrawal,"Windows 11, Chrome 27",No authenticated session; known module URL.,"1. Open the Withdrawal URL directly without logging in.
+ 2. Observe the resulting page.",Session = not logged in,User is redirected to Login; module cannot be used.,N/A,In Review,,SIQ_DW_13,Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_049,Verify an expired session prevents Withdrawal submission,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000. Session can be invalidated before Submit.","1. Open Withdrawal from the Manager home page.
+ 2. Enter Account Number, Amount and Description from Test Data.
+ 3. Expire the session before clicking Submit.
+ 4. Click Submit.
+ 5. Log in again and check Balance Enquiry and Mini Statement.","Account Number = 123456
+ Amount = 100
+ Description = Cash 123","Redirect to Login; no transaction created. Balance remains 5,000 and no matching entry exists.",Restore a valid Manager A session by logging in again. Confirm the interrupted/expired-session attempt left the account balance and transaction history unchanged.,In Review,,SIQ_DW_13,Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_050,Verify Withdrawal is rolled back when the transaction is interrupted before commit,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000. Controlled test environment can interrupt an in-flight request before commit.","1. Start a valid Withdrawal.
+ 2. Cause the session to expire before transaction commit and verify rollback.
+ 3. Repeat with a connection loss before transaction commit.",Interruption = session expiry before commit; connection loss before commit,"In both interruption scenarios, the transaction is rolled back, no partial withdrawal is recorded and the account balance remains unchanged.",Restore a valid Manager A session by logging in again. Confirm the interrupted/expired-session attempt left the account balance and transaction history unchanged.,In Review,,"SIQ_DW_19, SIQ_DW_13",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_052,Verify successful Withdrawal creates an audit record without sending notifications or receipts,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 5,000. 
+Authorized access to server audit log, customer test notification channels and print/email activity is available.","1. Open Withdrawal from the Manager home page.
+ 2. Enter Account Number, Amount and Description from Test Data.
+ 3. Click Submit and record the transaction ID and date/time.
+ 4. Inspect the authorized server audit log for the matching transaction.
+ 5. Check customer SMS/email test channels and receipt print/email activity for the transaction.","Account Number = 123456
+ Amount = 100
+ Description = Cash 123","Audit log records Manager A, transaction time, opening balance 5,000 and new balance 4,900. No SMS/email notification or printed/emailed receipt is generated.",Restore the test account balance and transaction history to the pre-test snapshot using the approved test-data reset. Keep the generated server-side audit record as required; do not remove it as ordinary transaction data.,In Review,,"SIQ_DW_14, SIQ_DW_16",Functional,Mohamed Gamal,,,,,,,,,,,,,
+WDR_053,Verify concurrent Withdrawals cannot overdraw the same account,"Windows 11, Chrome 27","Manager A is logged in. Account 123456 is Active (Saving); its customer was created by Manager A. Opening balance = 1,000. 
+Two authorized Manager A sessions and controlled simultaneous submission are available.","1. Open Withdrawal in both sessions.
+ 2. Enter the same test data in each session.
+ 3. Submit both requests concurrently.
+ 4. Record both outcomes and transaction IDs.
+ 5. Check Balance Enquiry and Mini Statement.","Account Number = 123456
+ Amount = 600
+ Description = Cash 123","Requests are processed one at a time. Exactly one succeeds, the other receives an insufficient-balance error; final balance = 400; one matching transaction exists.","Restore the test account balance and transaction history to the pre-test snapshot using the approved test-data reset, so the next test starts with the original account state.",In Review,,SRS F14; SIQ_DW_17,Functional,Mohamed Gamal,,,,,,,,,,,,,

@@ -1,0 +1,28 @@
+SIQ ID,REQ,Question,Answer,Status,Tester name
+SIQ_LOG_01,"T92
+T93","When it comes to formatting rules, should we add a ? hint icon with a tooltip?. Should we just put that guidance right in the placeholder text inside the field?",,Open,Amal
+SIQ_LOG_02,"T92
+T93",Login Test Approach: Should we test login by clicking the Login link and using existing database credentials. Should we first complete registration?,,Open,Amal
+SIQ_LOG_03,"T92
+T93",The Reset button behavior does it clear fields to strings so the placeholder reappears or does it set a specific default or placeholder value? I want to know how it acts. Does it leave the fields blank. Does it fill them with predefined values? I need to be sure about what happens when I press Reset.,,Open,Amal
+SIQ_LOG_04,"T92
+T93","If we are testing with existing database records, where can we locate or retrieve test credentials? This could be from seed data, a QA database environment or through an API or SQL query.",,Open,Amal
+SIQ_LOG_05,"T92
+T93","how short or long can it be? What kind of data is it exactly: a number, letters plus numbers or just text?",,Open,Amal
+SIQ_LOG_06,T92,"Data Type: What is the exact data type integer (INT), alphanumeric (Alpha + Int), or text?",,Open,Amal
+SIQ_LOG_07,T92,"Numeric Minimum (if Alphanumeric): If letters are allowed, what is the minimum number of integer digits required?",,Open,Amal
+SIQ_LOG_08,T92,"How does the system tell a customer apart from a manager using the User-ID? Is there a set prefix, like Man for manager and Cus for customer?. Is there a separate control or selector in the interface where you pick the role?",,Open,Amal
+SIQ_LOG_09,T92,Length Constraints. What are the minimum and maximum character lengths for Length Constraints?,,Open,Amal
+SIQ_LOG_10,T92,Sequential Patterns: Does it accept patterns like ABC12345 or should sequential and predictable patterns be disallowed?,,Open,Amal
+SIQ_LOG_11,T92,"Special Characters: Does it accept characters such as -, ^, #, $ or _? Yes, it accepts characters such as -, ^, #, $ or _.",,Open,Amal
+SIQ_LOG_12,T92,"If alphabetic characters are allowed, is the User-ID case-sensitive?",,Open,Amal
+SIQ_LOG_13,T92,"Validation Timing and UI Feedback: When a pattern fails, should an error message appear immediately. Should the input border turn red immediately? Should this happen on each input or on blur or only after the user submits the form?",,Open,Amal
+SIQ_LOG_14,T92,"When an error is displayed, what is the exact error message text?",,Open,Amal
+SIQ_LOG_15,T93,Should the password be case-sensitive (uppercase and lowercase)?,,Open,Amal
+SIQ_LOG_16,T93,Special Characters: Should it allow special characters such as # ~ $ & * - _ ^ @ ! ? > < + =?,,Open,Amal
+SIQ_LOG_17,T93,"Masking: Should the password input be masked (e.g., bullets/asterisks), with or without a show/hide toggle?",,Open,Amal
+SIQ_LOG_18,T93,Is pasting from the clipboard allowed in the password field?,,Open,Amal
+SIQ_LOG_19,T93; SIQ_CP_07,"What are the minimum and maximum lengths of the Login password? Are they the same as in Change Password (8 to 20 characters, SIQ_CP_07)?",,Open,Amal
+SIQ_LOG_20,SRS 2 – Login; Banking_Mockups.pdf p.1; SIQ_CP_13,"Is there a ""Forgot Password"" button or link on the Login page? (SIQ_CP_13 says there is no forgot-password option and the user must contact the bank.)",,Open,Amal
+SIQ_LOG_21,SRS 2 – Login; Banking_Mockups.pdf p.1,"Which page opens after a successful login: the Manager or Customer home page shown in the mockups, or another page (e.g. a profile page)? Is it the same for both roles?",,Open,Amal
+SIQ_LOG_22,"T92, T93; SIQ_CP_21, SIQ_CP_22","How many failed login attempts are allowed before the account is locked? How long is the lockout, does it increase after further failed attempts, and is there a permanent lockout after a certain number of attempts? During the lockout, is the LOGIN button disabled? (For Change Password, SIQ_CP_21/22 lock the account for 30 minutes after 3 wrong attempts.)",,Open,Amal

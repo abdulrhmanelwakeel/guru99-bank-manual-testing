@@ -1,0 +1,280 @@
+SIQ ID,REQ,Question,Answer,Status,Tester name
+SIQ_GEN_01,"FT, DEP, WD – Amount fields","What are the validation rules for amount fields? Are decimals, zero, negative values, and maximum amounts allowed?",,Open,Abdulrhman
+SIQ_GEN_02,T91 vs. SRS 3.1,"T91 validates the Description field, but Description is not listed in SRS 3.1. Does the Fund Transfer form actually contain a Description field?",,Open,Abdulrhman
+SIQ_GEN_03,F9–F12,"For Customer Fund Transfer, is the payer/source account number entered manually by the customer or pre-selected by the system?",,Open,Abdulrhman
+SIQ_GEN_04,SRS 2.0,"it mentioned logout feature, but it is missed from the mockup and requirments",,Open,Amal
+SIQ_GEN_05,general,Does Reset clear all  fields and any displayed error messages? Does it ask for confirmation?,,Open,Mariam
+SIQ_GEN_06,general,Are there any restrictions on managers' permissions when accessing customers account ?,,Open,Roaa
+SIQ_GEN_07,Banking_Mockups.pdf pp.1–4; SRS 3.1; SIQ_FT_01,"The mockups show only Login, the Manager and Customer home pages, New Customer, New Account, Mini Statement and Customized Statement. There are no mockups for Edit Customer, Delete Customer, Edit Account, Delete Account, Deposit, Withdrawal, Fund Transfer, Change Password and Balance Enquiry. Is the SRS 3.1 field list (labels and order) the reference for these pages, as answered for Fund Transfer in SIQ_FT_01?",,Open,Abdulrhman
+SIQ_GEN_08,"SIQ_DW_21, SIQ_EC_10 vs SIQ_DA_04, SIQ_EA_07","Business errors (account or customer does not exist, or is not associated with the Manager) are answered differently: SIQ_DW_21 and SIQ_EC_10 say a popup alert, while SIQ_DA_04 and SIQ_EA_07 say inline text under the field. Is the display style different per page, or should all pages use one style? If one, which?",,Open,Abdulrhman
+SIQ_FT_01,"Banking_Mockups.pdf, pages 1–4; SRS 3.1","The Manager and Customer home-page menus both contain Fund Transfer, but the provided mockups do not show a Fund Transfer form. Can the official Fund Transfer screen mockup be provided?",,Open,Abdulrhman
+SIQ_FT_02,F5–F12; SRS 2 – Fund Transfer,"What is the expected successful transfer behavior? Should the system deduct the amount from the source account, credit the destination account, and display a success confirmation",,Open,Abdulrhman
+SIQ_FT_03,"SRS 2 – Fund Transfer; F5, F8","For the Manager, is the destination account allowed to belong to any customer, or must it also be associated with the logged-in Manager?",,Open,Abdulrhman
+SIQ_FT_04,"F9, F12; T82–T84","For the Customer, what should happen if the entered payer/source account number does not exist in the database? Should the system display an invalid account error, an ownership error, or another message?",,Open,Abdulrhman
+SIQ_FT_05,SRS 2 – New Account; F12,"The SRS allows Saving accounts to exist in joint names. If a Customer is one of the joint account holders, is that account considered their own account and eligible as a Fund Transfer source?",,Open,Abdulrhman
+SIQ_FT_06,T82–T87; SRS 3.1 – Fund Transfer,"What are the expected account-number format and length rules? T82–T87 specify mandatory fields and reject characters and special characters, but do not specify minimum or maximum account-number length.",,Open,Abdulrhman
+SIQ_FT_07,SRS 3.1 – Fund Transfer; Banking_Mockups.pdf,"What is the expected behavior of the Reset button on the Fund Transfer form? Should it clear all entered values, including payer account, payee account, amount, and Description?",,Open,Abdulrhman
+SIQ_FT_08,SRS – Fund Transfer; F8,"Section 2 states that a Manager can transfer funds from any source bank account, while F8 requires an error if the source account is not associated with the logged-in Manager. Which requirement should take precedence?",,Open,Abdulrhman
+SIQ_FT_09,F5–F12; Mini Statement; Customized Statement,"After a successful transfer, should the transaction appear in the transaction histories of both the source and destination accounts?",,Open,Abdulrhman
+SIQ_FT_10,F5–F12;,Updated account balances and transaction history appearing immediately after refreshing the page,,Open,Abdulrhman
+SIQ_FT_11,F5–F12; T82–T91,Clicking Submit multiple times during a Fund Transfer and preventing duplicate transactions.,,Open,Abdulrhman
+SIQ_FT_12,SRS 2 – New Account; F5–F12,"Are transfers permitted between all combinations of Saving and Current accounts, or are there restrictions on the source and destination account types?",,Open,Abdulrhman
+SIQ_FT_13,SIQ_FT_05; SRS 2 – New Account; SRS 3.1 – New Account,"SIQ_FT_05 confirms that a joint account counts as the customer's own account, but the New Account form has only one Customer ID field. How is a joint Saving account created, and how is the second account holder linked to it?",,Open,Abdulrhman
+SIQ_FT_14,T91; SIQ_GEN_02; SIQ_DW_04,"Apart from being mandatory (T91), what are the rules for the Description field on the Fund Transfer form (length, allowed characters, leading space)? Are they the same as Deposit/Withdrawal: 1 to 50 characters, letters, digits and spaces, no special characters, no leading space (SIQ_DW_04)?",,Open,Abdulrhman
+SIQ_CS_01,T33–T35,What is Max and Min length of account no?,,Open,Habiba
+SIQ_CS_02,"F39, F41",What message is displayed when an incorrect account number is entered?Is the same error message displayed for both the Customer and the Manager?,,Open,Habiba
+SIQ_CS_03,Banking_Mockups.pdf – Page 4,What is the symbol displayed in the Account Number field?,,Open,Habiba
+SIQ_CS_04,"Banking_Mockups.pdf – Page 4 , s3.1","Can a Customer pick from their own accounts (dropdown), or must they type the number in Account Number field?",,Open,Habiba
+SIQ_CS_05,T33–T41,"Are the Account Number, Amount Lower limit , Number of Transaction fields restricted to English digits, or do they also accept Arabic digits?",,Open,Habiba
+SIQ_CS_06,"F40, F42",What is the exact error message displayed when the From Date is later than the To Date?Is the same error message displayed for both the Customer and the Manager?,,Open,Habiba
+SIQ_CS_07,s3.1,Are the From Date and To Date fields mandatory?,,Open,Habiba
+SIQ_CS_08,"Banking_Mockups.pdf – Page 4 , s3.1","How are invalid dates handled (02/30/2024, 13/45/2024, year 0001 or 9999)?",,Open,Habiba
+SIQ_CS_09,"Banking_Mockups.pdf – Page 4 , s3.1",Is the date range inclusive on both ends?,,Open,Habiba
+SIQ_CS_10,"F40, F42 , S3.1","If the user enters a From Date and leaves the To Date field empty, will the system display all transactions from the specified date up to the current date?",,Open,Habiba
+SIQ_CS_11,"F40, F42 , S3.1","If the user enters a To Date and leaves the From Date field empty, will the system display all transactions from the earliest available transaction date up to the specified date?",,Open,Habiba
+SIQ_CS_12,"SRS 3.1; F39, F41","If the user enters a From Date that is earlier than the account opening date, should the system display an error message or an empty transaction history?",,Open,Habiba
+SIQ_CS_13,"F40, F42","If the From Date and To Date are the same, should the system display the transactions for that specific date or show an error message and what is the error message?",,Open,Habiba
+SIQ_CS_14,SRS 3.1,"Is the value entered in the Amount Lower Limit field inclusive or exclusive? In other words, is it considered a valid boundary value?",,Open,Habiba
+SIQ_CS_15,T37,What error message is displayed if the user leaves the Amount Lower Limit field empty?,,Open,Habiba
+SIQ_CS_16,SRS §3.1; T36–T38,"Is there a minimum value allowed in the Amount Lower Limit field? For example, should the system prevent users from entering a value less than 5 for example?",,Open,Habiba
+SIQ_CS_17,T36–T38,"If the user enters invalid characters (such as letters) in the Amount Lower Limit field, what error message should be displayed?",,Open,Habiba
+SIQ_CS_18,"T36, T38","Does the Amount Lower Limit field accept decimal numbers? If yes, does it allow the decimal point (.)?",,Open,Habiba
+SIQ_CS_19,SRS 3.1; T36–T38,"If the user enters 0 in the Amount Lower Limit field, should the system accept it and display all transactions with amounts greater than 0?",,Open,Habiba
+SIQ_CS_20,SRS 3.1; T39–T41,"What does Number of Transaction mean? Is it the maximum number of rows displayed, the most recent N, or an exact count? What happens if N is larger than the matching transactions?",,Open,Habiba
+SIQ_CS_21,SRS 3.1; T39–T41,"Does the Number of Transactions field accept 0? If not, what error message should be displayed?",,Open,Habiba
+SIQ_CS_22,T40,What error message is displayed if the user leaves the Number of Transactions field empty?,,Open,Habiba
+SIQ_CS_23,"T39, T41","If the user enters letters or invalid characters in the Number of Transactions field, what error message should be displayed?",,Open,Habiba
+SIQ_CS_24,"T33, T37, T40","If the user leaves multiple mandatory fields empty, will the system display a separate error message for each field or a single error message for all fields?",,Open,Habiba
+SIQ_CS_25,"SRS 3.1; Banking_Mockups.pdf – Page 4; T33, T37, T40","What should be displayed after the user clicks the Submit button?does the result page show: columns (ID, date, type, amount, description)? and which order?",,Open,Habiba
+SIQ_CS_26,"T34, T35, T36, T38, T39, T41","Are leading or trailing spaces and leading zeros allowed in Account Number, Number of Transaction, Amount Lower Limit ?",,Open,Habiba
+SIQ_CS_28,,What happens when no transaction matches the filters,,Open,Habiba
+SIQ_CS_29,,What happens for an account with no transactions beyond its initial deposit?,,Open,Habiba
+SIQ_CS_30,SRS 3.1; Banking_Mockups.pdf – Page 4,"what Reset button does? is it clear (fields, error messages, date pickers)?",,Open,Habiba
+SIQ_CS_27,SIQ_CS_12 vs SIQ_CS_28; F39–F42,"SIQ_CS_12 says that when there are no transactions in the range an empty result is shown with no error, but SIQ_CS_28 says that when no transaction matches the filters a generic error message is displayed. Which is correct when no transaction matches: an empty result or a generic error message?",,Open,Habiba
+SIQ_DW_01,"Sec. 2 (Modules table); F16-F18, F21-F22","Sec. 2 in the Req lists Deposit and Withdrawal as Manager-only modules, but Section 3.3 defines Customer rules for both.
+ Can customers deposit or withdraw? If yes, through which channel?",,Open,Mohamed Gamal
+SIQ_DW_02,"Sec. 2 (Module description); F15, F20","The module description says a manager can deposit into and withdraw from ""any account"", but F15 and F20 say an error is shown if the account is not associated with the manager.
+ Which statement is correct?",,Open,Mohamed Gamal
+SIQ_DW_03,"F15, F20","How is ""associated with the manager"" defined? Is it by branch, by region, or by the customers he created?",,Open,Mohamed Gamal
+SIQ_DW_04,"T54, T110; Sec. 3.1 (Deposit, Withdraw)","Description is mandatory. What are its minimum and maximum length, and which characters are allowed?",,Open,Mohamed Gamal
+SIQ_DW_05,"T48-T50, T104-T106","What is the Account Number format (length, numeric only, fixed or variable)? Does ""characters"" mean alphabets only? What happens with spaces or leading zeros?",,Open,Mohamed Gamal
+SIQ_DW_06,"T51-T53, T107-T109","Special characters are not allowed in Amount, which would block the decimal point. Are decimals allowed, and with how many decimal places?",,Open,Mohamed Gamal
+SIQ_DW_07,"Sec. 3.1 (Amount fields); T51, T107","What are the minimum and maximum amounts per transaction in Deposit and in Withdraw? How should zero, negative, very large, and leading-zero values (e.g. 000100) be handled?",,Open,Mohamed Gamal
+SIQ_DW_08,"Sec. 3.1 (Reset button, Deposit and Withdraw)","After the user clicks Reset on the Deposit and Withdraw pages, what should be cleared: only the entered values, or also the error messages?",,Open,Mohamed Gamal
+SIQ_DW_09,"Sec. 3.2 (T48-T54, T104-T110)","When should field validation messages (blank, special characters, letters not allowed) appear? Only after clicking Submit, or immediately when the user types or leaves a field?",,Open,Mohamed Gamal
+SIQ_DW_10,"F13, F16, F19, F21","Invalid account number is not defined. Does it mean wrong format, non-existent, or closed? Should the system show a different message for each case?",,Open,Mohamed Gamal
+SIQ_DW_11,Sec. 3.3 (F13-F22),"Which account states accept deposits and withdrawals (active, dormant, blocked, frozen, closed)? Are Saving and Current accounts treated the same? Section 3.3 (Delete Customer)
+ mentions ""active"" accounts, but the states are never defined.",,Open,Mohamed Gamal
+SIQ_DW_12,Sec. 2 (Withdrawal module),Is customer identity verification or an authorization step required before a manager withdraws cash? Is a confirmation page needed before executing a withdrawal?,,Open,Mohamed Gamal
+SIQ_DW_13,F19-F22,"The rules cover only ""invalid"" and ""not associated"" accounts. What happens if the account exists but belongs to a deleted customer, or if the user is not logged in or the session has expired?",,Open,Mohamed Gamal
+SIQ_DW_14,"Sec. 2 (Deposit, Withdrawal); Sec. 3.1","On success, what does the system show: message text, transaction ID, date and time, new balance? Is a receipt printed or emailed?",,Open,Mohamed Gamal
+SIQ_DW_15,"Sec. 2 (Deposit, Withdrawal); 
+Balance Enquiry and Statement modules","After a successful Deposit or Withdrawal, is the account balance updated immediately (real-time), or does it take time (e.g. end-of-day batch)? If there is a delay, how long,
+ and what balance does the user see in the meantime in Balance Enquiry, Mini Statement, and Customized Statement?",,Open,Mohamed Gamal
+SIQ_DW_16,"Sec. 2 (Deposit, Withdrawal)","Are SMS or email notifications sent to the customer after a deposit or withdrawal? Is an audit log kept (who, when, IP, balance before and after)?",,Open,Mohamed Gamal
+SIQ_DW_17,"Sec. 1.2; Sec. 3.3 (Deposit, Withdrawal)","What happens if two withdrawals hit the same account at the same time, or if the user double-clicks Submit? Is a duplicate transaction prevented?",,Open,Mohamed Gamal
+SIQ_DW_18,"Sec. 3.3 (Deposit, Withdrawal)","If the user refreshes the page after clicking Submit, is the transaction executed again or blocked?",,Open,Mohamed Gamal
+SIQ_DW_19,"Sec. 3.3 (Deposit, Withdrawal)","What happens if the session times out or the connection drops in the middle of a transaction? Is the transaction rolled back, and how does the user know the outcome?",,Open,Mohamed Gamal
+SIQ_DW_20,"T48-T54, T104-T110, F13-F22","What is the exact wording of each error message on the Deposit and Withdraw pages, 
+and if a form has more than one error, should all errors be shown together or only the first one?",,Open,Mohamed Gamal
+SIQ_DW_21,"T48-T54, T104-T110, F13-F22","How should error messages be displayed on the Deposit and Withdraw pages: as a pop-up alert, as text under the field, or by highlighting the field? Is the display style the same for all errors?",,Open,Mohamed Gamal
+SIQ_DW_22,"Sec. 3.1 (Deposit, Withdraw)","If the page is refreshed before clicking Submit, are the entered values cleared or kept?",,Open,Mohamed Gamal
+SIQ_DW_23,"T51-T53, T107-T109","Are decimal numbers allowed in the Amount field? If yes, how many digits are allowed after the decimal point?",,Open,Mohamed Gamal
+SIQ_DW_24,"T51-T53, T107-T109","If the user enters more digits after the decimal point than allowed, what should happen: show an error, round the value, or cut the extra digits?",,Open,Mohamed Gamal
+SIQ_NA_01,T1-T3.1,"What are default values or placeholders for the ""add new account"" form?",,Open,Yousef
+SIQ_NA_02,T1-T3.1,"What's the Accepted length for ""customer ID"" ?",,Open,Yousef
+SIQ_NA_03,T1-T3.1,"Can ""customer ID"" contain sapces in the middle or not? If yes how many spaces does it accept?",,Open,Yousef
+SIQ_NA_04,F31,"What data type does the ""Initial deposit"" accept? for example does it accept float numbers?",,Open,Yousef
+SIQ_NA_05,F31,"Whats the range of accepted values for ""Initial deposit"" field?",,Open,Yousef
+SIQ_NA_06,F31,"Can ""Initial deposit"" field start with or contain spaces?",,Open,Yousef
+SIQ_NA_07,T1-T3.1,"Whats the exact functionality of the ""reset"" button? Does it clear all fields or just reset to default values? Does it work on certain fields or all the form?",,Open,Yousef
+SIQ_NA_08,T1-T3.1,whats the expected result after pressing submit with valid form data?,,Open,Yousef
+SIQ_NA_09,F30-32,"What type of erros appear when the form submission is invalid (field specific inline or generic popup or something else)?
+Does error appear instantly after input or after pressing ""submit"" button?  
+whats the error message text?  
+Are fields with issues or invalid inputs highlighted after a error or failed submission",,Open,Yousef
+SIQ_EA_01,F55-F57,"What are default values or placeholders for the ""edit account"" form?",,Open,Yousef
+SIQ_EA_02,F55-F57,"Does ""account number"" field accept spaces?",,Open,Yousef
+SIQ_EA_03,F55-F57,"What data type does the ""account number"" accept? for example does it accept float numbers?",,Open,Yousef
+SIQ_EA_04,F55-F57,"What's the Accepted length for ""account number"" ?",,Open,Yousef
+SIQ_EA_05,F55-F57,"In F29: Does the ""account number"" have to associate with the manager logged in or with any valid manager on the system?",,Open,Yousef
+SIQ_EA_06,F55-F57,whats the expected result after pressing submit with valid form data?,,Open,Yousef
+SIQ_EA_07,"F28,F29","What type of erros appear when the form submission is invalid (field specific inline or generic popup or something else)?
+Does error appear instantly after input or after pressing ""submit"" button?  
+whats the error message text?  
+Are fields with issues or invalid inputs highlighted after a error or failed submission",,Open,Yousef
+SIQ_EA_08,F55-F57,"Whats the exact functionality of the ""reset"" button? Does it clear all fields or just reset to default values? Does it work on certain fields or all the form?",,Open,Yousef
+SIQ_DA_01,F42-F44,"What are default values or placeholders for the ""delete account"" form?",,Open,Yousef
+SIQ_DA_02,F42-F44,"What data type does the ""account number"" accept? for example does it accept float numbers?",,Open,Yousef
+SIQ_DA_03,F42-F44,whats the expected result after pressing submit with valid form data?,,Open,Yousef
+SIQ_DA_04,"F26,F27","What type of erros appear when the form submission is invalid (field specific inline or generic popup or something else)?
+Does error appear instantly after input or after pressing ""submit"" button?  
+whats the error message text?  
+Are fields with issues or invalid inputs highlighted after a error or failed submission",,Open,Yousef
+SIQ_DA_05,F42-F44,"Whats the exact functionality of the ""reset"" button? Does it clear all fields or just reset to default values? Does it work on certain fields or all the form?",,Open,Yousef
+SIQ_NC_01,SRS 3.1,Is the Gender field mandatory?,,Open,Esraa
+SIQ_NC_02,Banking_Mockups.pdf – Page 2,What are the allowed values for the Gender field?,,Open,Esraa
+SIQ_NC_03,SRS 3.1,Is the Date of Birth field mandatory?,,Open,Esraa
+SIQ_NC_04,SRS 3.1,Can the Date of Birth be a future date?,,Open,Esraa
+SIQ_NC_05,SRS 3.1,Is there a minimum or maximum allowed age for a customer?,,Open,Esraa
+SIQ_NC_06,Banking_Mockups.pdf – Page 2,What date format should be accepted in the Date of Birth field?,,Open,Esraa
+SIQ_NC_07,T10 (Related),"Can the Address field contain numbers, such as building and apartment numbers?",,Open,Esraa
+SIQ_NC_08,T7 (Related),Are spaces allowed between words in the Customer Name field?,,Open,Esraa
+SIQ_NC_09,N/A – Not specified,Is there a maximum length for the Customer Name field?,,Open,Esraa
+SIQ_NC_10,N/A – Not specified,Is there a maximum length for the Address field?,,Open,Esraa
+SIQ_NC_11,N/A – Not specified,Is there a maximum length for the City field?,,Open,Esraa
+SIQ_NC_12,N/A – Not specified,Is there a maximum length for the State field?,,Open,Esraa
+SIQ_NC_13,N/A – Not specified,What is the minimum and maximum allowed length for the Telephone Number?,,Open,Esraa
+SIQ_NC_14,"T24, T25 (Related) Mockups Page 2",Can the Telephone Number include a country code?,,Open,Esraa
+SIQ_NC_15,N/A – Not specified,Can multiple customers have the same Telephone Number?,,Open,Esraa
+SIQ_NC_16,F33,Should Email ID uniqueness be checked across all customers or only customers belonging to the same Manager?,,Open,Esraa
+SIQ_NC_17,F33 (Related),Is Email ID comparison case-sensitive?,,Open,Esraa
+SIQ_NC_18,T28 (Related),Is there a maximum length for the Email ID field?,,Open,Esraa
+SIQ_NC_19,"T6, T8, T12, T16, T19, T23, T27",What should happen if a field contains only spaces?,,Open,Esraa
+SIQ_NC_20,T15,What error message is displayed if the State field contains numbers?,,Open,Habiba
+SIQ_NC_21,T16,What error message is displayed if the State field is left empty?,,Open,Habiba
+SIQ_NC_22,T17.1,What error message is displayed if the first character in the State field is a space?,,Open,Habiba
+SIQ_NC_23,"T15, T17","Does the State field accept English characters only, or does it support other languages as well? If so, which languages are supported?",,Open,Habiba
+SIQ_NC_24,T18,What error message is displayed if the PIN field contains letters?,,Open,Habiba
+SIQ_NC_25,T19,What error message is displayed if the PIN field is left empty?,,Open,Habiba
+SIQ_NC_26,T20,What error message is displayed if the PIN field contains special characters?,,Open,Habiba
+SIQ_NC_27,T21,What error message is displayed if the PIN contains fewer or more than 6 digits?,,Open,Habiba
+SIQ_NC_28,T22,What error message is displayed if the first character in the PIN field is a space?,,Open,Habiba
+SIQ_NC_29,"T18, T21","Does the PIN field accept just Arabic digits only, or does it support non-Arabic digits too?",,Open,Habiba
+SIQ_NC_30,T23,What error message is displayed if the Telephone Number field is left empty?,,Open,Habiba
+SIQ_NC_31,T24,What error message is displayed if the Telephone Number field contains special characters?,,Open,Habiba
+SIQ_NC_32,T25,What error message is displayed if the Telephone Number field contains letters?,,Open,Habiba
+SIQ_NC_33,T26,What error message is displayed if the first character in the Telephone Number field is a space?,,Open,Habiba
+SIQ_NC_34,T25,"Does the Telephone Number field accept just English digits only, or does it support Arabic digits too?",,Open,Habiba
+SIQ_NC_35,T28,"Does the Email field validate the email address format (e.g., requiring a valid format such as user@example.com)?",,Open,Habiba
+SIQ_NC_36,T27,What error message is displayed if the Email field is left empty?,,Open,Habiba
+SIQ_NC_37,T28,What error message is displayed if an invalid email address is entered?,,Open,Habiba
+SIQ_NC_38,SRS 3.1 – New Customer,"What should happen after the user clicks the Submit button? Is a success message displayed? If yes, what is the exact message?",,Open,Habiba
+SIQ_NC_39,N/A – Not specified,"After successfully adding a new customer, are all input fields cleared automatically, or does the entered data remain displayed?",,Open,Habiba
+SIQ_NC_40,SRS 3.1 – New Customer; Mockups Page 2,What is the expected behavior of the Reset button? Does it clear all the data entered in the fields and restore them to their default state?,,Open,Habiba
+SIQ_NC_41,T29,What error message is displayed if the first character in the Email field is a space?,,Open,Habiba
+SIQ_NC_42,SRS 3.1 – New Customer,What confirmation message should be displayed after successfully creating a customer?,,Open,Esraa
+SIQ_NC_43,"T6, T8, T12, T16, T19, T23, T27","Is Submit disabled until required fields are filled, or does it validate on click?",,Open,Esraa
+SIQ_NC_44,N/A – Not specified,Is the error message is highlighted message below the field or is it a popup message appear?,,Open,Esraa
+SIQ_NC_45,T21 (Related),Can the PIN start with zero?,,Open,Esraa
+SIQ_NC_46,"T7, T9, T14, T17.1, T22, T26, T29 (Related)",Is a trailing space rejected or trimmed automatically in all fields?,,Open,Esraa
+SIQ_EC_01,UI Spec,"After submitting a valid customer ID, Does the second screen have a prefilled data of the customer?",,Open,Muhammed
+SIQ_EC_02,"F34, F35","What is the exact message for successful edit? And what are the messages for duplicated email, invalid ID?",,Open,Muhammed
+SIQ_EC_03,"T61-T63, T64-T67, T68-T70.1, T75-T78","What are the min and max lengths for Address, City, State and Telephone Number?",,Open,Muhammed
+SIQ_EC_04,T60,"T60 forbids characters, so is it numeric only? What is the minimum and maximum length?",,Open,Muhammed
+SIQ_EC_05,T75-T78,"If a Country Code is supported, is it a dropdown list or a free-text field?",,Open,Muhammed
+SIQ_EC_06,"T62, T67, T70.1","Are spaces in the middle in case of address, city, state allowed?",,Open,Muhammed
+SIQ_EC_07,T60.1,Does the customer ID have spaces in it's field or is it allowable to insert spaces in the customer ID field?,,Open,Muhammed
+SIQ_EC_08,T58-T60.1,What is the min and max length for the customer ID?,,Open,Muhammed
+SIQ_EC_09,T58,is the submit button clickable without entering the customer ID field?,,Open,Muhammed
+SIQ_EC_10,T58-T81,"Is it highlighted error or a popup message appear on entering invalid input data in address, city, state, PIN, Telephone number or Email?",,Open,Muhammed
+SIQ_EC_11,General,Are any of the input fields case-sensitive?,,Open,Muhammed
+SIQ_EC_12,T73,Is it allowable to insert more than 6 Digits in the PIN field?,,Open,Muhammed
+SIQ_EC_13,T73,"If there's a highlighted error on PIN field, Is the error appears before clicking on submit until the PIN digits are completed?",,Open,Muhammed
+SIQ_EC_14,"T60.1, T62, T67, T70.1, T74, T78, T81",Is a trailing space rejected or trimmed automatically in all fields?,,Open,Muhammed
+SIQ_EC_15,"T73, T74",Can the PIN start with zero?,,Open,Muhammed
+SIQ_EC_16,T76,"Are + and country codes allowed in Telephone Number, given T76 forbids special characters?",,Open,Muhammed
+SIQ_EC_17,General,Are non-English characters accepted in text fields?,,Open,Muhammed
+SIQ_EC_18,General,"If the page is refreshed, Does it clear the fields or keep it restored?",,Open,Muhammed
+SIQ_EC_19,"T58, T61, T65, T69, T71 (Blank), T75, T79","Is Submit disabled until required fields are filled, or does it validate on click?",,Open,Muhammed
+SIQ_EC_20,UI Spec,What does Reset do? clear the fields or restore the original values?,,Open,Muhammed
+SIQ_EC_21,F34,Is the duplicate-email check case insensitive?,,Open,Muhammed
+SIQ_EC_22,T80,"What is the exact valid format of an Email ID, and its maximum length?",,Open,Muhammed
+SIQ_EC_23,F34,"If I edit a customer and keep their current email unchanged, should the system accept it without showing the duplicate error?",,Open,Muhammed
+SIQ_EC_24,No req,"Are Customer Name, Gender and Date of Birth editable or read-only on the second screen? If read-only, are they displayed as disabled fields?",,Open,Muhammed
+SIQ_EC_25,No req,"If editable, what is the validation rules for Customer Name?",,Open,Muhammed
+SIQ_EC_26,No req,Is Gender selected from a dropdown or radio buttons?,,Open,Muhammed
+SIQ_EC_27,No req,"Is Date of Birth selected from a calendar picker or typed manually? If typed, what is the required format?",,Open,Muhammed
+SIQ_EC_28,No req,What are the minimum and maximum allowed values for Date of Birth?,,Open,Muhammed
+SIQ_EC_29,No req,"Is Date of Birth required, or can it be blank? Is the same true for Gender and Customer Name?",,Open,Muhammed
+SIQ_EC_30,No req,"f Date of Birth is invalid, what is the error message?",,Open,Muhammed
+SIQ_MS_01,N/A – Not specified,Which details should be displayed for each transaction ?,,Open,Roaa
+SIQ_MS_02,N/A – Not specified,Should transactions be displayed from newest to oldest or from oldest to newest?,,Open,Roaa
+SIQ_MS_03,N/A – Not specified,What happens if the  account has less than 5 transactions?,,Open,Roaa
+SIQ_MS_04,F44,What happens if the account has no transactions?,,Open,Roaa
+SIQ_MS_05,N/A – Not specified,Should the Mini Statement display the account balance?,,Open,Roaa
+SIQ_MS_06,N/A – Not specified,Should transactions be displayed in the same page or in new page?,,Open,Roaa
+SIQ_MS_07,N/A – Not specified,What is the valid account number length?,,Open,Roaa
+SIQ_MS_08,"F43 ,T95, T96",What error massage should displayed if the customer enters an invalid account number (character / Special character / space)?,,Open,Roaa
+SIQ_MS_09,"F43 ,T94",What error massage should displayed if the customer does not enter the account number and clicks Submit?,,Open,Roaa
+SIQ_MS_10,N/A – Not specified,What error message should displayed if a customer enters account number that not exist?,,Open,Roaa
+SIQ_MS_11,F45,What error massage should displayed if account not associate with manager itself?,,Open,Roaa
+SIQ_MS_12,N/A – Not specified,Is there any additional information that is only displayed to the managers?,,Open,Roaa
+SIQ_MS_13,N/A – Not specified,Is that allowed for the customer / manager to delete the transactions from the Mini Statemen?,,Open,Roaa
+SIQ_MS_14,N/A – Not specified,What should happen when the customer enter account number for another customer?,,Open,Roaa
+SIQ_MS_15,N/A – Not specified,How will the system verify that the customer is the actual owner of the entered account number?,,Open,Roaa
+SIQ_MS_16,,,,Open,Roaa
+SIQ_MS_16,F44; F31; SIQ_MS_04 vs SIQ_CS_29,"SIQ_MS_04 says an account with no transactions shows a generic error message (F44). SIQ_CS_29 says the initial deposit counts as a transaction, and F31 requires an initial deposit of at least 500, so every account has at least one transaction. Is the initial deposit listed in the Mini Statement? If yes, in which case can F44 happen?",,Open,Roaa
+SIQ_BE_01,N/A – Not specified,What is the informations should be displayed in the balance page?,,Open,Roaa
+SIQ_BE_02,N/A – Not specified,Can a customer / manager view the balance of blocked account?,,Open,Roaa
+SIQ_BE_03,N/A – Not specified,"Should the balance enquiry display the account balance only in Egyptian Pounds (EGP), or should it support multiple currencies depending on the account's currency?",,Open,Roaa
+SIQ_BE_04,F1,what error massage should displayed when the manager try to view balance of the customers who does not come under his supervision ?,,Open,Roaa
+SIQ_BE_05,N/A – Not specified,Should balance be displayed in the same page or in new page?,,Open,Roaa
+SIQ_BE_07,F3,What will happend in case a customer try to view balance of another customer?,,Open,Roaa
+SIQ_BE_08,N/A – Not specified,Is there any additional information that is displayed to the managers only?,,Open,Roaa
+SIQ_BE_09,"T31 , T32 ,F48 ,F49",What error massage should displayed if the customer enters an invalid account number (character / Special character / space)?,,Open,Roaa
+SIQ_BE_10,"F49 ,F48 ,F49",What error massage should displayed if the customer does not enter the account number and clicks Submit?,,Open,Roaa
+SIQ_BE_11,N/A – Not specified,What is the valid account number length?,,Open,
+SIQ_BE_06,"SIQ_BE_02 vs SIQ_DC_06, SIQ_DW_11","SIQ_BE_02 says the balance of a blocked account cannot be viewed, but SIQ_DC_06 says only two account states exist (active and deleted). Does a blocked state exist? If yes, how does an account become blocked?",,Open,Roaa
+SIQ_DC_01,F23,what is the error message dispalyed when the customer id is invalid?,,Open,Mariam
+SIQ_DC_02,T45,what is the error message dispalyed when the cutomer id is blank ?,,Open,Mariam
+SIQ_DC_03,F24,what is the error message if the customer has a saving account or current account?,,Open,Mariam
+SIQ_DC_04,F25,what is the error message displayed when the customer no associated to the manager ?,,Open,Mariam
+SIQ_DC_05,Description,what happens when deleting the customer successfully?,,Open,Mariam
+SIQ_DC_06,Description,"What does ""active"" mean for an account? Do zero-balance, dormant, frozen, or closed accounts count?",,Open,Mariam
+SIQ_DC_07,Fields,"Are Customer Id, Submit, and Reset on one page? What are the field length and data type of Customer Id?",,Open,Mariam
+SIQ_DC_08,Fields,"Is Submit always enabled, and are validations done on blur or on Submit?",,Open,Mariam
+SIQ_DC_09,T47.1,What is the exact message for a leading space? How are middle or trailing spaces handled?,,Open,Mariam
+SIQ_DC_10,"T45, T46, T47, T47.1","If more than one rule is violated, which message is shown?",,Open,Mariam
+SIQ_DC_11,"F23, F24, F25","After an error, is the Customer Id retained or cleared, and does the customer remain unchanged?",,Open,Mariam
+SIQ_DC_12,F23–F25; SIQ_DC_01–DC_04; SIQ_GEN_08,"What is the exact text of the generic error message on the Delete Customer page (invalid, blank, not associated with the Manager, customer still has accounts)? Is it shown as a popup alert or as inline text under the Customer ID field?",,Open,Mariam
+SIQ_CP_01,T101,"When is ""Choose a difficult Password"" shown and what is the structure of it? , or only after they pass? Is there a list of banned/common passwords?",,Open,Mariam
+SIQ_CP_02,"F37, F38",What is the error that be displayed when the old password is wrong ?,,Open,Mariam
+SIQ_CP_03,"T97, T98, T102","what is the error when any of ( old password , new password , confirm password ) is blank ?",,Open,Mariam
+SIQ_CP_04,Description,what is the behaviour that happen when submession is succsseful?,,Open,Mariam
+SIQ_CP_05,Description,is the password can contain a characters?,,Open,Mariam
+SIQ_CP_06,Description,what is the error message appears when the manager tries to change customer password?,,Open,Mariam
+SIQ_CP_07,Description,what ia the max and min length of the password?,,Open,Mariam
+SIQ_CP_08,T103,"what is the meaning of ""passwords don't match""?",,Open,Mariam
+SIQ_CP_09,Fields,is the password masked? what is the  sympol of masked password?,,Open,Mariam
+SIQ_CP_10,Fields,"is the ""eyes"" icon that reveals the passwords exists?",,Open,Mariam
+SIQ_CP_11,"T99, T100, T101",what is the error message appears when the password doesn't match the field constrains ?,,Open,Mariam
+SIQ_CP_12,T103,what is the error appears when the confirm  password does't match the new password?,,Open,Mariam
+SIQ_CP_13,Description,what happens if the user forgot his old password?,,Open,Mariam
+SIQ_CP_14,Description,what is the max number of changing the password in unit of time?,,Open,Mariam
+SIQ_CP_15,Description,Is there any notification (email/SMS) to the user after the password changes?,,Open,Mariam
+SIQ_CP_16,Description,What happens to other active sessions of the same user on other devices/browsers after a password change?,,Open,Mariam
+SIQ_CP_17,Fields,"Are all five elements (Old Password, New Password, Confirm Password, Submit, Reset) shown on one page? What are the field order, labels, and tab order?",,Open,Mariam
+SIQ_CP_18,Fields,"Is the Submit button always enabled, or only when all fields are filled? Are validations performed on field blur, on submit, or both?",,Open,Mariam
+SIQ_CP_19,T97,Is an Old Password containing only spaces treated as blank? Are leading/trailing spaces trimmed or considered part of the password?,,Open,Mariam
+SIQ_CP_20,T100,"Which characters count as ""special characters"" (the exact allowed list)? Is a space a special character?",,Open,Mariam
+SIQ_CP_21,F38,How many consecutive incorrect Old Password attempts are allowed for the Customer before the account is temporarily locked or another security action is applied?,,Open,Mariam
+SIQ_CP_22,F38,"If the Customer exceeds the allowed incorrect Old Password attempts, what should happen to the account?",,Open,Mariam
+SIQ_CP_23,"T97–T103; F37–F38; SIQ_CP_02, SIQ_CP_03, SIQ_CP_11, SIQ_CP_12","What is the exact text of the generic error message on the Change Password page (blank fields, wrong old password, password rules not met, passwords don't match)? Is it shown as a popup alert or as inline text under the field?",,Open,Mariam
+SIQ_LOG_01,"T92
+T93","When it comes to formatting rules, should we add a ? hint icon with a tooltip?. Should we just put that guidance right in the placeholder text inside the field?",,Open,Amal
+SIQ_LOG_02,"T92
+T93",Login Test Approach: Should we test login by clicking the Login link and using existing database credentials. Should we first complete registration?,,Open,Amal
+SIQ_LOG_03,"T92
+T93",The Reset button behavior does it clear fields to strings so the placeholder reappears or does it set a specific default or placeholder value? I want to know how it acts. Does it leave the fields blank. Does it fill them with predefined values? I need to be sure about what happens when I press Reset.,,Open,Amal
+SIQ_LOG_04,"T92
+T93","If we are testing with existing database records, where can we locate or retrieve test credentials? This could be from seed data, a QA database environment or through an API or SQL query.",,Open,Amal
+SIQ_LOG_05,"T92
+T93","how short or long can it be? What kind of data is it exactly: a number, letters plus numbers or just text?",,Open,Amal
+SIQ_LOG_06,T92,"Data Type: What is the exact data type integer (INT), alphanumeric (Alpha + Int), or text?",,Open,Amal
+SIQ_LOG_07,T92,"Numeric Minimum (if Alphanumeric): If letters are allowed, what is the minimum number of integer digits required?",,Open,Amal
+SIQ_LOG_08,T92,"How does the system tell a customer apart from a manager using the User-ID? Is there a set prefix, like Man for manager and Cus for customer?. Is there a separate control or selector in the interface where you pick the role?",,Open,Amal
+SIQ_LOG_09,T92,Length Constraints. What are the minimum and maximum character lengths for Length Constraints?,,Open,Amal
+SIQ_LOG_10,T92,Sequential Patterns: Does it accept patterns like ABC12345 or should sequential and predictable patterns be disallowed?,,Open,Amal
+SIQ_LOG_11,T92,"Special Characters: Does it accept characters such as -, ^, #, $ or _? Yes, it accepts characters such as -, ^, #, $ or _.",,Open,Amal
+SIQ_LOG_12,T92,"If alphabetic characters are allowed, is the User-ID case-sensitive?",,Open,Amal
+SIQ_LOG_13,T92,"Validation Timing and UI Feedback: When a pattern fails, should an error message appear immediately. Should the input border turn red immediately? Should this happen on each input or on blur or only after the user submits the form?",,Open,Amal
+SIQ_LOG_14,T92,"When an error is displayed, what is the exact error message text?",,Open,Amal
+SIQ_LOG_15,T93,Should the password be case-sensitive (uppercase and lowercase)?,,Open,Amal
+SIQ_LOG_16,T93,Special Characters: Should it allow special characters such as # ~ $ & * - _ ^ @ ! ? > < + =?,,Open,Amal
+SIQ_LOG_17,T93,"Masking: Should the password input be masked (e.g., bullets/asterisks), with or without a show/hide toggle?",,Open,Amal
+SIQ_LOG_18,T93,Is pasting from the clipboard allowed in the password field?,,Open,Amal
+SIQ_LOG_19,T93; SIQ_CP_07,"What are the minimum and maximum lengths of the Login password? Are they the same as in Change Password (8 to 20 characters, SIQ_CP_07)?",,Open,Amal
+SIQ_LOG_20,SRS 2 – Login; Banking_Mockups.pdf p.1; SIQ_CP_13,"Is there a ""Forgot Password"" button or link on the Login page? (SIQ_CP_13 says there is no forgot-password option and the user must contact the bank.)",,Open,Amal
+SIQ_LOG_21,SRS 2 – Login; Banking_Mockups.pdf p.1,"Which page opens after a successful login: the Manager or Customer home page shown in the mockups, or another page (e.g. a profile page)? Is it the same for both roles?",,Open,Amal
+SIQ_LOG_22,"T92, T93; SIQ_CP_21, SIQ_CP_22","How many failed login attempts are allowed before the account is locked? How long is the lockout, does it increase after further failed attempts, and is there a permanent lockout after a certain number of attempts? During the lockout, is the LOGIN button disabled? (For Change Password, SIQ_CP_21/22 lock the account for 30 minutes after 3 wrong attempts.)",,Open,Amal

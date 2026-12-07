@@ -1,0 +1,31 @@
+SIQ ID,REQ,Question,Answer,Status,Tester name
+SIQ_CS_01,T33–T35,What is Max and Min length of account no?,,Open,Habiba
+SIQ_CS_02,"F39, F41",What message is displayed when an incorrect account number is entered?Is the same error message displayed for both the Customer and the Manager?,,Open,Habiba
+SIQ_CS_03,Banking_Mockups.pdf – Page 4,What is the symbol displayed in the Account Number field?,,Open,Habiba
+SIQ_CS_04,"Banking_Mockups.pdf – Page 4 , s3.1","Can a Customer pick from their own accounts (dropdown), or must they type the number in Account Number field?",,Open,Habiba
+SIQ_CS_05,T33–T41,"Are the Account Number, Amount Lower limit , Number of Transaction fields restricted to English digits, or do they also accept Arabic digits?",,Open,Habiba
+SIQ_CS_06,"F40, F42",What is the exact error message displayed when the From Date is later than the To Date?Is the same error message displayed for both the Customer and the Manager?,,Open,Habiba
+SIQ_CS_07,s3.1,Are the From Date and To Date fields mandatory?,,Open,Habiba
+SIQ_CS_08,"Banking_Mockups.pdf – Page 4 , s3.1","How are invalid dates handled (02/30/2024, 13/45/2024, year 0001 or 9999)?",,Open,Habiba
+SIQ_CS_09,"Banking_Mockups.pdf – Page 4 , s3.1",Is the date range inclusive on both ends?,,Open,Habiba
+SIQ_CS_10,"F40, F42 , S3.1","If the user enters a From Date and leaves the To Date field empty, will the system display all transactions from the specified date up to the current date?",,Open,Habiba
+SIQ_CS_11,"F40, F42 , S3.1","If the user enters a To Date and leaves the From Date field empty, will the system display all transactions from the earliest available transaction date up to the specified date?",,Open,Habiba
+SIQ_CS_12,"SRS 3.1; F39, F41","If the user enters a From Date that is earlier than the account opening date, should the system display an error message or an empty transaction history?",,Open,Habiba
+SIQ_CS_13,"F40, F42","If the From Date and To Date are the same, should the system display the transactions for that specific date or show an error message and what is the error message?",,Open,Habiba
+SIQ_CS_14,SRS 3.1,"Is the value entered in the Amount Lower Limit field inclusive or exclusive? In other words, is it considered a valid boundary value?",,Open,Habiba
+SIQ_CS_15,T37,What error message is displayed if the user leaves the Amount Lower Limit field empty?,,Open,Habiba
+SIQ_CS_16,SRS §3.1; T36–T38,"Is there a minimum value allowed in the Amount Lower Limit field? For example, should the system prevent users from entering a value less than 5 for example?",,Open,Habiba
+SIQ_CS_17,T36–T38,"If the user enters invalid characters (such as letters) in the Amount Lower Limit field, what error message should be displayed?",,Open,Habiba
+SIQ_CS_18,"T36, T38","Does the Amount Lower Limit field accept decimal numbers? If yes, does it allow the decimal point (.)?",,Open,Habiba
+SIQ_CS_19,SRS 3.1; T36–T38,"If the user enters 0 in the Amount Lower Limit field, should the system accept it and display all transactions with amounts greater than 0?",,Open,Habiba
+SIQ_CS_20,SRS 3.1; T39–T41,"What does Number of Transaction mean? Is it the maximum number of rows displayed, the most recent N, or an exact count? What happens if N is larger than the matching transactions?",,Open,Habiba
+SIQ_CS_21,SRS 3.1; T39–T41,"Does the Number of Transactions field accept 0? If not, what error message should be displayed?",,Open,Habiba
+SIQ_CS_22,T40,What error message is displayed if the user leaves the Number of Transactions field empty?,,Open,Habiba
+SIQ_CS_23,"T39, T41","If the user enters letters or invalid characters in the Number of Transactions field, what error message should be displayed?",,Open,Habiba
+SIQ_CS_24,"T33, T37, T40","If the user leaves multiple mandatory fields empty, will the system display a separate error message for each field or a single error message for all fields?",,Open,Habiba
+SIQ_CS_25,"SRS 3.1; Banking_Mockups.pdf – Page 4; T33, T37, T40","What should be displayed after the user clicks the Submit button?does the result page show: columns (ID, date, type, amount, description)? and which order?",,Open,Habiba
+SIQ_CS_26,"T34, T35, T36, T38, T39, T41","Are leading or trailing spaces and leading zeros allowed in Account Number, Number of Transaction, Amount Lower Limit ?",,Open,Habiba
+SIQ_CS_28,,What happens when no transaction matches the filters,,Open,Habiba
+SIQ_CS_29,,What happens for an account with no transactions beyond its initial deposit?,,Open,Habiba
+SIQ_CS_30,SRS 3.1; Banking_Mockups.pdf – Page 4,"what Reset button does? is it clear (fields, error messages, date pickers)?",,Open,Habiba
+SIQ_CS_27,SIQ_CS_12 vs SIQ_CS_28; F39–F42,"SIQ_CS_12 says that when there are no transactions in the range an empty result is shown with no error, but SIQ_CS_28 says that when no transaction matches the filters a generic error message is displayed. Which is correct when no transaction matches: an empty result or a generic error message?",,Open,Habiba

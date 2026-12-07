@@ -1,0 +1,48 @@
+TestCase ID,Test Cases Title / Objective,Env,Pre-condition,Steps,Test Data,Expected Results,Post Cond,TC Status,Attachment,Requirement ID,Type,Tester,Review Comments,,,,,,,,,,,,
+TC_BE_M_C_001,Verify the registration on the account no field with valid account number (Exactly 6 digits),"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :241357,redirect to result page,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_C_002,Verify the registration on the account no field with invalid account number (more than 6 digits),"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter invalid account number in account no field
+2- clicks Submit button",account no :241357123,a generic error Message displayed,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_C_003,Verify the registration on the account no field with invalid account number (less than 6digits),"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter invalid account number in account no field
+2- clicks Submit button",account no :123,a generic error Message displayed,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_C_004,Verify the registration on the account no field with invalid account number with characters,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter invalid account number in account no field
+2- clicks Submit button",account no :123roa,a generic error Message displayed,NA,In Review,,T32,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_C_005,Verify the registration on the account no field with invalid account number with Special character,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter invalid account number in account no field
+2- clicks Submit button",account no :123$#*,a generic error Message displayed,NA,In Review,,T31,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_C_006,Verify the registration on the account no field with blank account no,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- do not enter any data in account no field
+2- clicks Submit button",account no :,a generic error Message displayed,NA,In Review,,T30,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_C_007,Verify system behavior when entering a valid account number with space,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1-  enter valid account number in account no field with space
+2- clicks Submit button",account no :      123456,a generic error Message displayed,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_C_008,Verify that all balance enquiry details are displayed correctly,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :213345,"Account Number, Account Type, Customer Name/ID and the current balance. displayed",NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_C_009,Verify that in balance enquiry result page the account balance only display in Egyptian Pounds (EGP),"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :213345,the account balance display in Egyptian Pounds (EGP),NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_010,Verify system behavior when the manager enters an account not associate with manager itself in account no field,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :213346,a generic error Message displayed,NA,In Review,,F1,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_011,Verify system behavior when the manager enters an account associate with manager itself in account no field,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :213347,redirect to result page,NA,In Review,,F1,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_C_012,Verify system behavior when the customer enters an account number for another customer in account no field,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :213348,The request is rejected and a generic error message is displayed.,NA,In Review,,F3,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_013,Verify system behavior when the manager enters an account that exist in database in account no field,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :213348,redirect to result page,NA,In Review,,F2,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_014,Verify system behavior when the manager enters an account that not exist in database in account no field,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :999999,a generic error Message displayed,NA,In Review,,F2,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_C_015,Verify system behavior when the customer enters an account that not exist in database in account no field,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :999999,a generic error Message displayed,NA,In Review,,F4,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_C_016,Verify system behavior when the customer and the manager enter the same valid account associate with manager itself in account no field,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :123456,The same information is displayed to both Customer and Manager.,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_C_017,Verify system behavior when the customer enters an blocked account number  in account no field,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- manger : enter valid account number in account no field
+2- clicks Submit button
+3- customer : enter valid account number in account no field
+4- clicks Submit button",account no :101010 for both manager and customer,a generic error message is displayed.,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_C_018,Verify system behavior when the customer enters a deleted account number  in account no field,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :101011,a generic error message is displayed.,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_019,Verify system behavior when the manager enters an blocked account number  in account no field,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :101010,a generic error message is displayed.,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_020,Verify system behavior when the manager enters a deleted account number  in account no field,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :101011,a generic error message is displayed.,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_C_021,Verify system behavior when the customer or the manager click recet after entered a valid or invalid data in the account no field,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter account number in account no field
+2- clicks recet button",account no :763462,all entered values will be cleared,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_BE_M_C_022,Verify system behavior when the customer or the manager click recet after entered a invalid data in the account no field,"Windows 11, Chrome Browser",log in in the banking website and select balance enquiry opition,"1- enter invalid account number in account no field
+2- clicks Submit button
+3- clicks recet button",account no :123 456,all entered values and any displayed error messages will be cleared,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,

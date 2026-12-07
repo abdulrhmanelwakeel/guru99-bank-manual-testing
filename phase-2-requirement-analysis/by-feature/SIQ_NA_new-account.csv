@@ -1,0 +1,13 @@
+SIQ ID,REQ,Question,Answer,Status,Tester name
+SIQ_NA_01,T1-T3.1,"What are default values or placeholders for the ""add new account"" form?",,Open,Yousef
+SIQ_NA_02,T1-T3.1,"What's the Accepted length for ""customer ID"" ?",,Open,Yousef
+SIQ_NA_03,T1-T3.1,"Can ""customer ID"" contain sapces in the middle or not? If yes how many spaces does it accept?",,Open,Yousef
+SIQ_NA_04,F31,"What data type does the ""Initial deposit"" accept? for example does it accept float numbers?",,Open,Yousef
+SIQ_NA_05,F31,"Whats the range of accepted values for ""Initial deposit"" field?",,Open,Yousef
+SIQ_NA_06,F31,"Can ""Initial deposit"" field start with or contain spaces?",,Open,Yousef
+SIQ_NA_07,T1-T3.1,"Whats the exact functionality of the ""reset"" button? Does it clear all fields or just reset to default values? Does it work on certain fields or all the form?",,Open,Yousef
+SIQ_NA_08,T1-T3.1,whats the expected result after pressing submit with valid form data?,,Open,Yousef
+SIQ_NA_09,F30-32,"What type of erros appear when the form submission is invalid (field specific inline or generic popup or something else)?
+Does error appear instantly after input or after pressing ""submit"" button?  
+whats the error message text?  
+Are fields with issues or invalid inputs highlighted after a error or failed submission",,Open,Yousef

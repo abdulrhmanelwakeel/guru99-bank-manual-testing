@@ -1,0 +1,103 @@
+TestCase ID,Test Cases Title / Objective,Env,Pre-condition,Steps,Test Data,Expected Results,Post Cond,TC Status,Attachment,Requirement ID,Type,Tester,Review Comments,,,,,,,,,,,,
+TC_NA_M_01,Validate new account form loads with the correct default values,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on add new account page
+-Add new account form is loaded and responsive","1-Observe form fields default values are loaded correctly
+2-Make sure Customer ID and Initial Deposit are empty by default, with no placeholder text. Account Type defaults to ""Savings"".",,"Customer ID and Initial Deposit are empty by default, with no placeholder text. Account Type defaults to ""Savings"".",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_NA_M_02,Validate Manager can add a new account with min deposit and valid form data,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on add new account page
+-Add new account form is loaded and responsive","1-Fill the customer ID field with Valid data
+2-Choose valid account type from the dropdown list
+3-Enter Valid initial deposit data
+4-Press submit","1- ""12345""
+2-""Saving""
+3-""500""","A success message ""Account Generated Successfully"" is displayed with the new 6-digit Account Number, Customer ID, Account Type and Initial Deposit.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_NA_M_03,Validate Manager can add a new account with max deposit and valid form data,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on add new account page
+-Add new account form is loaded and responsive","1-Fill the customer ID field with Valid data
+2-Choose valid account type from the dropdown list
+3-Enter Valid initial deposit data
+4-Press submit","1- ""12345""
+2-""Current""
+3-""999999""","A success message ""Account Generated Successfully"" is displayed with the new 6-digit Account Number, Customer ID, Account Type and Initial Deposit.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_NA_M_04,Validate Manager can't add a new account with less than min deposit and valid form data,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on add new account page
+-Add new account form is loaded and responsive","1-Fill the customer ID field with Valid data
+2-Choose valid account type from the dropdown list
+3-Enter invalid initial deposit data
+4-Press submit","1- ""12345""
+2-""Current""
+3-""499""","Field-level inline error text under the field, shown when the user leaves the field (blur) and again on Submit. A generic error message is displayed for deposit field and it's highlighted in red.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_NA_M_05,Validate Manager can't add a new account with more than max deposit and valid form data,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on add new account page
+-Add new account form is loaded and responsive","1-Fill the customer ID field with Valid data
+2-Choose valid account type from the dropdown list
+3-Enter invalid initial deposit data
+4-Press submit","1- ""12345""
+2-""Current""
+3-""1000000""","Field-level inline error text under the field, shown when the user leaves the field (blur) and again on Submit. A generic error message is displayed for deposit field and it's highlighted in red.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_NA_M_06,Validate Manager can't add a new account with invalid deposit data type and valid form data,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on add new account page
+-Add new account form is loaded and responsive","1-Fill the customer ID field with Valid data
+2-Choose valid account type from the dropdown list
+3-Enter invalid initial deposit data
+4-Press submit","1- ""12345""
+2-""Current""
+3-""500.5""","Field-level inline error text under the field, shown when the user leaves the field (blur) and again on Submit. A generic error message is displayed for deposit field and it's highlighted in red.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_NA_M_07,Validate Manager can't add a new account with invalid deposit with spaces and valid form data,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on add new account page
+-Add new account form is loaded and responsive","1-Fill the customer ID field with Valid data
+2-Choose valid account type from the dropdown list
+3-Enter invalid initial deposit data
+4-Press submit","1- ""12345""
+2-""Current""
+3-"" 500.5""","Field-level inline error text under the field, shown when the user leaves the field (blur) and again on Submit. A generic error message is displayed for deposit field and it's highlighted in red.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_NA_M_08,Validate Manager can't add a new account with invalid cusomer ID and valid form data,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on add new account page
+-Add new account form is loaded and responsive","1-Fill the customer ID field with inValid data
+2-Choose valid account type from the dropdown list
+3-Enter Valid initial deposit data
+4-Press submit","1- ""1234""
+2-""Saving""
+3-""500""","Field-level inline error text under the field, shown when the user leaves the field (blur) and again on Submit. A generic error message is displayed for customer id field and it's highlighted in red.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_NA_M_09,Validate Manager can't add a new account with invalid cusomer ID that contains spaces and valid form data,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on add new account page
+-Add new account form is loaded and responsive","1-Fill the customer ID field with inValid data
+2-Choose valid account type from the dropdown list
+3-Enter Valid initial deposit data
+4-Press submit","1- ""1234 ""
+2-""Saving""
+3-""500""","Field-level inline error text under the field, shown when the user leaves the field (blur) and again on Submit. A generic error message is displayed for customer id field and it's highlighted in red.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_NA_M_10,Validate behaviour of the reset button,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on add new account page
+-Add new account form is loaded and responsive","1-Fill the customer ID field with Valid data
+2-Choose valid account type from the dropdown list
+3-Enter Valid initial deposit data
+4-Press ""reset""","1- ""12345""
+2-""Saving""
+3-""500""",Reset clears all fields in the form and returns the dropdown to its default value.,,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_NA_M_11,Validate Manager can add a new account for a customer in a joint name with valid form data,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on add new account page
+-Add new account form is loaded and responsive
+-Target customer ID already has an account related to his name","1-Fill the customer ID field with Valid data
+2-Choose valid account type from the dropdown list
+3-Enter Valid initial deposit data
+4-Press submit","1- ""12345""
+2-""Saving""
+3-""500""","A success message ""Account Generated Successfully"" is displayed with the new 6-digit Account Number, Customer ID, Account Type and Initial Deposit.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_NA_M_12,Validate Manager can add a new account for a customer who already has an account for a different company with valid form data,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on add new account page
+-Add new account form is loaded and responsive
+-Target customer ID already has an account related to a different company","1-Fill the customer ID field with Valid data
+2-Choose valid account type from the dropdown list
+3-Enter Valid initial deposit data
+4-Press submit","1- ""12345""
+2-""Saving""
+3-""500""","A success message ""Account Generated Successfully"" is displayed with the new 6-digit Account Number, Customer ID, Account Type and Initial Deposit.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_NA_M_13,Validate behaviour of the reset button with error messages,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on add new account page
+-Add new account form is loaded and responsive","1-Fill the customer ID field with inValid data
+2-Choose valid account type from the dropdown list
+3-Enter Valid initial deposit data
+4-Press ""reset""","1- ""12345""
+2-""Saving""
+3-""500""",Reset clears all fields in the form and returns the dropdown to its default value. It also removes any error messages.,,In Review,,,Functional,Yousef,,,,,,,,,,,,,

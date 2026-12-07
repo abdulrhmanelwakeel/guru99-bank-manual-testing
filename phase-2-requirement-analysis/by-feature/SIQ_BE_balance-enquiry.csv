@@ -1,0 +1,12 @@
+SIQ ID,REQ,Question,Answer,Status,Tester name
+SIQ_BE_01,N/A – Not specified,What is the informations should be displayed in the balance page?,,Open,Roaa
+SIQ_BE_02,N/A – Not specified,Can a customer / manager view the balance of blocked account?,,Open,Roaa
+SIQ_BE_03,N/A – Not specified,"Should the balance enquiry display the account balance only in Egyptian Pounds (EGP), or should it support multiple currencies depending on the account's currency?",,Open,Roaa
+SIQ_BE_04,F1,what error massage should displayed when the manager try to view balance of the customers who does not come under his supervision ?,,Open,Roaa
+SIQ_BE_05,N/A – Not specified,Should balance be displayed in the same page or in new page?,,Open,Roaa
+SIQ_BE_07,F3,What will happend in case a customer try to view balance of another customer?,,Open,Roaa
+SIQ_BE_08,N/A – Not specified,Is there any additional information that is displayed to the managers only?,,Open,Roaa
+SIQ_BE_09,"T31 , T32 ,F48 ,F49",What error massage should displayed if the customer enters an invalid account number (character / Special character / space)?,,Open,Roaa
+SIQ_BE_10,"F49 ,F48 ,F49",What error massage should displayed if the customer does not enter the account number and clicks Submit?,,Open,Roaa
+SIQ_BE_11,N/A – Not specified,What is the valid account number length?,,Open,
+SIQ_BE_06,"SIQ_BE_02 vs SIQ_DC_06, SIQ_DW_11","SIQ_BE_02 says the balance of a blocked account cannot be viewed, but SIQ_DC_06 says only two account states exist (active and deleted). Does a blocked state exist? If yes, how does an account become blocked?",,Open,Roaa

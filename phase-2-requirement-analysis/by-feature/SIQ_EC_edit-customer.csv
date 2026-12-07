@@ -1,0 +1,31 @@
+SIQ ID,REQ,Question,Answer,Status,Tester name
+SIQ_EC_01,UI Spec,"After submitting a valid customer ID, Does the second screen have a prefilled data of the customer?",,Open,Muhammed
+SIQ_EC_02,"F34, F35","What is the exact message for successful edit? And what are the messages for duplicated email, invalid ID?",,Open,Muhammed
+SIQ_EC_03,"T61-T63, T64-T67, T68-T70.1, T75-T78","What are the min and max lengths for Address, City, State and Telephone Number?",,Open,Muhammed
+SIQ_EC_04,T60,"T60 forbids characters, so is it numeric only? What is the minimum and maximum length?",,Open,Muhammed
+SIQ_EC_05,T75-T78,"If a Country Code is supported, is it a dropdown list or a free-text field?",,Open,Muhammed
+SIQ_EC_06,"T62, T67, T70.1","Are spaces in the middle in case of address, city, state allowed?",,Open,Muhammed
+SIQ_EC_07,T60.1,Does the customer ID have spaces in it's field or is it allowable to insert spaces in the customer ID field?,,Open,Muhammed
+SIQ_EC_08,T58-T60.1,What is the min and max length for the customer ID?,,Open,Muhammed
+SIQ_EC_09,T58,is the submit button clickable without entering the customer ID field?,,Open,Muhammed
+SIQ_EC_10,T58-T81,"Is it highlighted error or a popup message appear on entering invalid input data in address, city, state, PIN, Telephone number or Email?",,Open,Muhammed
+SIQ_EC_11,General,Are any of the input fields case-sensitive?,,Open,Muhammed
+SIQ_EC_12,T73,Is it allowable to insert more than 6 Digits in the PIN field?,,Open,Muhammed
+SIQ_EC_13,T73,"If there's a highlighted error on PIN field, Is the error appears before clicking on submit until the PIN digits are completed?",,Open,Muhammed
+SIQ_EC_14,"T60.1, T62, T67, T70.1, T74, T78, T81",Is a trailing space rejected or trimmed automatically in all fields?,,Open,Muhammed
+SIQ_EC_15,"T73, T74",Can the PIN start with zero?,,Open,Muhammed
+SIQ_EC_16,T76,"Are + and country codes allowed in Telephone Number, given T76 forbids special characters?",,Open,Muhammed
+SIQ_EC_17,General,Are non-English characters accepted in text fields?,,Open,Muhammed
+SIQ_EC_18,General,"If the page is refreshed, Does it clear the fields or keep it restored?",,Open,Muhammed
+SIQ_EC_19,"T58, T61, T65, T69, T71 (Blank), T75, T79","Is Submit disabled until required fields are filled, or does it validate on click?",,Open,Muhammed
+SIQ_EC_20,UI Spec,What does Reset do? clear the fields or restore the original values?,,Open,Muhammed
+SIQ_EC_21,F34,Is the duplicate-email check case insensitive?,,Open,Muhammed
+SIQ_EC_22,T80,"What is the exact valid format of an Email ID, and its maximum length?",,Open,Muhammed
+SIQ_EC_23,F34,"If I edit a customer and keep their current email unchanged, should the system accept it without showing the duplicate error?",,Open,Muhammed
+SIQ_EC_24,No req,"Are Customer Name, Gender and Date of Birth editable or read-only on the second screen? If read-only, are they displayed as disabled fields?",,Open,Muhammed
+SIQ_EC_25,No req,"If editable, what is the validation rules for Customer Name?",,Open,Muhammed
+SIQ_EC_26,No req,Is Gender selected from a dropdown or radio buttons?,,Open,Muhammed
+SIQ_EC_27,No req,"Is Date of Birth selected from a calendar picker or typed manually? If typed, what is the required format?",,Open,Muhammed
+SIQ_EC_28,No req,What are the minimum and maximum allowed values for Date of Birth?,,Open,Muhammed
+SIQ_EC_29,No req,"Is Date of Birth required, or can it be blank? Is the same true for Gender and Customer Name?",,Open,Muhammed
+SIQ_EC_30,No req,"f Date of Birth is invalid, what is the error message?",,Open,Muhammed

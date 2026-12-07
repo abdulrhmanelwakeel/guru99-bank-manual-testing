@@ -1,0 +1,18 @@
+SIQ ID,REQ,Question,Answer,Status,Tester name
+SIQ_MS_01,N/A – Not specified,Which details should be displayed for each transaction ?,,Open,Roaa
+SIQ_MS_02,N/A – Not specified,Should transactions be displayed from newest to oldest or from oldest to newest?,,Open,Roaa
+SIQ_MS_03,N/A – Not specified,What happens if the  account has less than 5 transactions?,,Open,Roaa
+SIQ_MS_04,F44,What happens if the account has no transactions?,,Open,Roaa
+SIQ_MS_05,N/A – Not specified,Should the Mini Statement display the account balance?,,Open,Roaa
+SIQ_MS_06,N/A – Not specified,Should transactions be displayed in the same page or in new page?,,Open,Roaa
+SIQ_MS_07,N/A – Not specified,What is the valid account number length?,,Open,Roaa
+SIQ_MS_08,"F43 ,T95, T96",What error massage should displayed if the customer enters an invalid account number (character / Special character / space)?,,Open,Roaa
+SIQ_MS_09,"F43 ,T94",What error massage should displayed if the customer does not enter the account number and clicks Submit?,,Open,Roaa
+SIQ_MS_10,N/A – Not specified,What error message should displayed if a customer enters account number that not exist?,,Open,Roaa
+SIQ_MS_11,F45,What error massage should displayed if account not associate with manager itself?,,Open,Roaa
+SIQ_MS_12,N/A – Not specified,Is there any additional information that is only displayed to the managers?,,Open,Roaa
+SIQ_MS_13,N/A – Not specified,Is that allowed for the customer / manager to delete the transactions from the Mini Statemen?,,Open,Roaa
+SIQ_MS_14,N/A – Not specified,What should happen when the customer enter account number for another customer?,,Open,Roaa
+SIQ_MS_15,N/A – Not specified,How will the system verify that the customer is the actual owner of the entered account number?,,Open,Roaa
+SIQ_MS_16,,,,Open,Roaa
+SIQ_MS_16,F44; F31; SIQ_MS_04 vs SIQ_CS_29,"SIQ_MS_04 says an account with no transactions shows a generic error message (F44). SIQ_CS_29 says the initial deposit counts as a transaction, and F31 requires an initial deposit of at least 500, so every account has at least one transaction. Is the initial deposit listed in the Mini Statement? If yes, in which case can F44 happen?",,Open,Roaa

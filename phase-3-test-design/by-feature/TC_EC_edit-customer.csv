@@ -1,0 +1,976 @@
+TestCase ID,Test Cases Title / Objective,Env,Pre-condition,Steps,Test Data,Expected Results,Post Cond,TC Status,Attachment,Requirement ID,Type,Tester,Review Comments,,,,,,,,,,,,
+TC_EC_M_001,"Verify that the Edit Customer form opens with the data pre-filled when a valid Customer ID that belongs 
+to the logged-in Manager is entered in the Customer Id field on the Edit Customer page","Windows 11, Chrome","The Manager is logged in.
+The Edit Customer page is displayed.","1. Go to Edit Customer Page
+2. Fill customer ID with valid data
+3. Click on Submit","Customer ID: ""12345""","The Customer Id is accepted. 
+After clicking Submit, the Edit Customer form opens with the customer's saved data pre-filled.",N/A,In Review,N/A,"SIQ_EC_01, 04, 08",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_002,Verify that the Customer ID field is left blank on the Edit Customer page and Submit is clicked,"Windows 11, Chrome","The Manager is logged in.
+The Edit Customer page is displayed.","1. Go to Edit Customer Page
+2. Keep the customer ID empty
+3. Click on Submit",,"The Submit button is clickable but validation fails, 
+a generic error message is displayed, the Edit Customer form does not open and nothing is submitted.",N/A,In Review,N/A,SIQ_EC_09,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_003,Verify that a Customer ID made of spaces only in the Customer Id field on the Edit Customer page,"Windows 11, Chrome","The Manager is logged in.
+The Edit Customer page is displayed.","1. Go to Edit Customer Page
+2. Fill customer ID with valid data
+3. Click on Submit","Customer ID: ""     ""","Spaces are not allowed anywhere in the Customer Id field and the field is effectively blank. 
+The Submit button is clickable but validation fails, a generic error message is displayed, 
+the Edit Customer form does not open and nothing is submitted.",N/A,In Review,N/A,SIQ_EC_07,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_004,Verify that a Customer ID with less than exact value in the Customer Id field on the Edit Customer page,"Windows 11, Chrome","The Manager is logged in.
+The Edit Customer page is displayed.","1. Go to Edit Customer Page
+2. Fill customer ID with valid data
+3. Click on Submit","Customer ID: ""1234""","The Submit button is clickable but validation fails, a generic error message is displayed, 
+the Edit Customer form (second screen) does not open and nothing is submitted.",N/A,In Review,N/A,"SIQ_EC_04, 08",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_005,Verify that a Customer ID with more than exact value in the Customer Id field on the Edit Customer page,"Windows 11, Chrome","The Manager is logged in.
+The Edit Customer page is displayed.","1. Go to Edit Customer Page
+2. Fill customer ID with valid data
+3. Click on Submit","Customer ID: ""123456""",Customer ID only accepts the exact input value ignoring any excess.,N/A,In Review,N/A,"SIQ_EC_04, 08",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_006,"Verify that Entering Letters only inside the Customer ID in the Customer ID field
+on the Edit Customer page","Windows 11, Chrome","The Manager is logged in.
+The Edit Customer page is displayed.","1. Go to Edit Customer Page
+2. Fill customer ID with valid data
+3. Click on Submit","Customer ID: ""abcde""","Letters are not allowed in the Customer Id field and the field is effectively blank. 
+The Submit button is clickable but validation fails: a generic error message is displayed, 
+the Edit Customer form does not open and nothing is submitted.",N/A,In Review,N/A,SIQ_EC_04,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_007,Verify that a Customer Id mixing letters and digits in the Customer Id field on the Edit Customer page,"Windows 11, Chrome","The Manager is logged in.
+The Edit Customer page is displayed.","1. Go to Edit Customer Page
+2. Fill customer ID with valid data
+3. Click on Submit","Customer ID: ""1a2b3""","letters are not allowed, 
+Customer ID is numeric only. 
+The Submit button is clickable but validation failsm 
+a generic error message is displayed, 
+the Edit Customer form does not open and nothing is submitted.",N/A,In Review,N/A,SIQ_EC_04,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_008,"Verify that Entering special character inside the Customer ID in the Customer Id field 
+on the Edit Customer page","Windows 11, Chrome","The Manager is logged in.
+The Edit Customer page is displayed.","1. Go to Edit Customer Page
+2. Fill customer ID with valid data
+3. Click on Submit","Customer ID: ""1b@d3""",Numbers are only written ignoring the special character,N/A,In Review,N/A,T59,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_009,"Verify that Entering Special Characters only inside the Customer ID in the Customer ID field
+on the Edit Customer page","Windows 11, Chrome","The Manager is logged in.
+The Edit Customer page is displayed.","1. Go to Edit Customer Page
+2. Fill customer ID with valid data
+3. Click on Submit","Customer ID: ""!@#$%""","Special Characterss are not allowed in the Customer Id field and the field is effectively blank. 
+The Submit button is clickable but validation fails: a generic error message is displayed, 
+the Edit Customer form does not open and nothing is submitted.",N/A,In Review,N/A,T59,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_010,"Verify that a Customer ID starting with a space in the Customer ID field 
+on the Edit Customer page","Windows 11, Chrome","The Manager is logged in.
+The Edit Customer page is displayed.","1. Go to Edit Customer Page
+2. Fill customer ID with valid data
+3. Click on Submit","Customer ID: "" 1234""",Numbers are only written ignoring the space,N/A,In Review,N/A,"T60.1, SIQ_EC_07",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_011,Verify that Entering non-English characters  in the Customer ID field on the Edit Customer page,"Windows 11, Chrome","The Manager is logged in.
+The Edit Customer page is displayed.","1. Go to Edit Customer Page
+2. Fill customer ID with valid data
+3. Click on Submit","Customer ID: ""ابتثج""","Non-English characters are not allowed in the Customer Id field and the field is effectively blank. 
+The Submit button is clickable but validation fails: a generic error message is displayed, 
+the Edit Customer form does not open and nothing is submitted.",N/A,In Review,N/A,"T60, SIQ_EC_07",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_012,"Verify that the Customer Name field is displayed pre-filled with the saved name 
+and as read-only on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Go to Edit Customer Page
+2. Fill customer ID with valid data
+3. Click on Submit
+4. Click on Customer Name Field","Customer ID: ""12345""",Customer Name shows the customer's saved name. The field is read-only.,N/A,In Review,N/A,"SIQ_EC_24, SIQ_EC_25",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_013,"Verify that the Gender field is displayed with the saved value and as read-only 
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Go to Edit Customer Page
+2. Fill customer ID with valid data
+3. Click on Submit
+4. Click on Gender","Customer ID: ""12345""",Gender shows the customer's saved Gender. The field is read-only.,N/A,In Review,N/A,"SIQ_EC_24, SIQ_EC_26",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_014,"Verify that the Birthdate field is displayed with the saved value and as read-only 
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Go to Edit Customer Page
+2. Fill customer ID with valid data
+3. Click on Submit
+4. Click on Birthdate Field","Customer ID: ""12345""",Birthdate shows the customer's saved Birthdate. The field is read-only.,N/A,In Review,N/A,"SIQ_EC_24, SIQ_EC_27",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_015,"Verify that Entering minimum value of Address in the adress Field and other Valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""a""
+City: ""cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","the Address value is accepted, New Address is updated. 
+When Submit is clicked,
+the customer is updated and the message ""Customer details updated Successfully!!!"" is displayed.",N/A,In Review,N/A,"T61-T63, SIQ_EC_03",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_016,"Verify that Entering maximum value in the adress Field and other Valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: 100 characters repeated a
+City: ""cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","the Address value is accepted, New Address is updated. 
+When Submit is clicked,
+the customer is updated and the message ""Customer details updated Successfully!!!"" is displayed.",N/A,In Review,N/A,"T61-T63, SIQ_EC_03",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_017,Verify that a space and Numbers in the middle of the value in the Address field on the Edit Customer form,"Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""Building 5 street 10""
+City: ""cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","the Address value is accepted, New Address is updated. 
+When Submit is clicked,
+the customer is updated and the message ""Customer details updated Successfully!!!"" is displayed.",N/A,In Review,N/A,"T62,T63, SIQ_EC_06",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_018,Verify the case-sensitivity of Address field and other valid credentials on the Edit Customer form,"Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""BULDING""
+City: ""cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","the Address value is accepted ignoring the case-senstivity, New Address is updated. 
+When Submit is clicked,
+the customer is updated and the message ""Customer details updated Successfully!!!"" is displayed.",N/A,In Review,N/A,SIQ_EC_11,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_019,Verify when the Address field is left blank and other valid credentials on the Edit Customer form,"Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: """"
+City: ""cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","A generic error message is displayed under the Address field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,T61,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_020,"Verify that Entering more than maximum value in the adress Field and other Valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: 101 characters repeated a
+City: ""cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","The Address field does not accept more than 100 characters, 
+the extra character is not accepted or an error message is displayed, 
+and the over-limit value is not saved.",N/A,In Review,N/A,SIQ_EC_03,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_021,Verify that a value starting with a space in the Address field on the Edit Customer form,"Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: "" Building""
+City: ""cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","A generic error message is displayed under the Address field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,"T62, SIQ_EC_06",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_022,Verify that a value made of spaces only in the Address field on the Edit Customer form,"Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""   ""
+City: ""cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","A generic error message is displayed under the Address field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,"T61, T62",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_023,Verify that a trailing space in the Address field on the Edit Customer form,"Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""Bulding ""
+City: ""cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","Trailing Space is rejected and not trimmed automattically
+A generic error message is displayed under the Address field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,SIQ_EC_14,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_024,Verify that a special character inside the value in the Address field on the Edit Customer form,"Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""Bu!din&""
+City: ""cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","A generic error message is displayed under the Address field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,T63,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_025,Verify that a value made of special characters only in the Address field on the Edit Customer form,"Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""!@#$%^&""
+City: ""cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","A generic error message is displayed under the Address field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,T63,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_026,Verify that non-English (Arabic) characters in the Address field on the Edit Customer form,"Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""مدينه نصر""
+City: ""cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","A generic error message is displayed under the Address field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,SIQ_EC_17,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_027,"Verify that Entering minimum value in the City field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""c""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","the City value is accepted, New City is updated. 
+When Submit is clicked,
+the customer is updated and the message """"Customer details updated Successfully!!!"""" is displayed.",N/A,In Review,N/A,SIQ_EC_03,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_028,"Verify that Entering maximum value in the City field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: 25 characters repeated a
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","the City value is accepted, New City is updated. 
+When Submit is clicked,
+the customer is updated and the message """"Customer details updated Successfully!!!"""" is displayed.",N/A,In Review,N/A,SIQ_EC_03,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_029,"Verify that a space in the middle of the value in the City field and othe valid credentials 
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""New Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","the City value is accepted, New City is updated. 
+When Submit is clicked,
+the customer is updated and the message """"Customer details updated Successfully!!!"""" is displayed.",N/A,In Review,N/A,"T67, SIQ_EC_06",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_030,"Verify that leaving the City field blank and othe valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: """"
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","A generic error message is displayed under the City field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,T65,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_031,"Verify that a value starting with a space in the City field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: "" New Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","A generic error message is displayed under the City field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,"T67, SIQ_EC_06",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_032,"Verify that the value made of spaces only in the City field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""       ""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","A generic error message is displayed under the City field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,"T65, T67",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_033,"Verify that trailing space in the City field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""New Cairo ""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","Trailing Space is rejected and not trimmed automattically
+A generic error message is displayed under the City field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,SIQ_EC_14,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_034,"Verify that Entering more than maximum value in the City Field and other Valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: 26 characters repeated a
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","The City field does not accept more than 25 characters, 
+the extra character is not accepted or an error message is displayed, 
+and the over-limit value is not saved.",N/A,In Review,N/A,SIQ_EC_03,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_035,"Verify that letters and numbers together in the City field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""ca1ro""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","numbers are not allowed. 
+A generic inline error message is displayed under the City field, the field is highlighted, 
+and nothing is saved",N/A,In Review,N/A,T66,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_036,"Verify that Entering numbers only in the City field and other valid credentials 
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""12345""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","numbers are not allowed. 
+A generic inline error message is displayed under the City field, the field is highlighted, 
+and nothing is saved",N/A,In Review,N/A,T66,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_037,"Verify that a special character in the City field and other valid credentials
+ on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""c@1ro""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","Special Characters are not allowed. 
+A generic inline error message is displayed under the City field, the field is highlighted, 
+and nothing is saved",N/A,In Review,N/A,T64,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_038,"Verify that Entering non-English characters in the City field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""القاهره""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","Non-English Characters are not allowed. 
+A generic inline error message is displayed under the City field, the field is highlighted, 
+and nothing is saved",N/A,In Review,N/A,SIQ_EC_17,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_039,Verify that Entering minimum value in the State field and other valid credentials on the Edit Customer form,"Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""g""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","the State value is accepted, New State is updated. 
+When Submit is clicked,
+the customer is updated and the message """"""""Customer details updated Successfully!!!"""""""" is displayed.",N/A,In Review,N/A,SIQ_EC_03,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_040,"Verify that Entering maximum value in the State field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: 25 characters repeated a
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","the State value is accepted, New State is updated. 
+When Submit is clicked,
+the customer is updated and the message """"""""Customer details updated Successfully!!!"""""""" is displayed.",N/A,In Review,N/A,SIQ_EC_03,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_041,"Verify that a space in the middle of the value in the State field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""New TT""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","the State value is accepted, New State is updated. 
+When Submit is clicked,
+the customer is updated and the message """"""""Customer details updated Successfully!!!"""""""" is displayed.",N/A,In Review,N/A,"T70.1, SIQ_EC_06",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_042,"Verify that leaving the State field blank and othe valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: """"
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","A generic error message is displayed under the State field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,T69,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_043,"Verify that a value starting with a space in the State field and other valid credentials 
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: "" giza""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","A generic error message is displayed under the State field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,"T70.1, SIQ_EC_06",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_043,"Verify that a value made of spaces only in the State field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""     ""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","A generic error message is displayed under the State field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,"T69, T70.1",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_044,"Verify that a trailing space in the State field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""giza ""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","Trailing Space is rejected and not trimmed automattically
+A generic error message is displayed under the State field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,SIQ_EC_14,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_045,"Verify that Entering more than maximum value the State field and other valid credentials
+ on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: 26 characters repeated a
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","The State field does not accept more than 25 characters, 
+the extra character is not accepted or an error message is displayed, 
+and the over-limit value is not saved.",N/A,In Review,N/A,SIQ_EC_03,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_046,"Verify that letters and numbers together in the State field and other valid Credentials 
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""g1za""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","numbers are not allowed. 
+A generic inline error message is displayed under the State field, the field is highlighted, 
+and nothing is saved",N/A,In Review,N/A,T68,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_047,"Verify that numbers only in the State field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""12345""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","numbers are not allowed. 
+A generic inline error message is displayed under the State field, the field is highlighted, 
+and nothing is saved",N/A,In Review,N/A,T68,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_048,"Verify that a special character in the State field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""g!z@""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","Special Characters are not allowed. 
+A generic inline error message is displayed under the State field, the field is highlighted, 
+and nothing is saved",N/A,In Review,N/A,T70,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_049,"Verify that non-English characters in the State field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""الجيزه""
+PIN: ""12345""
+Telephone Number: ""201234567891""
+email ""a@a.com""","Non-English Characters are not allowed. 
+A generic inline error message is displayed under the State field, the field is highlighted, 
+and nothing is saved",N/A,In Review,N/A,SIQ_EC_17,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_050,"Verify that Entering minimum value in the Telephone Number field and other valid credentials
+ on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""0123456789""
+email ""a@a.com""","the Telephone Number value is accepted, New Telephone number is updated. 
+When Submit is clicked,
+the customer is updated and the message """"""""Customer details updated Successfully!!!"""""""" is displayed.",N/A,In Review,N/A,SIQ_EC_03,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_051,"Verify that Entering maximum value in the Telephone Number field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""012345678912345""
+email ""a@a.com""","the Telephone Number value is accepted, New Telephone number is updated. 
+When Submit is clicked,
+the customer is updated and the message """"""""Customer details updated Successfully!!!"""""""" is displayed.",N/A,In Review,N/A,SIQ_EC_03,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_052,"Verify that a country code typed as digits in the Telephone Number field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""20123456789""
+email ""a@a.com""","the Telephone Number value is accepted, New Telephone number is updated. 
+When Submit is clicked,
+the customer is updated and the message """"""""Customer details updated Successfully!!!"""""""" is displayed.",N/A,In Review,N/A,"T76, SIQ_EC_05, SIQ_EC_16",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_053,"Verify that leaving the Telephone Number field blank and othe valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: """"
+email ""a@a.com""","A generic error message is displayed under the State field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,T75,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_054,"Verify that Entering less than the minimum value in the Telephone Number field and other valid credentials
+ on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""123456789""
+email ""a@a.com""","A generic error message is displayed under the State field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,SIQ_EC_03,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_055,"Verify that Entering more than maximum value in the Telephone Number field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""0123456789123456""
+email ""a@a.com""","A generic error message is displayed under the State field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,SIQ_EC_03,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_056,"Verify that Entering letters in the Telephone Number field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""abcdefg""
+email ""a@a.com""","Letters are not allowed. 
+A generic inline error message is displayed under the Telephone Number field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,T77,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_057,"Verify that a number mixing letters and digits in the Telephone Number field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""123456789abcde""
+email ""a@a.com""","Letters are not allowed. 
+A generic inline error message is displayed under the Telephone Number field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,T77,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_058,"Verify that a special character inside the number in the Telephone Number field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""0123-456-789""
+email ""a@a.com""","Special Characters are not allowed. 
+A generic inline error message is displayed under the Telephone Number field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,T76,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_059,"Verify that the + sign in the Telephone Number field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""+12345""
+Telephone Number: ""+123456789""
+email ""a@a.com""","Special Characters are not allowed. 
+A generic inline error message is displayed under the Telephone Number field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,"T76, SIQ_EC_16",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_060,"Verify that a number made of special characters only in the Telephone Number field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""!@#$%^&*&(""
+email ""a@a.com""","Special Characters are not allowed. 
+A generic inline error message is displayed under the Telephone Number field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,T76,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_061,"Verify that a number starting with a space in the Telephone Number field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: "" 123456789""
+email ""a@a.com""","A generic error message is displayed under the State field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,T78,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_062,"Verify that a trailing space after the number in the Telephone Number field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""123456789 ""
+email ""a@a.com""","Trailing Space is rejected and not trimmed automattically
+A generic error message is displayed under the Telephone Number field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,SIQ_EC_14,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_063,"Verify that a space in the middle of the number in the Telephone Number field and other valid credentials
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""12345 6789""
+email ""a@a.com""","A generic error message is displayed under the State field, 
+the field is highlighted, and nothing is saved (the success message is not displayed).",N/A,In Review,N/A,"T76, T77",Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_064,Verify that the Reset button restores the saved customer values on the Edit Customer form,"Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Reset","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""0123456789""
+email ""a@a.com""",Reset restores the customer's original values in all Fields.,N/A,In Review,N/A,SIQ_EC_20,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_065,"Verify that the Reset button removes the error messages and restores the saved values 
+on the Edit Customer form","Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Click on Submit
+3. Click on Reset","Address: ""bu!lding""
+City: ""Cairo1""
+State: ""giza23""
+PIN: ""1234""
+Telephone Number: ""123456789""
+email ""a@a.com""",Reset removes the error messages and restores the customer's original values in the editable fields.,N/A,In Review,N/A,SIQ_EC_20,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_066,Verify that refreshing the page clears the fields on the Edit Customer form,"Windows 11, Chrome","The Manager is logged in.
+Customer exists and belongs to the logged-in Manager.
+The Edit Customer form is displayed after submitting Customer ID, 
+with the customer's saved data pre-filled.","1. Enter Valid Address, City, State, PIN, Tele 
+in their Fields
+2. Refresh the page","Address: ""building""
+City: ""Cairo""
+State: ""giza""
+PIN: ""12345""
+Telephone Number: ""0123456789""
+email ""a@a.com""",The fields are cleared and the Edit Customer form returns to its initial state.,N/A,In Review,N/A,SIQ_EC_18,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_067,Verify that the Reset button clears the Customer Id field on the Edit Customer page,"Windows 11, Chrome","The Manager is logged in.
+The Edit Customer page is displayed.","1. Enter valid Customer ID
+2. Click on Reset","Customer ID: ""12345""",The Customer Id field is cleared.,N/A,In Review,N/A,SIQ_EC_20,Functional,Muhammed,,,,,,,,,,,,,
+TC_EC_M_068,"Edit Customer : Verify that a valid six-digit PIN, including a leading zero, is saved successfully",Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. highlight the current PIN value. 
+3. Enter the new PIN instead of old one 
+4. Click Submit.","keep all exist data as it 
+PIN = 012345","the customer is updated and the message ""Customer details updated Successfully!!!"" is displayed.",N/A,In Review,N/A,T73; SIQ_EC_02; SIQ_EC_12; SIQ_EC_15,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_069,Edit Customer : Verify that a blank PIN is rejected,Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. Select the current PIN value. 
+3. Clear the PIN field.
+4. Click Submit","keep all exist data as it 
+PIN=(blank)","The PIN field shows ""A generic error message"" inline in red and is highlighted. No update is saved.",N/A,In Review,N/A,T71; SIQ_EC_10; SIQ_EC_19,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_070,Edit Customer : Verify that a five-digit PIN is rejected,Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. highlight the current PIN value. 
+3. Enter the new PIN instead of old one 
+3. Click Submit.","keep all exist data as it 
+PIN=12345 (5 digits)","The PIN field shows ""A generic error message"" inline in red and is highlighted. No update is saved.",N/A,In Review,N/A,T73; SIQ_EC_10; SIQ_EC_19,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_071,Edit Customer : Verify that the PIN field does not accept a seventh digit,Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. Enter the test PIN including the seventh digit
+2. Click on Submit","keep all exist data as it 
+PIN =0123457","The PIN field shows ""A generic error message"" inline in red and is highlighted. No update is saved.",N/A,In Review,N/A,T73; SIQ_EC_12,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_072,Edit Customer : Verify that alphabetic characters are rejected in PIN,Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. Enter the test PIN including the seventh digit
+2. Click on Submit","keep all exist data as it 
+PIN=12A345","The PIN field shows ""A generic error message"" inline in red and is highlighted on blur. No update is saved.",N/A,In Review,N/A,T71; SIQ_EC_10; SIQ_EC_13,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_073,Edit Customer : Verify that special characters are rejected in PIN,Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. Enter the test PIN including the seventh digit
+2. Click on Submit","keep all exist data as it 
+PIN=12#345","The PIN field shows ""A generic error message"" inline in red and is highlighted. No update is saved.",N/A,In Review,N/A,T72; SIQ_EC_10; SIQ_EC_19,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_074,Edit Customer : Verify that Arabic-Indic digits are rejected in PIN,Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. Enter the test PIN including the seventh digit
+2. Click on Submit",PIN=٠١٢٣٤٥; E-mail=QM23_45@gmail.com,"The PIN field shows ""A generic error message"" inline in red and is highlighted. No update is saved.",N/A,In Review,N/A,T71;,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_075,"Edit Customer : Verify that leading, internal, and trailing spaces are rejected in PIN",Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. Enter the test PIN including the seventh digit
+2. Click on Submit","keep all exist data as it 
+PIN values: "" 12345""; ""123 45""; ""12345 ""","The PIN field shows ""A generic error message"" inline in red and is highlighted. No update is saved.",N/A,In Review,N/A,T74; SIQ_EC_14; SIQ_EC_10,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_076,"Edit Customer : Verify that the current and new valid E-mail values not case sensitive if they are exactly same , including 49 are accepted",Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. Select the current E-mail value. 
+3. Enter the first  test input of E-mail value. 
+4. Click Submit. 
+5. then repeat and enter the second test input of E-mail value. 
+6. Click Submit.","keep all exist data as it 
+E-mail = QM23_45@gmail.com (current value unchanged)
+test1:   E-mail = qm23_45@GMAIL.COM (same current value with case changed)
+test2   E-mail = QA_EDIT_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA@gmail.com (49 characters)","the customer is updated and the message ""Customer details updated Successfully!!!"" is displayed.",N/A,In Review,N/A,T80; F34; SIQ_EC_02; SIQ_EC_11; SIQ_EC_21; SIQ_EC_22; SIQ_EC_23,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_077,"Edit Customer : Verify that the new valid E-mail values 50-character values, are accepted",Chrome on Windows 12,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. Select the current E-mail value. 
+3. Enter the test E-mail value. 
+4. Click Submit.","keep all exist data as it 
+QA_EDIT_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA@gmail.com (50 characters). PIN remains at its valid saved value.","the customer is updated and the message ""Customer details updated Successfully!!!"" is displayed.",N/A,In Review,N/A,T80; F34; SIQ_EC_02; SIQ_EC_11; SIQ_EC_21; SIQ_EC_22; SIQ_EC_24,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_078,Edit Customer : Verify that a blank E-mail value is rejected,Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. Select the current E-mail value. 
+3. Clear the E-mail field.
+4. Click Submit.","keep all exist data as it 
+E-mail=(blank).","The E-mail field shows ""A generic error message"" inline in red and is highlighted. No update is saved.",N/A,In Review,N/A,T79; SIQ_EC_10; SIQ_EC_19,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_079,Edit Customer : Verify that malformed E-mail formats are rejected,Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. Select the current E-mail value. 
+3. Clear the E-mail field.
+4. Click Submit.","keep all exist data as it 
+E-mail values:
+E-mail = QM23_45gmail.com
+E-mail = QM23_45@@gmail.com
+E-mail = QM23_45@ 
+E-mail = QM23_45@gmail","The E-mail field shows ""A generic error message"" inline in red and is highlighted. No update is saved.",N/A,In Review,N/A,T80; SIQ_EC_10; SIQ_EC_19; SIQ_EC_22,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_080,"Edit Customer : Verify that leading, internal, and trailing spaces are rejected in E-mail",Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. Select the current E-mail value. 
+3. Clear the E-mail field.
+4. Click Submit.","keep all exist data as it 
+E-mail values:
+E-mail = "" QM23_45@gmail.com""
+E-mail = ""QM23_45 @gmail.com""
+E-mail = ""QM23_45@gmail.com ""","The E-mail field shows ""A generic error message"" inline in red and is highlighted. No update is saved.",N/A,In Review,N/A,T80; T81; SIQ_EC_10; SIQ_EC_14; SIQ_EC_22,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_081,Edit Customer : Verify that unsupported special characters are rejected in E-mail,Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. Select the current E-mail value. 
+3. Clear the E-mail field.
+4. Click Submit.","keep all exist data as it 
+E-mail values:
+E-mail = qa^test@gmail.com
+E-mail = qa$test@gmail.com
+E-mail = qa~test@gmail.com
+E-mail = qa_test@gm-ail.com
+E-mail = qa#test@gmail.com
+E-mail = qa&test@gmail.com
+E-mail = qa!test@gmail.com
+E-mail = qa*test@gmail.com","The E-mail field shows ""A generic error message"" inline in red and is highlighted. No update is saved.",N/A,In Review,N/A,T80; SIQ_EC_10; SIQ_EC_22;,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_082,Edit Customer : Verify that non-English characters are rejected in E-mail,Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. Select the current E-mail value. 
+3. Clear the E-mail field.
+4. Click Submit.","keep all exist data as it 
+E-mail=café@gmail.com.","The E-mail field shows ""A generic error message"" inline in red and is highlighted. No update is saved.",N/A,In Review,N/A,T80; SIQ_EC_10; SIQ_EC_17,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_083,Edit Customer : Verify that a 51-character E-mail is rejected on Submit,Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. Select the current E-mail value. 
+3. Clear the E-mail field.
+4. Click Submit.","keep all exist data as it 
+E-mail=QA_EDIT_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA@gmail.com (51 characters).","The field accepts the full value during entry. After Submit, E-mail shows ""A generic error message"" inline in red and is highlighted. No update is saved.",N/A,In Review,N/A,T80; SIQ_EC_10; SIQ_EC_22;,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_084,Edit Customer : Verify that an E-mail already assigned to another customer is rejected case-insensitively,Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","1. keep the pre-filled data as it 
+2. Select the current E-mail value. 
+3. Enter the first  test input of E-mail value. 
+4. Click Submit. 
+5. then repeat and enter the second test input of E-mail value. 
+6. Click Submit.","keep all exist data as it 
+E-mail values: 
+input1: E-mail = WQR_AL23@yahoo.com
+input2: E-mail = wqr_al23@YAHOO.COM.","The duplicate address is rejected regardless of letter case. The popup displays ""A generic error message"". No update is saved.",N/A,In Review,N/A,F34; SIQ_EC_02; SIQ_EC_10; SIQ_EC_11; SIQ_EC_21,functional,Amal,,,,,,,,,,,,,
+TC_EC_M_085,Edit Customer : Verify that Reset and Refresh restore the saved PIN and E-mail values,Chrome on Windows 11,"1- Manager is logged in. 
+2- From right side bar click the Edit Customer
+3- enter Customer Id 11223 
+4- click Submit. The form displays the customer's saved data.","keep the pre-filled data as it 
+1. Select the current E-mail value. 
+2. Enter the invalid E-mail value. 
+3. Select the current PIN value. 
+4. Enter the unsaved PIN value.
+5. Click Submit. 
+6. Verify the inline E-mail error. 
+7. Click Reset. 
+8. Verify the original PIN and E-mail values are restored. 
+9. Verify the error is removed. 
+10. repeat step 1-5
+12. Refresh the page 
+13. Verify the saved PIN and E-mail values are displayed again.","keep all exist data as it 
+Original PIN=the saved six-digit PIN prefilled for Customer Id 11223; 
+original E-mail= the saved valid email prefilled for Customer Id 11223; 
+unsaved data to enter:
+PIN=012345
+E-mail=QA_REFRESH@gmail.com","if the input data was invalid it will shows ""A generic error message"" inline. 
+Reset restores the original saved PIN and E-mail and removes the error. 
+Refresh discards unsaved changes and displays the saved values.",N/A,In Review,N/A,SIQ_EC_10; SIQ_EC_18; SIQ_EC_20; SIQ_EC_22,functional,Amal,,,,,,,,,,,,,

@@ -1,0 +1,31 @@
+SIQ ID,REQ,Question,Answer,Status,Tester name
+SIQ_DW_01,"Sec. 2 (Modules table); F16-F18, F21-F22","Sec. 2 in the Req lists Deposit and Withdrawal as Manager-only modules, but Section 3.3 defines Customer rules for both.
+ Can customers deposit or withdraw? If yes, through which channel?",,Open,Mohamed Gamal
+SIQ_DW_02,"Sec. 2 (Module description); F15, F20","The module description says a manager can deposit into and withdraw from ""any account"", but F15 and F20 say an error is shown if the account is not associated with the manager.
+ Which statement is correct?",,Open,Mohamed Gamal
+SIQ_DW_03,"F15, F20","How is ""associated with the manager"" defined? Is it by branch, by region, or by the customers he created?",,Open,Mohamed Gamal
+SIQ_DW_04,"T54, T110; Sec. 3.1 (Deposit, Withdraw)","Description is mandatory. What are its minimum and maximum length, and which characters are allowed?",,Open,Mohamed Gamal
+SIQ_DW_05,"T48-T50, T104-T106","What is the Account Number format (length, numeric only, fixed or variable)? Does ""characters"" mean alphabets only? What happens with spaces or leading zeros?",,Open,Mohamed Gamal
+SIQ_DW_06,"T51-T53, T107-T109","Special characters are not allowed in Amount, which would block the decimal point. Are decimals allowed, and with how many decimal places?",,Open,Mohamed Gamal
+SIQ_DW_07,"Sec. 3.1 (Amount fields); T51, T107","What are the minimum and maximum amounts per transaction in Deposit and in Withdraw? How should zero, negative, very large, and leading-zero values (e.g. 000100) be handled?",,Open,Mohamed Gamal
+SIQ_DW_08,"Sec. 3.1 (Reset button, Deposit and Withdraw)","After the user clicks Reset on the Deposit and Withdraw pages, what should be cleared: only the entered values, or also the error messages?",,Open,Mohamed Gamal
+SIQ_DW_09,"Sec. 3.2 (T48-T54, T104-T110)","When should field validation messages (blank, special characters, letters not allowed) appear? Only after clicking Submit, or immediately when the user types or leaves a field?",,Open,Mohamed Gamal
+SIQ_DW_10,"F13, F16, F19, F21","Invalid account number is not defined. Does it mean wrong format, non-existent, or closed? Should the system show a different message for each case?",,Open,Mohamed Gamal
+SIQ_DW_11,Sec. 3.3 (F13-F22),"Which account states accept deposits and withdrawals (active, dormant, blocked, frozen, closed)? Are Saving and Current accounts treated the same? Section 3.3 (Delete Customer)
+ mentions ""active"" accounts, but the states are never defined.",,Open,Mohamed Gamal
+SIQ_DW_12,Sec. 2 (Withdrawal module),Is customer identity verification or an authorization step required before a manager withdraws cash? Is a confirmation page needed before executing a withdrawal?,,Open,Mohamed Gamal
+SIQ_DW_13,F19-F22,"The rules cover only ""invalid"" and ""not associated"" accounts. What happens if the account exists but belongs to a deleted customer, or if the user is not logged in or the session has expired?",,Open,Mohamed Gamal
+SIQ_DW_14,"Sec. 2 (Deposit, Withdrawal); Sec. 3.1","On success, what does the system show: message text, transaction ID, date and time, new balance? Is a receipt printed or emailed?",,Open,Mohamed Gamal
+SIQ_DW_15,"Sec. 2 (Deposit, Withdrawal); 
+Balance Enquiry and Statement modules","After a successful Deposit or Withdrawal, is the account balance updated immediately (real-time), or does it take time (e.g. end-of-day batch)? If there is a delay, how long,
+ and what balance does the user see in the meantime in Balance Enquiry, Mini Statement, and Customized Statement?",,Open,Mohamed Gamal
+SIQ_DW_16,"Sec. 2 (Deposit, Withdrawal)","Are SMS or email notifications sent to the customer after a deposit or withdrawal? Is an audit log kept (who, when, IP, balance before and after)?",,Open,Mohamed Gamal
+SIQ_DW_17,"Sec. 1.2; Sec. 3.3 (Deposit, Withdrawal)","What happens if two withdrawals hit the same account at the same time, or if the user double-clicks Submit? Is a duplicate transaction prevented?",,Open,Mohamed Gamal
+SIQ_DW_18,"Sec. 3.3 (Deposit, Withdrawal)","If the user refreshes the page after clicking Submit, is the transaction executed again or blocked?",,Open,Mohamed Gamal
+SIQ_DW_19,"Sec. 3.3 (Deposit, Withdrawal)","What happens if the session times out or the connection drops in the middle of a transaction? Is the transaction rolled back, and how does the user know the outcome?",,Open,Mohamed Gamal
+SIQ_DW_20,"T48-T54, T104-T110, F13-F22","What is the exact wording of each error message on the Deposit and Withdraw pages, 
+and if a form has more than one error, should all errors be shown together or only the first one?",,Open,Mohamed Gamal
+SIQ_DW_21,"T48-T54, T104-T110, F13-F22","How should error messages be displayed on the Deposit and Withdraw pages: as a pop-up alert, as text under the field, or by highlighting the field? Is the display style the same for all errors?",,Open,Mohamed Gamal
+SIQ_DW_22,"Sec. 3.1 (Deposit, Withdraw)","If the page is refreshed before clicking Submit, are the entered values cleared or kept?",,Open,Mohamed Gamal
+SIQ_DW_23,"T51-T53, T107-T109","Are decimal numbers allowed in the Amount field? If yes, how many digits are allowed after the decimal point?",,Open,Mohamed Gamal
+SIQ_DW_24,"T51-T53, T107-T109","If the user enters more digits after the decimal point than allowed, what should happen: show an error, round the value, or cut the extra digits?",,Open,Mohamed Gamal

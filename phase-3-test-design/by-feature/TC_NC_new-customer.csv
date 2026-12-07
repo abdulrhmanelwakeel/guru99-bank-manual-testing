@@ -1,0 +1,709 @@
+TestCase ID,Test Cases Title / Objective,Env,Pre-condition,Steps,Test Data,Expected Results,Post Cond,TC Status,Attachment,Requirement ID,Type,Tester,Review Comments,,,,,,,,,,,,
+TC_NC_M_001,Verify that State field accept exact 25 character in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: North Carolina Territory
+PIN: 123789
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A success message ""Customer Registered Successfully!!!"" is displayed with the generated 5-digit Customer ID and the entered customer details",Delete the test account created for this scenario,In Review,,"SIQ_NC_12, T15, T16, T17, T17.1",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_002,Verify that State field does not accept more than 25 character in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: North Carolina Territoryy
+PIN: 123789
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"SIQ_NC_12, T15, T16, T17, T17.1",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_003,Verify that State field does not accept Numbers in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: North Carolina34
+PIN: 123789
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"T15, SIQ_NC_20",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_004,Verify that State field shouldn't be blank in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Don't Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+PIN: 123789
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"T16, SIQ_NC_21",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_005,Verify that the first character in State field shouldn't be a space in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina Territor""
+PIN: 123789
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"T17.1, SIQ_NC_22",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_006,Verify that the characters in State field must be only English characters in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: ""القاهرة""
+PIN: 123789
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"T15, T17, SIQ_NC_23",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_007,Verify that State field does not accept Special characters in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina Territo#@r""
+PIN: 123789
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"T16, T17",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_008,Verify that PIN field  accept EXACT 6 digits in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: 023789
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A success message ""Customer Registered Successfully!!!"" is displayed with the generated 5-digit Customer ID and the entered customer details",Delete the test account created for this scenario,In Review,,"SIQ_NC_27, T21, SIQ_NC_45",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_009,Verify that PIN field does not accept characters in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: 12378R
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"T18, SIQ_NC_24",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_010,Verify that PIN field does not accept more than 6 digits in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: 1237888
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"SIQ_NC_27, T21",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_011,Verify that PIN field does not accept less than 6 digits in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: 12378
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"SIQ_NC_27, T22",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_012,Verify that PIN field does not accept being empty in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Don't Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: 
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"T19, SIQ_NC_25",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_013,Verify that PIN field does not accept special characters in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: 12378@
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"T20, SIQ_NC_26",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_014,Verify that the first character in PIN field shouldn't be a space in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 123789""
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"T22, SIQ_NC_28",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_015,Verify that PIN field  accept only English digits and not accept  Arabic-Indic digits in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: ""١٢٣٤٥٦""
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"T18, T21, SIQ_NC_29",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_016,Verify that PIN field does not accept characters in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 12378A""
+Mobile Number: 01075984712
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,T18,Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_017,Verify that Telephone Number  field accept 10 digits in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 112378""
+Mobile Number: 0107598471
+Email: habiba1@gmail.com","A success message ""Customer Registered Successfully!!!"" is displayed with the generated 5-digit Customer ID and the entered customer details",Delete the test account created for this scenario,In Review,,SIQ_NC_13,Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_018,Verify that Telephone Number  field accept 15 digits in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 123789""
+Mobile Number: 010759847114789
+Email: habiba1@gmail.com","A success message ""Customer Registered Successfully!!!"" is displayed with the generated 5-digit Customer ID and the entered customer details",Delete the test account created for this scenario,In Review,,SIQ_NC_13,Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_019,Verify that Telephone Number field does not accept 9 digits in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 123789""
+Mobile Number: 010759847
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,SIQ_NC_13,Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_020,Verify that Telephone Number  field does not accept 16 digits in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 123789""
+Mobile Number: 0107598471178954
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,SIQ_NC_13,Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_021,Verify that Telephone Number  field does not accept Special characters in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 123789""
+Mobile Number: +0107598471
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"T24, SIQ_NC_14, SIQ_NC_31",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_022,Verify that Telephone Number  field does not accept letters in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 1123789""
+Mobile Number: A0107598471
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"T25, SIQ_NC_32",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_023,Verify that Telephone Number field does not accept being empty in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Don't Enter Mobile Number
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 1123789""
+Mobile Number: 
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"T23, SIQ_NC_30",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_024,Verify that multiple customers can have the same Telephone Number,Chrome Browser,"1- A customer account should already exist with the Telephone Number specified in the Test Data
+2- Manager must be logged in and in new customer page","1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number 
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 1123789""
+Exist Mobile Number: 01014789632
+New Mobile Number: 01014789632
+Email: habiba1@gmail.com","A success message ""Customer Registered Successfully!!!"" is displayed with the generated 5-digit Customer ID and the entered customer details",Delete the test account created for this scenario,In Review,,SIQ_NC_15,Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_025,Verify that the first character in Telephone Number field shouldn't be a space in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number 
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 1123789""
+Mobile Number:"" 0101478956247"" 
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"SIQ_NC_33, T26",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_026,Verify that Telephone Number field  accept only English digits and not accept  Arabic-Indic digits in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number 
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 1123789""
+Mobile Number:""٠١٠٢٣٤٥٦٧٨٩٠٢"" 
+Email: habiba1@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"SIQ_NC_34, T25",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_027,Verify that Email field does not accept being empty in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number 
+9- Don't Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 1123789""
+Mobile Number:""0101478956247"" 
+Email:","A  generic error message ""Enter valid data"" is displayed",,In Review,,"SIQ_NC_36, T27",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_028,Verify that Email field does not accept invalid format  in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number 
+9- Don't Enter Email with valid format (name@domain.ext)
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 1123789""
+Mobile Number:""0101478956247"" 
+Email: habiba@.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"SIQ_NC_37, SIQ_NC_35, T28",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_029,Verify that the system does not allow registering an Email ID that is already used by a customer under a different Manager,Chrome Browser,"1- A customer account should already exist under Manager 1 with the Email ID specified in the Test Data
+2-Log in using different Manager (Manager 2's) account
+3- Navigate to the Add Customer page","1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number 
+9- Enter Email
+10- Enter Submit button","Manager 1 Email: habiba@gmail.com
+Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 1123789""
+Mobile Number:""0101478956247"" 
+Manager 2 Email: habiba@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"F33, SIQ_NC_16",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_030,Verify that Email ID field accept 50 character in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number 
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 1123789""
+Mobile Number:""0101478956247"" 
+Email: abcdefghijklmnopqrstuvwxyzabcdefghijklmn@gmail.com","A success message ""Customer Registered Successfully!!!"" is displayed with the generated 5-digit Customer ID and the entered customer details",Delete the test account created for this scenario,In Review,,"T28, SIQ_NC_18",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_031,Verify that Email ID field does not accept 51 character in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number 
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 1123789""
+Mobile Number:""0101478956247"" 
+Email: abcdefghijklnmnopqrstuvwxyzabcdefghijklmn@gmail.com","A  generic error message ""Enter valid data"" is displayed",,In Review,,"T28, SIQ_NC_18",Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_032,Verify that the first character in Email  field shouldn't be a space in new customer page,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number 
+9- Enter Email
+10- Enter Submit button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 1123789""
+Mobile Number:""0101478956247"" 
+Email: "" abcdefghijklnmnotuvwxyzabcdefghijklmn@gmail.com""","A  generic error message ""Enter valid data"" is displayed",,In Review,,T29,Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_033,Verify that all input fields are cleared after successfully adding a new customer.,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number 
+9- Enter Email
+10- Enter Submit button
+11- Verify that the success page displays the newly added customer details.
+12- Return to the Add Customer form.","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 1123789""
+Mobile Number:""0101478956247"" 
+Email: ""abcdef@gmail.com""","11- all input fields are cleared. The success page displays the newly added customer details.
+12- all fields are empty.",Delete the test account created for this scenario,In Review,,SIQ_NC_39,Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_034,Verify that the Reset button clears all entered data and restores the default values.,Chrome Browser,Manager must be logged in and in new customer page,"1- Enter Customer Name
+2- Choose Gender
+3- Enter Date of Birth
+4- Enter the Address
+5- Enter City
+6- Enter State
+7- Enter PIN
+8- Enter Mobile Number 
+9- Enter Email
+10- Enter Reset button","Customer Name: Habiba Ali
+Gender: Female
+Date of Birth: 03/15/2005
+Address: 38 zhoor street
+City: Maadi
+State: "" North Carolina""
+PIN: "" 1123789""
+Mobile Number:""0101478956247"" 
+Email: ""abcdef@gmail.com""","All entered data is cleared, all error messages are removed, and the form is restored to its default state, with Gender set to Male.",,In Review,,SIQ_NC_40,Functional,Habiba,,,,,,,,,,,,,
+TC_NC_M_035,Verify that the New Customer page opens with all fields,Google Chrome 27+,Guru99 Bank site is open; manager logged in.,1. Click 'New Customer' in the Manager menu.,-,"New Customer page opens with Customer Name, Gender (radio buttons Male / Female), Date of Birth (date picker, MM/DD/YYYY), Address, City, State, PIN, Telephone Number, Email Id, Submit and Reset.",-,In Review,,"SRS 3.1; SIQ_NC_02, SIQ_NC_06",Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_036,Verify that a customer is registered with all valid data (E2E),Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Fill all fields with valid values.
+ 2. Click Submit.","Customer Name = Ahmed Ali, Gender = Male, Date of Birth = 05/15/1995, Address = 12 Tahrir Street, City = Cairo, State = Giza, PIN = 123456, Telephone = 01012345678, Email = ahmed.ali01@test.com",Success message 'Customer Registered Successfully!!!' is displayed with the generated 5-digit Customer ID and the entered customer details.,Customer is created; delete the test customer after the test.,In Review,,"SRS 2 - New Customer, T4-T16, T17.1, F33; SIQ_NC_38, SIQ_NC_42",Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_037,Verify that Submit with all fields empty shows an error under every mandatory field,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Leave all fields empty.
+ 2. Click Submit.",All fields blank,Submit is clickable; an inline red error is displayed under each mandatory field and the fields are highlighted.,Customer is not registered.,In Review,,"T6, T8, T12, T16; SIQ_NC_03, SIQ_NC_43, SIQ_NC_44",Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_038,Verify that the error appears when leaving an empty field (on blur),Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Click Customer Name.
+ 2. Leave it empty.
+ 3. Press Tab (do not click Submit).",Customer Name = (blank),Message 'Customer name must not be blank' is displayed under the field before Submit.,-,In Review,,"T6; SIQ_NC_43, SIQ_NC_44",Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_039,Verify that Customer Name does not accept being empty,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Customer Name.
+ 2. Press Tab.",Customer Name = (blank),Message 'Customer name must not be blank' is displayed.,-,In Review,,T6,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_040,Verify that Customer Name with spaces only is treated as blank,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Customer Name.
+ 2. Press Tab.",Customer Name = ' ' (3 spaces),Treated as blank: an error message is displayed under Customer Name.,-,In Review,,T6; SIQ_NC_19,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_041,Verify that Customer Name does not accept numbers,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Customer Name.
+ 2. Press Tab.",Customer Name = Ahmed123,Message 'Numbers are not allowed' is displayed.,-,In Review,,T4,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_042,Verify that Customer Name does not accept special characters,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Customer Name.
+ 2. Press Tab.",Customer Name = Ahmed@#,Message 'Special characters are not allowed' is displayed.,-,In Review,,T5,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_043,Verify that the first character in Customer Name cannot be a space,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Customer Name.
+ 2. Press Tab.",Customer Name = ' Ahmed',Message 'First character cannot have space' is displayed.,-,In Review,,T7,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_044,Verify that Customer Name does not accept a trailing space,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Customer Name.
+ 2. Press Tab.",Customer Name = 'Ahmed ',A generic error message is displayed (trailing space is not trimmed).,-,In Review,,T7; SIQ_NC_46,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_045,Verify that Customer Name accepts a space between words,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Customer Name.
+ 2. Press Tab.",Customer Name = Ahmed Ali,No error message is displayed.,-,In Review,,T4-T7; SIQ_NC_08,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_046,Verify that Customer Name accepts exactly 25 characters (boundary),Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Customer Name.
+ 2. Press Tab.",Customer Name = Abdelrahman Mohamed Yasse (25 characters),No error message is displayed.,-,In Review,,T4-T7; SIQ_NC_09,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_047,Verify that Customer Name does not accept 26 characters (boundary),Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Customer Name.
+ 2. Press Tab.",Customer Name = Abdelrahman Mohamed Yasser (26 characters),An error message is displayed (maximum 25 characters).,-,In Review,,T4-T7; SIQ_NC_09,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_048,Verify that Gender is Male by default,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,1. Look at the Gender radio buttons.,-,Male is selected by default; Female is not selected.,-,In Review,,"SRS 3.1; SIQ_NC_01, SIQ_NC_02",Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_049,Verify that a customer can be registered with Gender Female,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Fill all fields with valid values and select Female.
+ 2. Click Submit.","Customer Name = Ahmed Ali, Gender = Female, Date of Birth = 05/15/1995, Address = 12 Tahrir Street, City = Cairo, State = Giza, PIN = 123456, Telephone = 01012345678, Email = ahmed.ali01@test.com",Customer is registered; the success page shows Gender = Female.,Customer is created; delete the test customer after the test.,In Review,,SRS 3.1; SIQ_NC_02,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_050,Verify that only one Gender option can be selected,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Select Male.
+ 2. Select Female.",-,Selecting Female clears Male; only one option is selected at a time.,-,In Review,,SRS 3.1; SIQ_NC_02,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_051,Verify that Date of Birth does not accept being empty,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Fill all fields with valid values except the field under test.
+ 2. Click Submit.",Date of Birth = (blank); other fields valid,An error message is displayed under Date of Birth.,Customer is not registered.,In Review,,SRS 3.1; SIQ_NC_03,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_052,Verify that Date of Birth does not accept a future date,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Fill all fields with valid values except the field under test.
+ 2. Click Submit.",Date of Birth = tomorrow's date; other fields valid,A generic error message is displayed.,Customer is not registered.,In Review,,SRS 3.1; SIQ_NC_04,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_053,Verify that Date of Birth = today is rejected (age 0),Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Fill all fields with valid values except the field under test.
+ 2. Click Submit.",Date of Birth = today's date; other fields valid,A generic error message is displayed (minimum age is 18).,Customer is not registered.,In Review,,SRS 3.1; SIQ_NC_05,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_054,Verify that a customer exactly 18 years old is accepted (boundary),Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Fill all fields with valid values except the field under test.
+ 2. Click Submit.",Date of Birth = today minus 18 years (e.g. today 11/28/2026 -> 11/28/2008); other fields valid,Customer is registered successfully.,Customer is created; delete the test customer after the test.,In Review,,SRS 3.1; SIQ_NC_05,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_055,Verify that a customer one day younger than 18 is rejected (boundary),Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Fill all fields with valid values except the field under test.
+ 2. Click Submit.",Date of Birth = today minus 18 years plus 1 day (e.g. 11/29/2008); other fields valid,A generic error message is displayed (minimum age is 18).,Customer is not registered.,In Review,,SRS 3.1; SIQ_NC_05,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_056,Verify that a customer exactly 100 years old is accepted (boundary),Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Fill all fields with valid values except the field under test.
+ 2. Click Submit.",Date of Birth = today minus 100 years (e.g. 11/28/1926); other fields valid,Customer is registered successfully.,Customer is created; delete the test customer after the test.,In Review,,SRS 3.1; SIQ_NC_05,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_057,Verify that a customer 101 years old is rejected (boundary),Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Fill all fields with valid values except the field under test.
+ 2. Click Submit.",Date of Birth = today minus 101 years (e.g. 11/28/1925); other fields valid,A generic error message is displayed (maximum age is 100).,Customer is not registered.,In Review,,SRS 3.1; SIQ_NC_05,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_058,Verify that Address does not accept being empty,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Address.
+ 2. Press Tab.",Address = (blank),Message 'Address Field must not be blank' is displayed.,-,In Review,,T8,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_059,Verify that Address with spaces only is treated as blank,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Address.
+ 2. Press Tab.",Address = ' ' (3 spaces),Treated as blank: an error message is displayed under Address.,-,In Review,,T8; SIQ_NC_19,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_060,Verify that the first character in Address cannot be a space,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Address.
+ 2. Press Tab.",Address = ' 12 Tahrir Street',Message 'First character can not have space' is displayed.,-,In Review,,T9,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_061,Verify that Address does not accept special characters,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Address.
+ 2. Press Tab.",Address = Tahrir@Street#5,Message 'Special characters are not allowed' is displayed.,-,In Review,,T10,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_062,Verify that Address accepts numbers with letters,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Address.
+ 2. Press Tab.",Address = 12 Tahrir Street Apt 5,No error message is displayed.,-,In Review,,T8-T10; SIQ_NC_07,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_063,Verify that Address does not accept a trailing space,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Address.
+ 2. Press Tab.",Address = '12 Tahrir Street ',A generic error message is displayed (trailing space is not trimmed).,-,In Review,,T9; SIQ_NC_46,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_064,Verify that Address accepts exactly 100 characters (boundary),Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Address.
+ 2. Press Tab.","Address = 100 characters of letters, digits and spaces",No error message is displayed.,-,In Review,,T8-T10; SIQ_NC_10,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_065,Verify that Address does not accept 101 characters (boundary),Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in Address.
+ 2. Press Tab.","Address = 101 characters of letters, digits and spaces",An error message is displayed (maximum 100 characters).,-,In Review,,T8-T10; SIQ_NC_10,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_066,Verify that City does not accept being empty,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in City.
+ 2. Press Tab.",City = (blank),Message 'City Field must not be blank' is displayed.,-,In Review,,T12,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_067,Verify that City with spaces only is treated as blank,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in City.
+ 2. Press Tab.",City = ' ' (3 spaces),Treated as blank: an error message is displayed under City.,-,In Review,,T12; SIQ_NC_19,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_068,Verify that City does not accept special characters,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in City.
+ 2. Press Tab.",City = Cairo#,Message 'Special character are not allowed' is displayed.,-,In Review,,T11,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_069,Verify that City does not accept numbers,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in City.
+ 2. Press Tab.",City = Cairo2,Message 'Numbers are not allowed' is displayed.,-,In Review,,T13,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_070,Verify that the first character in City cannot be a space,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in City.
+ 2. Press Tab.",City = ' Cairo',Message 'First character can not have space' is displayed.,-,In Review,,T14,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_071,Verify that City does not accept a trailing space,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in City.
+ 2. Press Tab.",City = 'Cairo ',A generic error message is displayed (trailing space is not trimmed).,-,In Review,,T14; SIQ_NC_46,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_072,Verify that City accepts two words,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in City.
+ 2. Press Tab.",City = New Cairo,No error message is displayed.,-,In Review,,T11-T14; SIQ_EC_06,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_073,Verify that City accepts exactly 25 characters (boundary),Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in City.
+ 2. Press Tab.",City = Abcdefghijklmnopqrstuvwxy (25 letters),No error message is displayed.,-,In Review,,T11-T14; SIQ_NC_11,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_074,Verify that City does not accept 26 characters (boundary),Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in City.
+ 2. Press Tab.",City = Abcdefghijklmnopqrstuvwxyz (26 letters),An error message is displayed (maximum 25 characters).,-,In Review,,T11-T14; SIQ_NC_11,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_075,Verify that State does not accept a trailing space,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in State.
+ 2. Press Tab.",State = 'Giza ',A generic error message is displayed (trailing space is not trimmed).,-,In Review,,T17.1; SIQ_NC_46,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_076,Verify that State with spaces only is treated as blank,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in State.
+ 2. Press Tab.",State = ' ' (3 spaces),Treated as blank: a generic error message is displayed under State (SRS T16: 'State must not be blank'; SIQ_NC_21: generic error message).,-,In Review,,"T16; SIQ_NC_19, SIQ_NC_21",Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_077,Verify that State accepts two words,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open.,"1. Enter the value in State.
+ 2. Press Tab.",State = North Sinai,No error message is displayed.,-,In Review,,"T15, T16, T17.1; SIQ_EC_06",Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_078,Verify that an Email already used by another customer of the same manager is rejected,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open; a customer of this manager already uses existing.c1@test.com.,"1. Fill all fields with valid values except the field under test.
+ 2. Click Submit.",Email = existing.c1@test.com; other fields valid,A generic error message is displayed as a popup alert (Email Id already exists).,Customer is not registered.,In Review,,F33; SIQ_NC_44,Functional,Esraa,,,,,,,,,,,,,
+TC_NC_M_079,Verify that the duplicate Email check is case-insensitive,Google Chrome 27+,Guru99 Bank site is open; manager logged in; New Customer page open; a customer already uses existing.c1@test.com.,"1. Fill all fields with valid values except the field under test.
+ 2. Click Submit.",Email = EXISTING.C1@TEST.COM; other fields valid,A generic error message is displayed as a popup alert (email comparison is case-insensitive).,Customer is not registered.,In Review,,F33; SIQ_NC_17,Functional,Esraa,,,,,,,,,,,,,

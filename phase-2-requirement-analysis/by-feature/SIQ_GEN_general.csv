@@ -1,0 +1,9 @@
+SIQ ID,REQ,Question,Answer,Status,Tester name
+SIQ_GEN_01,"FT, DEP, WD – Amount fields","What are the validation rules for amount fields? Are decimals, zero, negative values, and maximum amounts allowed?",,Open,Abdulrhman
+SIQ_GEN_02,T91 vs. SRS 3.1,"T91 validates the Description field, but Description is not listed in SRS 3.1. Does the Fund Transfer form actually contain a Description field?",,Open,Abdulrhman
+SIQ_GEN_03,F9–F12,"For Customer Fund Transfer, is the payer/source account number entered manually by the customer or pre-selected by the system?",,Open,Abdulrhman
+SIQ_GEN_04,SRS 2.0,"it mentioned logout feature, but it is missed from the mockup and requirments",,Open,Amal
+SIQ_GEN_05,general,Does Reset clear all  fields and any displayed error messages? Does it ask for confirmation?,,Open,Mariam
+SIQ_GEN_06,general,Are there any restrictions on managers' permissions when accessing customers account ?,,Open,Roaa
+SIQ_GEN_07,Banking_Mockups.pdf pp.1–4; SRS 3.1; SIQ_FT_01,"The mockups show only Login, the Manager and Customer home pages, New Customer, New Account, Mini Statement and Customized Statement. There are no mockups for Edit Customer, Delete Customer, Edit Account, Delete Account, Deposit, Withdrawal, Fund Transfer, Change Password and Balance Enquiry. Is the SRS 3.1 field list (labels and order) the reference for these pages, as answered for Fund Transfer in SIQ_FT_01?",,Open,Abdulrhman
+SIQ_GEN_08,"SIQ_DW_21, SIQ_EC_10 vs SIQ_DA_04, SIQ_EA_07","Business errors (account or customer does not exist, or is not associated with the Manager) are answered differently: SIQ_DW_21 and SIQ_EC_10 say a popup alert, while SIQ_DA_04 and SIQ_EA_07 say inline text under the field. Is the display style different per page, or should all pages use one style? If one, which?",,Open,Abdulrhman

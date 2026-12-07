@@ -1,0 +1,45 @@
+TestCase ID,Test Cases Title / Objective,Env,Pre-condition,Steps,Test Data,Expected Results,Post Cond,TC Status,Attachment,Requirement ID,Type,Tester,Review Comments,,,,,,,,,,,,
+TC_MS_M_C_001,Verify the registration on the account no field with valid account number (Exactly 6 digits),"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :123456,redirect to result page,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_002,Verify the system behavior with valid account number (Exactly 6 digits) with 5 previous transactions is entered and verify that the transactions displayed from newest to oldest.,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :123457,redirect to result page and a list of only these 2 transfers will display from newest to oldest.,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_003,Verify the system behavior with valid account number (Exactly 6 digits) with 20 previous transactions is entered,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :123458,redirect to result page and a list of last 5 transfers will display from newest to oldest.,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_004,Verify the system behavior with valid account number (Exactly 6 digits) with 2 previous transactions is entered,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :123459,redirect to result page and a list of last 5 transfers will display from newest to oldest.,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_005,Verify the registration on the account no field with invalid account number (more than 6 digits),"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter invalid account number in account no field
+2- clicks Submit button",account no :123456788,a generic error Message displayed,NA,In Review,,"F43 , F46",Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_006,Verify the registration on the account no field with invalid account number (less than 6digits),"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter invalid account number in account no field
+2- clicks Submit button",account no :123,a generic error Message displayed,NA,In Review,,"F43 , F46",Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_007,Verify the registration on the account no field with invalid account number with characters,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter invalid account number in account no field
+2- clicks Submit button",account no :123roa,a generic error Message displayed,NA,In Review,,T96,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_008,Verify the registration on the account no field with invalid account number with Special character,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter invalid account number in account no field
+2- clicks Submit button",account no :123$#*,a generic error Message displayed,NA,In Review,,"T95 ,F43 , F46",Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_009,Verify the registration on the account no field with blank account no,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- do not enter any data in account no field
+2- clicks Submit button",account no :,a generic error Message displayed,NA,In Review,,"T94,F43 , F46",Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_010,Verify system behavior when entering a valid account number with space,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1-  enter valid account number in account no field with space
+2- clicks Submit button",account no :        123456,a generic error Message displayed,NA,In Review,,F43,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_011,Verify that the system behavior when a valid account number with no previous transactions is entered,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :213344,a generic error Message displayed,NA,In Review,,F44,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_012,Verify that all Mini Statement details are displayed correctly and the current balance is displayed,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :213345,"Transaction ID, Date, Type (Deposit/Withdrawal/Transfer), Amount and Description displayed 
+and The current balance is shown above the transactions.",NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_013,Verify system behavior when entering an account number that not exist in account no field,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter eny account number that not exist
+2- clicks Submit button",account no :987675,a generic error Message displayed,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_014,Verify system behavior when the manager enters an account not associate with manager itself in account no field,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :213345,a generic error Message displayed,NA,In Review,,F45,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_C_015,Verify system behavior when the customer enters an account associate with customer itself in account no field,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :654432,a generic error Message displayed,NA,In Review,,F47,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_016,Verify system behavior when the customer and the manager enter the same valid account associate with manager itself in account no field,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- manger : enter valid account number in account no field
+2- clicks Submit button
+3- customer : enter valid account number in account no field
+4- clicks Submit button",account no :654432 for both customer and manager,The same information is displayed to both Customer and Manager.,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_017,Verify system behavior when the customer or the manager try to modify or delete the transactions,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :654432,transactions cannot be modified or deleted by anyone.,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_C_018,Verify system behavior when the customer enters an account number for another customer in account no field,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter valid account number in account no field
+2- clicks Submit button",account no :763462,"The request is rejected, a generic error message is displayed and no data is shown.",NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_019,Verify system behavior when the customer or the manager click recet after entered a valid or invalid data in the account no field,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter account number in account no field
+2- clicks recet button",account no :763462,all entered values will be cleared,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,
+TC_MS_M_C_020,Verify system behavior when the customer or the manager click recet after entered a invalid data in the account no field,"Windows 11, Chrome Browser",log in in the banking website and select mini statment opition,"1- enter invalid account number in account no field
+2- clicks Submit button
+3- clicks recet button",account no :    123 456,all entered values and any displayed error messages will be cleared,NA,In Review,,NA,Functional,Roaa Tarek,,,,,,,,,,,,,

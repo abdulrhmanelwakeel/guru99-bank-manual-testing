@@ -1,0 +1,152 @@
+TestCase ID,Test Cases Title / Objective,Env,Pre-condition,Steps,Test Data,Expected Results,Post Cond,TC Status,Attachment,Requirement ID,Type,Tester,Review Comments,,,,,,,,,,,,
+TC_LOGIN_001,Login: Verify that valid Manager and Customer credentials allow login at valid password-length boundaries,Chrome on Windows 11,"From the application entry page, click the Login hyperlink to open the Login page.","1. Verify the UserID field is displayed. 
+2. Verify the Password field is displayed. 
+3. Verify the LOGIN button is displayed. 
+4. Verify the RESET button is displayed. 
+5. Verify there is no role selector, hint icon, placeholder guidance, registration control, or Forgot Password option. 
+6. Enter the UserID from the current data pair. 
+7. Enter the Password from the current data pair. 
+9. Verify the Password value is masked as bullets. 
+10. Click LOGIN. 
+11. Verify the home page for the matching role.",Manager: UserID=mngr_112233; Password=OPk#24 (6 chars),redirection to Manager Homepage of Guru99 Bank,N/A,In Review,N/A,SRS §2; T92; T93; SIQ_LOG_02; SIQ_LOG_05; SIQ_LOG_06; SIQ_LOG_07; SIQ_LOG_08 ;SIQ_LOG_09; SIQ_LOG_10 ; SIQ_LOG_11 ; SIQ_LOG_12; SIQ_LOG_13 ; SIQ_LOG_14; SIQ_LOG_15; SIQ_LOG_16 ; SIQ_LOG_17; SIQ_LOG_18; SIQ_LOG_21,functional,Amal,,,,,,,,,,,,,
+TC_LOGIN_002,Login: Verify that valid Manager and Customer credentials allow login at valid password-length boundaries,Chrome on Windows 11,"From the application entry page, click the Login hyperlink to open the Login page.","1. Verify the UserID field is displayed. 
+2. Verify the Password field is displayed. 
+3. Verify the LOGIN button is displayed. 
+4. Verify the RESET button is displayed. 
+5. Verify there is no role selector, hint icon, placeholder guidance, registration control, or Forgot Password option. 
+6. Enter the UserID from the current data pair. 
+7. Enter the Password from the current data pair. 
+9. Verify the Password value is masked as bullets. 
+10. Click LOGIN. 
+11. Verify the home page for the matching role.",Customer: UserID=11223; Password=Ci#1225 (7 chars),redirection to Customer Homepage of Guru99 Bank,N/A,In Review,N/A,SRS §2; T92; T93; SIQ_LOG_02; SIQ_LOG_05; SIQ_LOG_06; SIQ_LOG_07; SIQ_LOG_08 ;SIQ_LOG_09; SIQ_LOG_10 ; SIQ_LOG_11 ; SIQ_LOG_12; SIQ_LOG_13 ; SIQ_LOG_14; SIQ_LOG_15; SIQ_LOG_16 ; SIQ_LOG_17; SIQ_LOG_18; SIQ_LOG_21,functional,Amal,,,,,,,,,,,,,
+TC_LOGIN_003,Login: Verify that valid Manager and Customer credentials allow login at valid password-length boundaries,Chrome on Windows 11,"From the application entry page, click the Login hyperlink to open the Login page.","1. Verify the UserID field is displayed. 
+2. Verify the Password field is displayed. 
+3. Verify the LOGIN button is displayed. 
+4. Verify the RESET button is displayed. 
+5. Verify there is no role selector, hint icon, placeholder guidance, registration control, or Forgot Password option. 
+6. Enter the UserID from the current data pair. 
+7. Enter the Password from the current data pair. 
+9. Verify the Password value is masked as bullets. 
+10. Click LOGIN. 
+11. Verify the home page for the matching role.",Customer: UserID=25836; Password=LOBank#60266 (12 chars).,redirection to Customer Homepage of Guru99 Bank,N/A,In Review,N/A,SRS §2; T92; T93; SIQ_LOG_02; SIQ_LOG_05; SIQ_LOG_06; SIQ_LOG_07; SIQ_LOG_08 ;SIQ_LOG_09; SIQ_LOG_10 ; SIQ_LOG_11 ; SIQ_LOG_12; SIQ_LOG_13 ; SIQ_LOG_14; SIQ_LOG_15; SIQ_LOG_16 ; SIQ_LOG_17; SIQ_LOG_18; SIQ_LOG_21,functional,Amal,,,,,,,,,,,,,
+TC_LOGIN_004,Login: Verify that Login rejects a blank UserID and RESET clears fields and errors,Chrome on Windows 11,"From the application entry page, click the Login hyperlink to open the Login page.","1. Verify the UserID field is displayed. 
+2. Verify the Password field is displayed. 
+3. Verify the LOGIN button is displayed. 
+4. Verify the RESET button is displayed. 
+5. Verify there is no role selector, hint icon, placeholder guidance, registration control, or Forgot Password option. 
+6. Leave UserID blank. 
+7. Enter a Password. 
+8. Click LOGIN. 
+9. Verify the displayed error. 
+10. Click RESET. 
+11. Verify UserID is blank. 
+12. Verify Password is blank. 
+13. Verify the error is removed.",UserID=(blank); Password=OPk#24,"The error text is ""A generic error message"". RESET leaves both fields blank and removes the displayed error.",N/A,In Review,N/A,T92; SIQ_LOG_03; SIQ_LOG_13; SIQ_LOG_14,functional,Amal,,,,,,,,,,,,,
+TC_LOGIN_005,Login: Verify that Login rejects a blank Password,Chrome on Windows 11,"From the application entry page, click the Login hyperlink to open the Login page.","1. Verify the UserID field is displayed. 
+2. Verify the Password field is displayed. 
+3. Verify the LOGIN button is displayed. 
+4. Verify the RESET button is displayed. 
+5. Verify there is no role selector, hint icon, placeholder guidance, registration control, or Forgot Password option. 
+6. Enter UserID
+7. Leave Password blank
+8. Click LOGIN. 
+9. Verify the displayed error.",UserID=mngr_112233; Password=(blank),"The error text is ""A generic error message"". Login does not succeed.",N/A,In Review,N/A,T93; SIQ_LOG_14,functional,Amal,,,,,,,,,,,,,
+TC_LOGIN_006,Login: Verify that Login rejects a Customer UserID one digit below the required length,Chrome on Windows 11,"From the application entry page, click the Login hyperlink to open the Login page.","1. Verify the UserID field is displayed. 
+2. Verify the Password field is displayed. 
+3. Verify the LOGIN button is displayed. 
+4. Verify the RESET button is displayed. 
+5. Verify there is no role selector, hint icon, placeholder guidance, registration control, or Forgot Password option. 
+6. Enter the UserID from the current data pair. 
+7. Enter the Password from the current data pair. 
+8. Verify the Password value is masked as bullets. 
+9. Click LOGIN.",UserID=1122 (4 digits); Password=Ci#1225,"The error text is ""A generic error message"". The invalid UserID is shown with red error text and a red field border.",N/A,In Review,N/A,SIQ_LOG_05; SIQ_LOG_07; SIQ_LOG_09; SIQ_LOG_13; SIQ_LOG_14,functional,Amal,,,,,,,,,,,,,
+TC_LOGIN_007,Login: Verify that Login rejects a Customer UserID one digit above the required length,Chrome on Windows 11,"From the application entry page, click the Login hyperlink to open the Login page.","1. Verify the UserID field is displayed. 
+2. Verify the Password field is displayed. 
+3. Verify the LOGIN button is displayed. 
+4. Verify the RESET button is displayed. 
+5. Verify there is no role selector, hint icon, placeholder guidance, registration control, or Forgot Password option. 
+6. Enter the UserID from the current data pair. 
+7. Enter the Password from the current data pair. 
+8. Verify the Password value is masked as bullets. 
+9. Click LOGIN.",UserID=112233 (6 digits); Password=Ci#1225,"The error text is ""A generic error message"". Login does not succeed.",N/A,In Review,N/A,SIQ_LOG_05; SIQ_LOG_07; SIQ_LOG_09; SIQ_LOG_14,functional,Amal,,,,,,,,,,,,,
+TC_LOGIN_008,Login: Verify that Login rejects a Manager UserID one character below the required length,Chrome on Windows 11,"From the application entry page, click the Login hyperlink to open the Login page.","1. Verify the UserID field is displayed. 
+2. Verify the Password field is displayed. 
+3. Verify the LOGIN button is displayed. 
+4. Verify the RESET button is displayed. 
+5. Verify there is no role selector, hint icon, placeholder guidance, registration control, or Forgot Password option. 
+6. Enter the UserID from the current data pair. 
+7. Enter the Password from the current data pair. 
+8. Verify the Password value is masked as bullets. 
+9. Click LOGIN.",UserID=mngr_11223 (10 chars); Password=OPk#24,"The error text is ""A generic error message"". Login does not succeed.",N/A,In Review,N/A,SIQ_LOG_05; SIQ_LOG_07; SIQ_LOG_09; SIQ_LOG_14,functional,Amal,,,,,,,,,,,,,
+TC_LOGIN_009,Login: Verify that Login rejects a Manager UserID one character above the required length,Chrome on Windows 11,"From the application entry page, click the Login hyperlink to open the Login page.","1. Verify the UserID field is displayed. 
+2. Verify the Password field is displayed. 
+3. Verify the LOGIN button is displayed. 
+4. Verify the RESET button is displayed. 
+5. Verify there is no role selector, hint icon, placeholder guidance, registration control, or Forgot Password option. 
+6. Enter the UserID from the current data pair. 
+7. Enter the Password from the current data pair. 
+8. Verify the Password value is masked as bullets. 
+9. Click LOGIN.",UserID=mngr_1122334 (12 chars); Password=OPk#24,"The error text is ""A generic error message"". Login does not succeed.",N/A,In Review,N/A,SIQ_LOG_05; SIQ_LOG_07; SIQ_LOG_09; SIQ_LOG_14,functional,Amal,,,,,,,,,,,,,
+TC_LOGIN_010,Login: Verify that Login validates a malformed UserID on blur,Chrome on Windows 11,"From the application entry page, click the Login hyperlink to open the Login page.","1. Verify the UserID field is displayed. 
+2. Verify the Password field is displayed. 
+3. Verify the LOGIN button is displayed. 
+4. Verify the RESET button is displayed. 
+5. Verify there is no role selector, hint icon, placeholder guidance, registration control, or Forgot Password option. 
+6. Enter the malformed UserID 
+7. Verify no validation error appears while typing.
+8. Enter a Password. 
+9. Click LOGIN. 
+10. Verify the displayed error.",UserID=11A23; Password=Ci#1225,"The error appears on blur, not on each keystroke. The error text is ""A generic error message""; the UserID field has red error text and a red border.",N/A,In Review,N/A,SIQ_LOG_05; SIQ_LOG_06; SIQ_LOG_13; SIQ_LOG_14,functional,Amal,,,,,,,,,,,,,
+TC_LOGIN_011,Login: Verify that Login rejects disallowed special characters in UserID,Chrome on Windows 11,"From the application entry page, click the Login hyperlink to open the Login page.","1. Verify the UserID field is displayed. 
+2. Verify the Password field is displayed. 
+3. Verify the LOGIN button is displayed. 
+4. Verify the RESET button is displayed. 
+5. Verify there is no role selector, hint icon, placeholder guidance, registration control, or Forgot Password option. 
+6. Enter the UserID 
+7. Enter a Password. 
+8. Click LOGIN.
+9. Verify the displayed error.","input1: UserID = 11-23
+input2: UserID = 11^23 ; Password=Ci#1225","The error text is ""A generic error message"" for each iteration. Login does not succeed.",N/A,In Review,N/A,SIQ_LOG_11; SIQ_LOG_14,functional,Amal,,,,,,,,,,,,,
+TC_LOGIN_012,Login: Verify that Login rejects a Manager UserID with an incorrect or incorrectly cased prefix,Chrome on Windows 11,"From the application entry page, click the Login hyperlink to open the Login page.","1. Verify the UserID field is displayed. 
+2. Verify the Password field is displayed. 
+3. Verify the LOGIN button is displayed. 
+4. Verify the RESET button is displayed. 
+5. Verify there is no role selector, hint icon, placeholder guidance, registration control, or Forgot Password option. 
+6. Enter the UserID 
+7. Enter a Password. 
+8. Click LOGIN.
+9. Verify the displayed error.","input1: UserID = MNGR_112233  
+input2: UserID = mgrx_112233. Password=OPk#24","The error text is ""A generic error message"" for each iteration. Login does not succeed.",N/A,In Review,N/A,SIQ_LOG_05; SIQ_LOG_12; SIQ_LOG_14,functional,Amal,,,,,,,,,,,,,
+TC_LOGIN_013,Login: Verify that Login rejects a Password one character below the minimum length,Chrome on Windows 11,"From the application entry page, click the Login hyperlink to open the Login page.","1. Verify the UserID field is displayed. 
+2. Verify the Password field is displayed. 
+3. Verify the LOGIN button is displayed. 
+4. Verify the RESET button is displayed. 
+5. Verify there is no role selector, hint icon, placeholder guidance, registration control, or Forgot Password option. 
+6. Enter the UserID 
+7. Enter a Password. 
+8. Click LOGIN.
+9. Verify the displayed error.",UserID=11223; Password=Ci#12 (5 chars),"The error text is ""A generic error message"". Login does not succeed.",N/A,In Review,N/A,T93; SIQ_LOG_19,functional,Amal,,,,,,,,,,,,,
+TC_LOGIN_014,Login: Verify that Login rejects a Password one character above the maximum length,Chrome on Windows 11,"From the application entry page, click the Login hyperlink to open the Login page.","1. Verify the UserID field is displayed. 
+2. Verify the Password field is displayed. 
+3. Verify the LOGIN button is displayed. 
+4. Verify the RESET button is displayed. 
+5. Verify there is no role selector, hint icon, placeholder guidance, registration control, or Forgot Password option. 
+6. Enter the UserID 
+7. Enter a Password. 
+8. Click LOGIN.
+9. Verify the displayed error.",UserID=11223; Password=QaBank#152666 (13 chars),"The error text is ""A generic error message"". Login does not succeed.",N/A,In Review,N/A,T93; SIQ_LOG_19,functional,Amal,,,,,,,,,,,,,
+TC_LOGIN_015,Login: Verify that Login rejects documented disallowed special characters in Password,Chrome on Windows 11,"From the application entry page, click the Login hyperlink to open the Login page.","1. Verify the UserID field is displayed. 
+2. Verify the Password field is displayed. 
+3. Verify the LOGIN button is displayed. 
+4. Verify the RESET button is displayed. 
+5. Verify there is no role selector, hint icon, placeholder guidance, registration control, or Forgot Password option. 
+6. Enter the UserID 
+7. Enter a Password. 
+8. Click LOGIN.
+9. Verify the displayed error.",UserID=11223. Password examples(7 chars): Ci~1225; Ci?1225; Ci>1225; Ci<1225.,"The error text is ""A generic error message"" for each iteration. Login does not succeed.",N/A,In Review,N/A,SIQ_LOG_16;SIQ_LOG_19,functional,Amal,,,,,,,,,,,,,
+TC_LOGOUT_001,Login: Verify that Manager and Customer can log out and return to the Login page,Chrome on Windows 11,"For each role, begin from an authenticated session. Reach that session by opening the Login page through the Login hyperlink and signing in with the corresponding QA credentials.","For each role: 
+1. Click Log out. 
+2. Verify the Login page is displayed. 
+3. Verify UserID is displayed. 
+4. Verify Password is displayed. 
+5. Verify LOGIN and RESET are displayed.",N/A,Log out ends the session and returns both roles to the Login page.,N/A,In Review,N/A,SRS section2; SIQ_GEN_04,functional,Amal,,,,,,,,,,,,,

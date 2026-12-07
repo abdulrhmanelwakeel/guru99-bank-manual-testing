@@ -1,0 +1,190 @@
+TestCase ID,Test Cases Title / Objective,Env,Pre-condition,Steps,Test Data,Expected Results,Post Cond,TC Status,Attachment,Requirement ID,Type,Tester,Review Comments,,,,,,,,,,,,
+TC_FT_M_001,Manager: Fund Transfer page opens from the menu with all fields,Google Chrome,Guru99 Bank site is open; manager logged in.,1. Click 'Fund Transfer' in the left menu.,-,"Fund Transfer page opens with Payers account no, Payees account no, Amount, Description (mandatory), Submit and Reset.",-,In Review,,"SRS 3.1, T91; SIQ_FT_01, SIQ_GEN_02",Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_002,Manager: Payers account no blank is rejected,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Click Payers account no.
+ 2. Leave it blank.
+ 3. Press Tab.",Payer = (blank),Message 'Payers Account Number must not be blank' is displayed.,-,In Review,,T82,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_003,Manager: Payers account no with special characters is rejected,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter the payer value.
+ 2. Press Tab.",Payer = 12!@#$,Message 'Special characters are not allowed' is displayed.,-,In Review,,T83,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_004,Manager: Payers account no with letters is rejected,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter the payer value.
+ 2. Press Tab.",Payer = 12abcd,Message 'Characters are not allowed' is displayed.,-,In Review,,T84,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_005,Manager: Payers account no with a space is rejected,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter the payer value with a leading space.
+ 2. Press Tab.",Payer = ' 12345',Value is rejected with an error message (spaces are not allowed).,-,In Review,,T82-T84; SIQ_FT_06,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_006,Manager: Payers account no with 5 digits is rejected (boundary),Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter a 5-digit payer number and valid other fields.
+ 2. Click Submit.","Payer = 12345, Payee = ACC_C2_SAV, Amount = 100, Description = Test",Value is rejected with an error message (account number must be exactly 6 digits).,No transfer is made; balances of both accounts unchanged.,In Review,,T82-T84; SIQ_FT_06,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_007,Manager: Payers account no with 7 digits is rejected (boundary),Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter a 7-digit payer number and valid other fields.
+ 2. Click Submit.","Payer = 1234567, Payee = ACC_C2_SAV, Amount = 100, Description = Test",Value is rejected with an error message (account number must be exactly 6 digits).,No transfer is made; balances of both accounts unchanged.,In Review,,T82-T84; SIQ_FT_06,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_008,Manager: Payers account no with exactly 6 digits is accepted (boundary),Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter a 6-digit payer number.
+ 2. Press Tab.",Payer = ACC_C1_SAV (6 digits),No validation message is displayed for Payers account no.,-,In Review,,T82-T84; SIQ_FT_06,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_009,Manager: Payees account no blank is rejected,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Click Payees account no.
+ 2. Leave it blank.
+ 3. Press Tab.",Payee = (blank),Message 'Payees Account Number must not be blank' is displayed.,-,In Review,,T85,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_010,Manager: Payees account no with special characters is rejected,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter the payee value.
+ 2. Press Tab.",Payee = 56#$%^,Message 'Special characters are not allowed' is displayed.,-,In Review,,T86,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_011,Manager: Payees account no with letters is rejected,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter the payee value.
+ 2. Press Tab.",Payee = 56wxyz,Message 'Characters are not allowed' is displayed.,-,In Review,,T87,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_012,Manager: Payees account no with a space is rejected,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter the payee value with a leading space.
+ 2. Press Tab.",Payee = ' 56789',Value is rejected with an error message (spaces are not allowed).,-,In Review,,T85-T87; SIQ_FT_06,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_013,Manager: Payees account no with 5 digits is rejected (boundary),Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter a 5-digit payee number and valid other fields.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = 56789, Amount = 100, Description = Test",Value is rejected with an error message (account number must be exactly 6 digits).,No transfer is made; balances of both accounts unchanged.,In Review,,T85-T87; SIQ_FT_06,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_014,Manager: Payees account no with 7 digits is rejected (boundary),Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter a 7-digit payee number and valid other fields.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = 5678901, Amount = 100, Description = Test",Value is rejected with an error message (account number must be exactly 6 digits).,No transfer is made; balances of both accounts unchanged.,In Review,,T85-T87; SIQ_FT_06,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_015,Manager: Amount blank is rejected,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Click Amount.
+ 2. Leave it blank.
+ 3. Press Tab.",Amount = (blank),Message 'Amount Field must not be blank' is displayed.,-,In Review,,T88,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_016,Manager: Amount with letters is rejected,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter the amount.
+ 2. Press Tab.",Amount = 50ab,Message 'Characters are not allowed' is displayed.,-,In Review,,T89,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_017,Manager: Amount with special characters is rejected,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter the amount.
+ 2. Press Tab.",Amount = 50#$,Message 'Special characters are not allowed' is displayed.,-,In Review,,T90,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_018,Manager: Negative amount is rejected,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter the amount.
+ 2. Press Tab.",Amount = -100,A generic error message is displayed; the value is rejected.,-,In Review,,T90; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_019,Manager: Decimal amount is rejected,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter the amount.
+ 2. Press Tab.",Amount = 100.50,A generic error message is displayed; the value is rejected (whole numbers only).,-,In Review,,T90; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_020,Manager: Zero amount is rejected (boundary),Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter valid payer, payee and description.
+ 2. Enter amount 0.
+ 3. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_C2_SAV, Amount = 0, Description = Test",A generic error message is displayed; no transfer is made.,No transfer is made; balances of both accounts unchanged.,In Review,,T88-T90; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_021,Manager: Amount with a space is rejected,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter the amount with a leading space.
+ 2. Press Tab.",Amount = ' 100',A generic error message is displayed; the value is rejected.,-,In Review,,T88-T90; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_022,Manager: Amount with 7 digits is rejected (boundary),Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter the amount.
+ 2. Press Tab.",Amount = 1000000,"A generic error message is displayed; the value is rejected (maximum 6 digits, 999999).",-,In Review,,T88-T90; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_023,Manager: Amount 999999 is accepted by the field (boundary),Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter the amount.
+ 2. Press Tab.",Amount = 999999,No validation message is displayed for Amount (6 digits is the maximum allowed).,-,In Review,,T88-T90; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_024,Manager: Description blank is rejected,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Click Description.
+ 2. Leave it blank.
+ 3. Press Tab.",Description = (blank),Message 'Description cannot be blank' is displayed.,-,In Review,,T91; SIQ_GEN_02,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_025,Manager: Submit with all fields empty,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Leave all fields empty.
+ 2. Click Submit.",All fields blank,"Form is not submitted; a blank-field message is displayed for Payers account no, Payees account no, Amount and Description.",No transfer is made; balances of both accounts unchanged.,In Review,,"T82, T85, T88, T91",Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_026,Manager: Valid values show no validation message,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter valid values in all fields.
+ 2. Press Tab after each field.","Payer = ACC_C1_SAV, Payee = ACC_C2_SAV, Amount = 100, Description = Test",No validation message is displayed for any field.,-,In Review,,T82-T91,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_027,Manager: Reset clears all fields and error messages,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter values in all fields and trigger one validation message.
+ 2. Click Reset.","Payer = 12abcd, Payee = ACC_C2_SAV, Amount = 100, Description = Test","All fields (payer, payee, amount, Description) are cleared and the error message disappears. No confirmation is requested.",Form is empty.,In Review,,SRS 3.1; SIQ_FT_07,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_028,Manager: Successful transfer between two accounts of the manager's customers (E2E),Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open. ACC_C1_SAV balance 5000; ACC_C2_SAV balance 2000.,"1. Enter payer, payee, amount and description.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_C2_SAV, Amount = 500, Description = Rent","Transfer succeeds; a success message is displayed with the transaction details (payer, payee, amount, description).",ACC_C1_SAV = 4500; ACC_C2_SAV = 2500.,In Review,,"SRS 2 - Fund Transfer, F5-F8; SIQ_FT_02",Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_029,Manager: Balances are updated immediately after the transfer (E2E),Google Chrome,Guru99 Bank site is open; Transfer of 500 from ACC_C1_SAV to ACC_C2_SAV completed.,"1. Refresh the page.
+ 2. Open Balance Enquiry for ACC_C1_SAV.
+ 3. Open Balance Enquiry for ACC_C2_SAV.","ACC_C1_SAV, ACC_C2_SAV",ACC_C1_SAV = 4500 (debited 500); ACC_C2_SAV = 2500 (credited 500).,-,In Review,,"SRS 2 - Fund Transfer; SIQ_FT_02, SIQ_FT_10",Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_030,Manager: Transfer appears in Mini Statement of both accounts (E2E),Google Chrome,Guru99 Bank site is open; Transfer of 500 from ACC_C1_SAV to ACC_C2_SAV completed.,"1. Open Mini Statement for ACC_C1_SAV.
+ 2. Open Mini Statement for ACC_C2_SAV.","ACC_C1_SAV, ACC_C2_SAV","ACC_C1_SAV shows a 500 debit and ACC_C2_SAV a 500 credit, description 'Rent'.",-,In Review,,SRS 2 - Fund Transfer; SIQ_FT_09,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_031,Manager: Transfer appears in Customized Statement of both accounts (E2E),Google Chrome,Guru99 Bank site is open; Transfer of 500 from ACC_C1_SAV to ACC_C2_SAV completed today.,"1. Open Customized Statement for ACC_C1_SAV with today's date range.
+ 2. Repeat for ACC_C2_SAV.","ACC_C1_SAV, ACC_C2_SAV, From/To = today",The 500 transfer is listed as a debit on ACC_C1_SAV and a credit on ACC_C2_SAV.,-,In Review,,SRS 2 - Fund Transfer; SIQ_FT_09,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_032,Manager: Transfer from Saving to Current of the same customer,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_C1_CUR, Amount = 200, Description = Move",Transfer succeeds; success message with transaction details.,ACC_C1_SAV -200; ACC_C1_CUR +200.,In Review,,SRS 2 - Fund Transfer; SIQ_FT_12,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_033,Manager: Transfer from Current to Saving of a different customer,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C1_CUR, Payee = ACC_C2_SAV, Amount = 100, Description = Pay",Transfer succeeds; success message with transaction details.,ACC_C1_CUR -100; ACC_C2_SAV +100.,In Review,,SRS 2 - Fund Transfer; SIQ_FT_12,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_034,Manager: Minimum amount 1 is transferred (boundary),Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_C2_SAV, Amount = 1, Description = Min",Transfer succeeds; success message with transaction details.,ACC_C1_SAV -1; ACC_C2_SAV +1.,In Review,,F7; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_035,Manager: Amount equal to the full payer balance (boundary),Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open. Current balance of ACC_C2_SAV checked with Balance Enquiry (= X).,"1. Enter payer ACC_C2_SAV and amount X.
+ 2. Click Submit.","Payer = ACC_C2_SAV, Payee = ACC_C1_SAV, Amount = X, Description = All",Transfer succeeds (the amount does not exceed the balance).,ACC_C2_SAV = 0.,In Review,,F7; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_036,Manager: Amount equal to payer balance + 1 (boundary),Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open. Current balance of ACC_C1_SAV checked (= X).,"1. Enter payer ACC_C1_SAV and amount X + 1.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_C2_SAV, Amount = X + 1, Description = Over",A generic error message is displayed (insufficient balance).,No transfer is made; balances of both accounts unchanged.,In Review,,F7; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_037,Manager: Maximum amount 999999 larger than the payer balance,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open. ACC_C1_CUR balance below 999999.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C1_CUR, Payee = ACC_C2_SAV, Amount = 999999, Description = Big",A generic error message is displayed (insufficient balance).,No transfer is made; balances of both accounts unchanged.,In Review,,F7; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_038,Manager: Payer account number does not exist,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_NONEXIST, Payee = ACC_C1_SAV, Amount = 100, Description = Test",A generic error message is displayed (invalid account number).,No transfer is made.,In Review,,F5,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_039,Manager: Payee account number does not exist,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_NONEXIST, Amount = 100, Description = Test",A generic error message is displayed (invalid account number).,No transfer is made; balances of both accounts unchanged.,In Review,,F5,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_040,Manager: Payer and payee account numbers both do not exist,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_NONEXIST, Payee = ACC_NONEXIST2, Amount = 100, Description = Test",A generic error message is displayed (invalid account numbers).,No transfer is made.,In Review,,F5,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_041,Manager: Payee is a deleted account,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_DELETED, Amount = 100, Description = Test",A generic error message is displayed (invalid account number).,No transfer is made; balances of both accounts unchanged.,In Review,,F5; SIQ_DW_11,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_042,Manager: Payer and payee are the same account,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter the same account in both fields.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_C1_SAV, Amount = 100, Description = Test",A generic error message is displayed (source and destination are the same account).,Balance unchanged.,In Review,,F6; SIQ_FT_12,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_043,Manager: Payer account belongs to another manager's customer,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C3_SAV (Manager B), Payee = ACC_C1_SAV, Amount = 100, Description = Test",A generic error message is displayed (source account is not associated with this manager).,No transfer is made; balances of both accounts unchanged.,In Review,,F8; SIQ_FT_08,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_044,Manager: Payee account belongs to another manager's customer,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_C3_SAV (Manager B), Amount = 100, Description = Test",Transfer succeeds - the payee can be any existing customer; success message with transaction details.,ACC_C1_SAV -100; ACC_C3_SAV +100.,In Review,,"SRS 2 - Fund Transfer, F8; SIQ_FT_03",Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_045,Manager: Double-click on Submit creates only one transaction,Google Chrome,Guru99 Bank site is open; manager logged in; Fund Transfer page open. ACC_C1_SAV balance noted (= X).,"1. Enter valid values.
+ 2. Double-click Submit quickly.
+ 3. Check ACC_C1_SAV balance and Mini Statement.","Payer = ACC_C1_SAV, Payee = ACC_C2_SAV, Amount = 50, Description = Once",Submit is disabled after the first click; only one transaction is created.,ACC_C1_SAV = X - 50; one new row in Mini Statement.,In Review,,SRS 2 - Fund Transfer; SIQ_FT_11,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_M_046,Manager: Refreshing the success page does not repeat the transfer,Google Chrome,Guru99 Bank site is open; A transfer just succeeded; success page open. Payer balance noted (= X).,"1. Press F5 and confirm resubmission if asked.
+ 2. Check the payer balance.",Payer = ACC_C1_SAV,No duplicate transaction is created.,Payer balance still X.,In Review,,SRS 2 - Fund Transfer; SIQ_FT_11,Functional,Abdulrhman,-,,,,,,,,,,,,
+TC_FT_C_001,Customer: Fund Transfer page opens from the menu with all fields,Google Chrome,Guru99 Bank site is open; customer logged in.,1. Click 'Fund Transfer' in the left menu.,-,"Fund Transfer page opens with Payers account no, Payees account no, Amount, Description (mandatory), Submit and Reset. Payers account no is a text field the customer types into.",-,In Review,,"SRS 3.1, T91; SIQ_FT_01, SIQ_GEN_02, SIQ_GEN_03",Functional,Abdulrhman,-,,,,,,,,,,,,
+TC_FT_C_002,Customer: Payers account no blank is rejected,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Click Payers account no.
+ 2. Leave it blank.
+ 3. Press Tab.",Payer = (blank),Message 'Payers Account Number must not be blank' is displayed.,-,In Review,,T82,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_003,Customer: Payers account no with special characters is rejected,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter the payer value.
+ 2. Press Tab.",Payer = 12!@#$,Message 'Special characters are not allowed' is displayed.,-,In Review,,T83,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_004,Customer: Payers account no with letters is rejected,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter the payer value.
+ 2. Press Tab.",Payer = 12abcd,Message 'Characters are not allowed' is displayed.,-,In Review,,T84,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_005,Customer: Payers account no with a space is rejected,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter the payer value with a leading space.
+ 2. Press Tab.",Payer = ' 12345',Value is rejected with an error message (spaces are not allowed).,-,In Review,,T82-T84; SIQ_FT_06,Functional,Abdulrhman,-,,,,,,,,,,,,
+TC_FT_C_006,Customer: Payers account no with 5 digits is rejected (boundary),Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter a 5-digit payer number and valid other fields.
+ 2. Click Submit.","Payer = 12345, Payee = ACC_C2_SAV, Amount = 100, Description = Test",Value is rejected with an error message (account number must be exactly 6 digits).,No transfer is made; balances of both accounts unchanged.,In Review,,T82-T84; SIQ_FT_06,Functional,Abdulrhman,-,,,,,,,,,,,,
+TC_FT_C_007,Customer: Payers account no with 7 digits is rejected (boundary),Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter a 7-digit payer number and valid other fields.
+ 2. Click Submit.","Payer = 1234567, Payee = ACC_C2_SAV, Amount = 100, Description = Test",Value is rejected with an error message (account number must be exactly 6 digits).,No transfer is made; balances of both accounts unchanged.,In Review,,T82-T84; SIQ_FT_06,Functional,Abdulrhman,-,,,,,,,,,,,,
+TC_FT_C_008,Customer: Payers account no with exactly 6 digits is accepted (boundary),Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter a 6-digit payer number.
+ 2. Press Tab.",Payer = ACC_C1_SAV (6 digits),No validation message is displayed for Payers account no.,-,In Review,,T82-T84; SIQ_FT_06,Functional,Abdulrhman,-,,,,,,,,,,,,
+TC_FT_C_009,Customer: Payees account no blank is rejected,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Click Payees account no.
+ 2. Leave it blank.
+ 3. Press Tab.",Payee = (blank),Message 'Payees Account Number must not be blank' is displayed.,-,In Review,,T85,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_010,Customer: Payees account no with special characters is rejected,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter the payee value.
+ 2. Press Tab.",Payee = 56#$%^,Message 'Special characters are not allowed' is displayed.,-,In Review,,T86,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_011,Customer: Payees account no with letters is rejected,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter the payee value.
+ 2. Press Tab.",Payee = 56wxyz,Message 'Characters are not allowed' is displayed.,-,In Review,,T87,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_012,Customer: Payees account no with a space is rejected,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter the payee value with a leading space.
+ 2. Press Tab.",Payee = ' 56789',Value is rejected with an error message (spaces are not allowed).,-,In Review,,T85-T87; SIQ_FT_06,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_013,Customer: Payees account no with 5 digits is rejected (boundary),Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter a 5-digit payee number and valid other fields.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = 56789, Amount = 100, Description = Test",Value is rejected with an error message (account number must be exactly 6 digits).,No transfer is made; balances of both accounts unchanged.,In Review,,T85-T87; SIQ_FT_06,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_014,Customer: Payees account no with 7 digits is rejected (boundary),Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter a 7-digit payee number and valid other fields.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = 5678901, Amount = 100, Description = Test",Value is rejected with an error message (account number must be exactly 6 digits).,No transfer is made; balances of both accounts unchanged.,In Review,,T85-T87; SIQ_FT_06,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_015,Customer: Amount blank is rejected,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Click Amount.
+ 2. Leave it blank.
+ 3. Press Tab.",Amount = (blank),Message 'Amount Field must not be blank' is displayed.,-,In Review,,T88,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_016,Customer: Amount with letters is rejected,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter the amount.
+ 2. Press Tab.",Amount = 50ab,Message 'Characters are not allowed' is displayed.,-,In Review,,T89,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_017,Customer: Amount with special characters is rejected,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter the amount.
+ 2. Press Tab.",Amount = 50#$,Message 'Special characters are not allowed' is displayed.,-,In Review,,T90,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_018,Customer: Negative amount is rejected,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter the amount.
+ 2. Press Tab.",Amount = -100,A generic error message is displayed; the value is rejected.,-,In Review,,T90; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_019,Customer: Decimal amount is rejected,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter the amount.
+ 2. Press Tab.",Amount = 100.50,A generic error message is displayed; the value is rejected (whole numbers only).,-,In Review,,T90; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_020,Customer: Zero amount is rejected (boundary),Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter valid payer, payee and description.
+ 2. Enter amount 0.
+ 3. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_C2_SAV, Amount = 0, Description = Test",A generic error message is displayed; no transfer is made.,No transfer is made; balances of both accounts unchanged.,In Review,,T88-T90; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_021,Customer: Amount with a space is rejected,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter the amount with a leading space.
+ 2. Press Tab.",Amount = ' 100',A generic error message is displayed; the value is rejected.,-,In Review,,T88-T90; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_022,Customer: Amount with 7 digits is rejected (boundary),Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter the amount.
+ 2. Press Tab.",Amount = 1000000,"A generic error message is displayed; the value is rejected (maximum 6 digits, 999999).",-,In Review,,T88-T90; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_023,Customer: Amount 999999 is accepted by the field (boundary),Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter the amount.
+ 2. Press Tab.",Amount = 999999,No validation message is displayed for Amount (6 digits is the maximum allowed).,-,In Review,,T88-T90; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_024,Customer: Description blank is rejected,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Click Description.
+ 2. Leave it blank.
+ 3. Press Tab.",Description = (blank),Message 'Description cannot be blank' is displayed.,-,In Review,,T91; SIQ_GEN_02,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_025,Customer: Submit with all fields empty,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Leave all fields empty.
+ 2. Click Submit.",All fields blank,"Form is not submitted; a blank-field message is displayed for Payers account no, Payees account no, Amount and Description.",No transfer is made; balances of both accounts unchanged.,In Review,,"T82, T85, T88, T91",Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_026,Customer: Valid values show no validation message,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter valid values in all fields.
+ 2. Press Tab after each field.","Payer = ACC_C1_SAV, Payee = ACC_C2_SAV, Amount = 100, Description = Test",No validation message is displayed for any field.,-,In Review,,T82-T91,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_027,Customer: Reset clears all fields and error messages,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter values in all fields and trigger one validation message.
+ 2. Click Reset.","Payer = 12abcd, Payee = ACC_C2_SAV, Amount = 100, Description = Test","All fields (payer, payee, amount, Description) are cleared and the error message disappears. No confirmation is requested.",Form is empty.,In Review,,SRS 3.1; SIQ_FT_07,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_028,Customer: Successful transfer from own account to another customer's account (E2E),Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open. ACC_C1_SAV balance noted (= X).,"1. Type own payer account, payee, amount and description.
+ 2. Click Submit.","Payer = ACC_C1_SAV (own), Payee = ACC_C2_SAV, Amount = 300, Description = Gift",Transfer succeeds; a success message is displayed with the transaction details.,ACC_C1_SAV = X - 300.,In Review,,"SRS 2 - Fund Transfer, F9-F12; SIQ_FT_02, SIQ_GEN_03",Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_029,Customer: Own balance is updated immediately after the transfer (E2E),Google Chrome,Guru99 Bank site is open; Transfer of 300 from ACC_C1_SAV completed.,"1. Refresh the page.
+ 2. Open Balance Enquiry for ACC_C1_SAV.",ACC_C1_SAV,Balance decreased by exactly 300.,-,In Review,,"SRS 2 - Fund Transfer; SIQ_FT_02, SIQ_FT_10",Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_030,Customer: Transfer appears in the customer's Mini Statement (E2E),Google Chrome,Guru99 Bank site is open; Transfer of 300 from ACC_C1_SAV completed.,1. Open Mini Statement for ACC_C1_SAV.,ACC_C1_SAV,A 300 debit with description 'Gift' is listed.,-,In Review,,SRS 2 - Fund Transfer; SIQ_FT_09,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_031,Customer: Transfer appears in the customer's Customized Statement (E2E),Google Chrome,Guru99 Bank site is open; Transfer of 300 from ACC_C1_SAV completed today.,1. Open Customized Statement for ACC_C1_SAV with today's date range.,"ACC_C1_SAV, From/To = today",The 300 transfer is listed as a debit.,-,In Review,,SRS 2 - Fund Transfer; SIQ_FT_09,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_032,Customer: Transfer between two own accounts (Saving to Current),Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_C1_CUR, Amount = 100, Description = Move",Transfer succeeds; success message with transaction details.,ACC_C1_SAV -100; ACC_C1_CUR +100.,In Review,,SRS 2 - Fund Transfer; SIQ_FT_12,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_033,Customer: Transfer to an account of another manager's customer,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_C3_SAV (Manager B), Amount = 100, Description = Test",Transfer succeeds - a customer can transfer to any destination account.,ACC_C1_SAV -100; ACC_C3_SAV +100.,In Review,,SRS 2 - Fund Transfer,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_034,Customer: Minimum amount 1 is transferred (boundary),Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_C2_SAV, Amount = 1, Description = Min",Transfer succeeds; success message with transaction details.,ACC_C1_SAV -1; ACC_C2_SAV +1.,In Review,,F11; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_035,Customer: Amount equal to the full balance of own account (boundary),Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open. Current balance of ACC_C1_CUR checked (= X).,"1. Enter payer ACC_C1_CUR and amount X.
+ 2. Click Submit.","Payer = ACC_C1_CUR, Payee = ACC_C2_SAV, Amount = X, Description = All",Transfer succeeds (the amount does not exceed the balance).,ACC_C1_CUR = 0.,In Review,,F11; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_036,Customer: Amount equal to own balance + 1 (boundary),Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open. Current balance of ACC_C1_SAV checked (= X).,"1. Enter payer ACC_C1_SAV and amount X + 1.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_C2_SAV, Amount = X + 1, Description = Over",A generic error message is displayed (insufficient balance).,No transfer is made; balances of both accounts unchanged.,In Review,,F11; SIQ_GEN_01,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_037,Customer: Payer account belongs to another customer of the same manager,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C2_SAV (not own), Payee = ACC_C1_SAV, Amount = 100, Description = Test",A generic error message is displayed; no transfer is made.,No transfer is made; balances of both accounts unchanged.,In Review,,"F12; SIQ_FT_04, SIQ_GEN_03",Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_038,Customer: Payer account belongs to another manager's customer,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C3_SAV (not own), Payee = ACC_C1_SAV, Amount = 100, Description = Test",A generic error message is displayed; no transfer is made.,No transfer is made; balances of both accounts unchanged.,In Review,,"F12; SIQ_FT_04, SIQ_GEN_03",Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_039,Customer: Payer account number does not exist,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_NONEXIST, Payee = ACC_C2_SAV, Amount = 100, Description = Test",A generic error message is displayed (the same message as for an account that is not the customer's own); no transfer is made.,No transfer is made.,In Review,,F12; SIQ_FT_04,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_040,Customer: Joint account is accepted as the payer,Google Chrome,Guru99 Bank site is open; customer logged in; ACC_C1_JNT is a joint Saving account of C1 and C2 (how to create a joint account: pending SIQ_FT_13).,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C1_JNT, Payee = ACC_C2_SAV, Amount = 100, Description = Joint",Transfer succeeds - a joint account counts as the customer's own account.,ACC_C1_JNT -100; ACC_C2_SAV +100.,In Review,,"F12; SIQ_FT_05, SIQ_FT_13",Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_041,Customer: Payee account number does not exist,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_NONEXIST, Amount = 100, Description = Test",A generic error message is displayed (invalid destination account).,No transfer is made; balances of both accounts unchanged.,In Review,,F9,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_042,Customer: Payee is a deleted account,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter values.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_DELETED, Amount = 100, Description = Test",A generic error message is displayed (invalid destination account).,No transfer is made; balances of both accounts unchanged.,In Review,,F9,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_043,Customer: Payer and payee are the same account,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open.,"1. Enter the same account in both fields.
+ 2. Click Submit.","Payer = ACC_C1_SAV, Payee = ACC_C1_SAV, Amount = 100, Description = Test",A generic error message is displayed (source and destination are the same account).,Balance unchanged.,In Review,,F10; SIQ_FT_12,Functional,Abdulrhman,,,,,,,,,,,,,
+TC_FT_C_044,Customer: Double-click on Submit creates only one transaction,Google Chrome,Guru99 Bank site is open; customer logged in; Fund Transfer page open. ACC_C1_SAV balance noted (= X).,"1. Enter valid values.
+ 2. Double-click Submit quickly.
+ 3. Check ACC_C1_SAV balance and Mini Statement.","Payer = ACC_C1_SAV, Payee = ACC_C2_SAV, Amount = 50, Description = Once",Submit is disabled after the first click; only one transaction is created.,ACC_C1_SAV = X - 50; one new row in Mini Statement.,In Review,,SRS 2 - Fund Transfer; SIQ_FT_11,Functional,Abdulrhman,,,,,,,,,,,,,

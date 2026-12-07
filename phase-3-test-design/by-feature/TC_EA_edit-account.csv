@@ -1,0 +1,96 @@
+TestCase ID,Test Cases Title / Objective,Env,Pre-condition,Steps,Test Data,Expected Results,Post Cond,TC Status,Attachment,Requirement ID,Type,Tester,Review Comments,,,,,,,,,,,,
+TC_EA_M_01,Validate manager can edit account account type from current to saving,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on edit account page
+-Edit account form is loaded and responsive
+-User account type is current","1-Fill the ""account number"" field with valid data
+2-Press ""Submit""
+3-After redirection to the account data page edit click the ""account type"" dropdown list
+4-choose ""Saving""
+5-Press ""Submit""","1- ""123456""
+2-""Saving""","A success message ""Account details updated successfully"" is shown and the changes are saved.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_EA_M_02,Validate manager can edit account account type from saving to current,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on edit account page
+-Edit account form is loaded and responsive
+-User account type is Saving","1-Fill the ""account number"" field with valid data
+2-Press ""Submit""
+3-After redirection to the account data page edit click the ""account type"" dropdown list
+4-choose ""Current""
+5-Press ""Submit""","1- ""123456""
+2-""Current""","A success message ""Account details updated successfully"" is shown and the changes are saved.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_EA_M_03,Validate manager can edit account account balance to min balance,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on edit account page
+-Edit account form is loaded and responsive","1-Fill the ""account number"" field with valid data
+2-Press ""Submit""
+3-After redirection to the account data page edit click the ""account balance"" field
+4-change value to min
+5-Press ""Submit""","1- ""123456""
+2-""500""","A success message ""Account details updated successfully"" is shown and the changes are saved.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_EA_M_04,Validate manager can edit account account balance to max balance,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on edit account page
+-Edit account form is loaded and responsive","1-Fill the ""account number"" field with valid data
+2-Press ""Submit""
+3-After redirection to the account data page edit click the ""account balance"" field
+4-change value to max balance
+5-Press ""Submit""","1- ""123456""
+2-""999999""","A success message ""Account details updated successfully"" is shown and the changes are saved.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_EA_M_05,Validate manager can edit account account type from current to saving for customer with multiple accounts,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on edit account page
+-Edit account form is loaded and responsive
+-User has multiple accounts
+-User account type is current","1-Fill the ""account number"" field with valid data
+2-Press ""Submit""
+3-After redirection to the account data page edit click the ""account type"" dropdown list
+4-choose ""Saving""
+5-Press ""Submit""","1- ""123456""
+2-""Saving""","A success message ""Account details updated successfully"" is shown and the changes are saved.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_EA_M_06,Validate manager can edit account account type from saving to current for customer with multiple accounts,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on edit account page
+-Edit account form is loaded and responsive
+-User has multiple accounts
+-User account type is Saving","1-Fill the ""account number"" field with valid data
+2-Press ""Submit""
+3-After redirection to the account data page edit click the ""account type"" dropdown list
+4-choose ""Current""
+5-Press ""Submit""","1- ""123456""
+2-""Current""","A success message ""Account details updated successfully"" is shown and the changes are saved.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_EA_M_07,Validate Manager can't edit account with invalid account number,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on edit account page
+-Edit account form is loaded and responsive","1-Fill the ""account number"" field with invalid data
+2-Press ""Submit""","1- ""12345""","Inline error text under the field, shown on blur and on Submit. A generic error message is displayed and account id field is highlighted.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_EA_M_08,Validate Manager can't edit account with invalid account number that contains spaces,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on edit account page
+-Edit account form is loaded and responsive","1-Fill the ""account number"" field with invalid data
+2-Press ""Submit""","1- ""12345 ""","Inline error text under the field, shown on blur and on Submit. A generic error message is displayed and account id field is highlighted.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_EA_M_09,Validate Manager can't edit account with more than max balance,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on edit account page
+-Edit account form is loaded and responsive","1-Fill the ""account number"" field with valid data
+2-Press ""Submit""
+3-After redirection to the account data page edit click the ""account balance"" field
+4-change value to more than max
+5-Press ""Submit""","1- ""123456""
+2-""499""","Inline error text under the field, shown on blur and on Submit. A generic error message is displayed and account balance field is highlighted.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_EA_M_10,Validate Manager can't edit account with less than min balance,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on edit account page
+-Edit account form is loaded and responsive","1-Fill the ""account number"" field with valid data
+2-Press ""Submit""
+3-After redirection to the account data page edit click the ""account balance"" field
+4-change value to lower than min
+5-Press ""Submit""","1- ""123456""
+2-""1000000""","Inline error text under the field, shown on blur and on Submit. A generic error message is displayed and account balance field is highlighted.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_EA_M_11,Validate behaviour of the reset button on first screen (Account number),"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on edit account page
+-Edit account form is loaded and responsive","1-Fill the ""account number"" field with valid data
+2-Press ""reset""","1- ""123456""",Reset clears the Account Number field.,,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_EA_M_12,Validate behaviour of the reset button on second screen (Account data),"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on edit account page
+-Edit account form is loaded and responsive","1-Fill the ""account number"" field with valid data
+2-Press ""Submit""
+3-After redirection to the account data page edit click the ""account balance"" field
+4-change value to valid balance data
+5-Press ""reset""","1- ""123456""
+2-""1000""",Reset restores the saved account values,,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_EA_M_13,Validate Manager can't edit account details for an account which he doesn't manage,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on edit account page
+-Edit account form is loaded and responsive
+-Manager is not assosiated with the target account number","1-Fill the ""account number"" field with valid data
+2-Press ""Submit""","1- ""123456""","Inline error text under the field, shown on blur and on Submit. A generic error message is displayed and account id field is highlighted.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,

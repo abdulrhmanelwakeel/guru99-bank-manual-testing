@@ -1,0 +1,40 @@
+TestCase ID,Test Cases Title / Objective,Env,Pre-condition,Steps,Test Data,Expected Results,Post Cond,TC Status,Attachment,Requirement ID,Type,Tester,Review Comments,,,,,,,,,,,,
+TC_DA_M_01,Validate manager can delete account with valid account number,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on delete account page
+-Edit account form is loaded and responsive","1-Fill the ""account number"" field with valid data
+2-Press ""Submit""
+3-After confirmation popup appears click ""OK""","1- ""123456""","the account is deleted and ""Account Deleted Sucessfully"" is shown.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_DA_M_02,Validate manager can't delete account with invalid account number,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on delete account page
+-Edit account form is loaded and responsive","1-Fill the ""account number"" field with invalid data
+2-Press ""Submit""
+3-After confirmation popup appears click ""OK""","1- ""12345""","Inline error text under the field, shown on blur and on Submit. A generic error message is displayed and account id field is highlighted.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_DA_M_03,Validate manager can back off from confimation popup message without deleting the account,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on delete account page
+-Edit account form is loaded and responsive","1-Fill the ""account number"" field with valid data
+2-Press ""Submit""
+3-After confirmation popup appears click ""cancel""","1- ""123456""",Account is not deleted and user is back on the account deletion form,,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_DA_M_04,Validate manager can't delete account with invalid account number with spaces,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on delete account page
+-Edit account form is loaded and responsive","1-Fill the ""account number"" field with invalid data
+2-Press ""Submit""
+3-After confirmation popup appears click ""OK""","1- ""12345 ""","Inline error text under the field, shown on blur and on Submit. A generic error message is displayed and account id field is highlighted.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_DA_M_05,Validate manager can't delete account with invalid account number with decimal numbers,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on delete account page
+-Edit account form is loaded and responsive","1-Fill the ""account number"" field with invalid data
+2-Press ""Submit""
+3-After confirmation popup appears click ""OK""","1- ""12345.6""","Inline error text under the field, shown on blur and on Submit. A generic error message is displayed and account id field is highlighted.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_DA_M_06,Validate functionality of the reset button after filling the form with data,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on delete account page
+-Edit account form is loaded and responsive","1-Fill the ""account number"" field with valid data
+2-Press ""Reset""","1- ""123456""",Reset clears the Account Number field and any error messages.,,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_DA_M_07,Validate functionality of the reset button after filling the form with data with errors,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on delete account page
+-Edit account form is loaded and responsive","1-Fill the ""account number"" field with invalid data
+2-Press ""Submit""
+3-after error appears press""Reset""","1- "" 23456""",Reset clears the Account Number field and any error messages.,,In Review,,,Functional,Yousef,,,,,,,,,,,,,
+TC_DA_M_08,Validate Manager can't delete an account which he doesn't manage,"Windows 11, Chrome 27","-User is logged in as a manager 
+-User is on delete account page
+-Edit account form is loaded and responsive
+-Manager is not associated with the target account number","1-Fill the ""account number"" field with valid data
+2-Press ""Submit""","1- ""123456""","Inline error text under the field, shown on blur and on Submit. A generic error message is displayed and account id field is highlighted.",,In Review,,,Functional,Yousef,,,,,,,,,,,,,

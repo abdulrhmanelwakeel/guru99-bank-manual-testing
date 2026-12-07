@@ -1,0 +1,47 @@
+SIQ ID,REQ,Question,Answer,Status,Tester name
+SIQ_NC_01,SRS 3.1,Is the Gender field mandatory?,,Open,Esraa
+SIQ_NC_02,Banking_Mockups.pdf – Page 2,What are the allowed values for the Gender field?,,Open,Esraa
+SIQ_NC_03,SRS 3.1,Is the Date of Birth field mandatory?,,Open,Esraa
+SIQ_NC_04,SRS 3.1,Can the Date of Birth be a future date?,,Open,Esraa
+SIQ_NC_05,SRS 3.1,Is there a minimum or maximum allowed age for a customer?,,Open,Esraa
+SIQ_NC_06,Banking_Mockups.pdf – Page 2,What date format should be accepted in the Date of Birth field?,,Open,Esraa
+SIQ_NC_07,T10 (Related),"Can the Address field contain numbers, such as building and apartment numbers?",,Open,Esraa
+SIQ_NC_08,T7 (Related),Are spaces allowed between words in the Customer Name field?,,Open,Esraa
+SIQ_NC_09,N/A – Not specified,Is there a maximum length for the Customer Name field?,,Open,Esraa
+SIQ_NC_10,N/A – Not specified,Is there a maximum length for the Address field?,,Open,Esraa
+SIQ_NC_11,N/A – Not specified,Is there a maximum length for the City field?,,Open,Esraa
+SIQ_NC_12,N/A – Not specified,Is there a maximum length for the State field?,,Open,Esraa
+SIQ_NC_13,N/A – Not specified,What is the minimum and maximum allowed length for the Telephone Number?,,Open,Esraa
+SIQ_NC_14,"T24, T25 (Related) Mockups Page 2",Can the Telephone Number include a country code?,,Open,Esraa
+SIQ_NC_15,N/A – Not specified,Can multiple customers have the same Telephone Number?,,Open,Esraa
+SIQ_NC_16,F33,Should Email ID uniqueness be checked across all customers or only customers belonging to the same Manager?,,Open,Esraa
+SIQ_NC_17,F33 (Related),Is Email ID comparison case-sensitive?,,Open,Esraa
+SIQ_NC_18,T28 (Related),Is there a maximum length for the Email ID field?,,Open,Esraa
+SIQ_NC_19,"T6, T8, T12, T16, T19, T23, T27",What should happen if a field contains only spaces?,,Open,Esraa
+SIQ_NC_20,T15,What error message is displayed if the State field contains numbers?,,Open,Habiba
+SIQ_NC_21,T16,What error message is displayed if the State field is left empty?,,Open,Habiba
+SIQ_NC_22,T17.1,What error message is displayed if the first character in the State field is a space?,,Open,Habiba
+SIQ_NC_23,"T15, T17","Does the State field accept English characters only, or does it support other languages as well? If so, which languages are supported?",,Open,Habiba
+SIQ_NC_24,T18,What error message is displayed if the PIN field contains letters?,,Open,Habiba
+SIQ_NC_25,T19,What error message is displayed if the PIN field is left empty?,,Open,Habiba
+SIQ_NC_26,T20,What error message is displayed if the PIN field contains special characters?,,Open,Habiba
+SIQ_NC_27,T21,What error message is displayed if the PIN contains fewer or more than 6 digits?,,Open,Habiba
+SIQ_NC_28,T22,What error message is displayed if the first character in the PIN field is a space?,,Open,Habiba
+SIQ_NC_29,"T18, T21","Does the PIN field accept just Arabic digits only, or does it support non-Arabic digits too?",,Open,Habiba
+SIQ_NC_30,T23,What error message is displayed if the Telephone Number field is left empty?,,Open,Habiba
+SIQ_NC_31,T24,What error message is displayed if the Telephone Number field contains special characters?,,Open,Habiba
+SIQ_NC_32,T25,What error message is displayed if the Telephone Number field contains letters?,,Open,Habiba
+SIQ_NC_33,T26,What error message is displayed if the first character in the Telephone Number field is a space?,,Open,Habiba
+SIQ_NC_34,T25,"Does the Telephone Number field accept just English digits only, or does it support Arabic digits too?",,Open,Habiba
+SIQ_NC_35,T28,"Does the Email field validate the email address format (e.g., requiring a valid format such as user@example.com)?",,Open,Habiba
+SIQ_NC_36,T27,What error message is displayed if the Email field is left empty?,,Open,Habiba
+SIQ_NC_37,T28,What error message is displayed if an invalid email address is entered?,,Open,Habiba
+SIQ_NC_38,SRS 3.1 – New Customer,"What should happen after the user clicks the Submit button? Is a success message displayed? If yes, what is the exact message?",,Open,Habiba
+SIQ_NC_39,N/A – Not specified,"After successfully adding a new customer, are all input fields cleared automatically, or does the entered data remain displayed?",,Open,Habiba
+SIQ_NC_40,SRS 3.1 – New Customer; Mockups Page 2,What is the expected behavior of the Reset button? Does it clear all the data entered in the fields and restore them to their default state?,,Open,Habiba
+SIQ_NC_41,T29,What error message is displayed if the first character in the Email field is a space?,,Open,Habiba
+SIQ_NC_42,SRS 3.1 – New Customer,What confirmation message should be displayed after successfully creating a customer?,,Open,Esraa
+SIQ_NC_43,"T6, T8, T12, T16, T19, T23, T27","Is Submit disabled until required fields are filled, or does it validate on click?",,Open,Esraa
+SIQ_NC_44,N/A – Not specified,Is the error message is highlighted message below the field or is it a popup message appear?,,Open,Esraa
+SIQ_NC_45,T21 (Related),Can the PIN start with zero?,,Open,Esraa
+SIQ_NC_46,"T7, T9, T14, T17.1, T22, T26, T29 (Related)",Is a trailing space rejected or trimmed automatically in all fields?,,Open,Esraa

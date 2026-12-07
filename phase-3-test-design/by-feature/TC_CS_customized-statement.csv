@@ -1,0 +1,373 @@
+TestCase ID,Test Cases Title / Objective,Env,Pre-condition,Steps,Test Data,Expected Results,Post Cond,TC Status,Attachment,Requirement ID,Type,Tester,Review Comments,,,,,,,,,,,,
+TC_CS_M_C_001,Verify that account number field should accept exactly 6 digits in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","The statement page is displayed with all required columns (Transaction ID, Date, Type, Amount, and Description), and transactions are sorted from newest to oldest based on the transaction date.",__,In Review,,"SIQ_CS_01, T33, T34, T35, SIQ_CS_04, SIQ_CS_025",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_002,Verify that the account number field does not accept less than 6 digits in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 12345
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"SIQ_CS_01, T33, T34, T36, SIQ_CS_02, SIQ_CS_04",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_003,Verify that the account number field does not accept more than 6 digits in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 1234567
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"SIQ_CS_01, T33, T34, T36, SIQ_CS_02, SIQ_CS_04",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_004,Verify that the account number field does not accept Arabic-Indic digits in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = ١٢٣٤٥٦
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"SIQ_CS_01, T33, T34, T36, SIQ_CS_02, SIQ_CS_04, SIQ_CS_05",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_005,Verify that the account number field does not accept Characters and special Characters,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 1234a@
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"SIQ_CS_01, T33, T34, T36, SIQ_CS_02, SIQ_CS_04",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_006,Verify that the account number field does not accept Spaces in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number =  1234 5 
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"SIQ_CS_01, T33, T34, T36, SIQ_CS_02, SIQ_CS_05, SIQ_CS_26",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_007,Verify that the account number field must not be blank in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Don't enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"SIQ_CS_01, T33, T34, T36, SIQ_CS_02, SIQ_CS_05, SIQ_CS_27",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_008,Verify that From Date and To Date fields are not required in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter Amount Lower Limit
+3- Enter Number of Transactions
+4- Press on submit button","Account Number =  123456
+Amount Lower Limit = 5000
+Number of Transactions = 10","The statement page is displayed with all required columns (Transaction ID, Date, Type, Amount, and Description), and transactions are sorted from newest to oldest based on the transaction date.",__,In Review,,"SIQ_CS_07, SIQ_CS_25",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_009,Verify that the user can't enter From Date greater than To Date in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number =  123456
+From Date = 01/01/2026
+To Date= 01/01/2025
+Amount Lower Limit = 5000
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"F40, F42, SIQ_CS_06",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_010,Verify that Date format must be MM/DD/YYYY in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number =  123456
+From Date = 01-01-2026
+To Date= 05-01-2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"SIQ_CS_08, Banking_Mockups.pdf – Page 4",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_011,Verify that system reject invalid months in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number =  123456
+From Date = 00/01/2026
+To Date= 01/01/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,SIQ_CS_08,Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_012,Verify that system reject invalid months in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number =  123456
+From Date = 13/01/2026
+To Date= 01/01/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,SIQ_CS_08,Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_013,Verify that system reject invalid days in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number =  123456
+From Date = 01/00/2025
+To Date= 01/01/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,SIQ_CS_08,Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_014,Verify that system reject invalid days in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number =  123456
+From Date = 01/10/2025
+To Date= 01/32/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,SIQ_CS_08,Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_015,Verify that system reject Years outside a sensible range in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number =  123456
+From Date = 01/10/9999
+To Date= 01/32/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,SIQ_CS_08,Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_016,Verify that the system displays transactions from the From Date up to the current date when To Date is empty in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter Amount Lower Limit
+4- Enter Number of Transactions
+5- Press on submit button","Account Number =  123456
+From Date = 01/01/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","All transactions from the specified From Date up to the current date are displayed successfully in The statement page displayed the following columns: Transaction ID, Date, Type (Deposit/Withdrawal/Transfer), Amount, and Description, with transactions sorted from newest to oldest.",__,In Review,,"F40, F42, SIQ_CS_10",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_017,Verify that the system displays all transactions from the earliest available transaction date up to the specified To Date when the From Date field is left empty.,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter To Date feild
+3- Enter Amount Lower Limit
+4- Enter Number of Transactions
+5- Press on submit button","Account Number =  123456
+To Date = 01/01/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","All transactions from the earliest available transaction date up to the specified To Date are displayed successfully in The statement page that displays the following columns: Transaction ID, Date, Type (Deposit/Withdrawal/Transfer), Amount, and Description, with transactions sorted from newest to oldest",__,In Review,,"F40, F42, SIQ_CS_11",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_018,Verify that the system handles a From Date earlier than the account opening date correctly,Chrome Browser,"1-The customer or manager should be logged in and on customized statment page
+2- The customer or manager should have an account with an opening date later than the specified From Date","1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2025 (should be earlier than opening account date)
+To Date= 10/05/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","The system displays all available transactions starting from the account opening date up to the specified To Date in in The statement page that displays the following columns: Transaction ID, Date, Type (Deposit/Withdrawal/Transfer), Amount, and Description, with transactions sorted from newest to oldest",Delete the test account created for this scenario,In Review,,SIQ_CS_12,Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_019,Verify that the system displays transactions for the specified date when the From Date and To Date are the same.,Chrome Browser,"1-The customer or manager should be logged in and on customized statment page
+2- The account should have at least one transaction on the specified date","1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 01/01/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10","All transactions recorded on the specified date are displayed successfully in The statement page that displays the following columns: Transaction ID, Date, Type (Deposit/Withdrawal/Transfer), Amount, and Description, with transactions sorted from newest to oldest",__,In Review,,SIQ_CS_13,Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_020,Verify that transactions with an amount exactly equal to the Amount Lower Limit are included in the customized statement page,Chrome Browser,"1-The customer or manager should be logged in and on customized statment page
+2- The account should have at least one transaction on the equal to Amount Lower Limit","1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2025
+To Date= 01/01/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10",Transactions with an amount equal to the specified Amount Lower Limit are included in the customized statement page,__,In Review,,"SIQ_CS_14, T37",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_021,Verify that all transactions with an amount greater than the specified Amount Lower Limit are displayed in customized statement page,Chrome Browser,"1-The customer or manager should be logged in and on customized statment page
+2- The account should have at least one transaction on the greater to Amount Lower Limit","1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 01/01/2026
+Amount Lower Limit = 5000
+Number of Transactions = 10",Only transactions with an amount greater than or equal the specified Amount Lower Limit are displayed in the customized statement,__,In Review,,"SIQ_CS_14, T37",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_022,Verify that the system displays an error message when the Amount Lower Limit field is left empty in customized statement page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Don't enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 01/01/2026
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"SIQ_CS_15, T37",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_023,Verfiy that the system does not accept characters in Amount Lower Limit field in customized statement page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 5000a
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"SIQ_CS_17, T38, T37",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_024,Verfiy that the system does not accept special characters in Amount Lower Limit field in customized statement page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 5000#
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"SIQ_CS_17, T36, T37",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_025,Verfiy that the system does not accept decimal numbers in Amount Lower Limit field in customized statement page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 500.5
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,SIQ_CS_18,Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_026,Verfiy that the system accepts 0 in Amount Lower Limit field in customized statement page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 0
+Number of Transactions = 10","all transactions with amount greater than 0 are displayed in The statement page that displays the following columns: Transaction ID, Date, Type (Deposit/Withdrawal/Transfer), Amount, and Description, with transactions sorted from newest to oldest",__,In Review,,"SIQ_CS_19, T37",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_027,Verify that the system displays a maximum number of transactions based on the specified Number of Transactions in customized statement page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 500
+Number of Transactions = 10","The system displays only the specified maximum number of matching transactions, showing the most recent transactions first in The statement page that displays the following columns: Transaction ID, Date, Type (Deposit/Withdrawal/Transfer), Amount, and Description, with transactions sorted from newest to oldest",__,In Review,,"SIQ_CS_20, T40",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_028,Verify that the system displays the most recent matching transactions based on the specified Number of Transactions in customized statement page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 500
+Number of Transactions = 10","The most recent matching transactions are displayed according to the specified Number of Transactions in The statement page that displays the following columns: Transaction ID, Date, Type (Deposit/Withdrawal/Transfer), Amount, and Description, with transactions sorted from newest to oldest",__,In Review,,"SIQ_CS_20, T40",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_029,Verify that the system displays all matching transactions when the specified Number of Transactions is greater than the available transactions in customized statement page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 200000
+Number of Transactions = 10","All matching transactions are displayed, even if their total number is less than the specified Number of Transactions in The statement page that displays the following columns: Transaction ID, Date, Type (Deposit/Withdrawal/Transfer), Amount, and Description, with transactions sorted from newest to oldest",__,In Review,,"SIQ_CS_20, T40",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_030,Verfiy that the system does not accept characters in Number of Transactions field in customized statement page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 200000
+Number of Transactions = 10a","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"T41,SIQ_CS_23",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_031,Verfiy that the system does not accept special characters inNumber of Transactions field in customized statement page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 200000
+Number of Transactions = 10@","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"T39, SIQ_CS_23",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_032,Verify that the system displays an error message when the Number of Transactions field is left empty in customized statement page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Don't enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 200000","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"T40, SIQ_CS_22",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_033,Verify that the system displays an error message when the Number of Transactions field is 0 in customized statement page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 200000
+Number of Transactions = 0","A  generic error message ""Enter valid data"" is displayed",__,In Review,,SIQ_CS_21,Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_034,Verify that each empty mandatory field displays its own error message when multiple mandatory fields are left empty.,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Don't Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Don't Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","From Date = 01/01/2026
+To Date= 10/01/2026
+Number of Transactions = 10","A separate inline error message is displayed under each empty mandatory field, and all error messages appear simultaneously",__,In Review,,"SIQ_CS_24, T33, T37, T40",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_035,Verify that the Number of Transactions field does not accept Spaces in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit = 200000
+Number of Transactions = 1 0","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"T34, T35, T36, T38, T39, T41, SIQ_CS_26",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_036,Verify that the Amount Lower Limit field does not accept Spaces in customized statment page,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit =  20000 0 
+Number of Transactions = 10","A  generic error message ""Enter valid data"" is displayed",__,In Review,,"T34, T35, T36, T38, T39, T41, SIQ_CS_26",Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_037,Verify that the initial deposit is displayed as the only transaction when the account has no other transactions.,Chrome Browser,"1- The customer or manager should be logged in and on customized statment page
+2- The account should have only one transaction (initial deposit) and no other transactions.","1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on submit button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit =  200000 
+Number of Transactions = 10","The initial deposit is displayed as the only transaction, provided it matches the entered filters in The statement page that displays the following columns: Transaction ID, Date, Type (Deposit/Withdrawal/Transfer), Amount, and Description",Delete the test account created for this scenario,In Review,,SIQ_CS_29,Functional,Habiba,,,,,,,,,,,,,
+TC_CS_M_C_038,Verify that the Reset button clears all fields,Chrome Browser,The customer or manager should be logged in and on customized statment page,"1- Enter the Account Number 
+2- Enter From Date feild
+3- Enter To Date feild
+4- Enter Amount Lower Limit
+5- Enter Number of Transactions
+6- Press on Clear button","Account Number = 123456
+From Date = 01/01/2026
+To Date= 10/01/2026
+Amount Lower Limit =  200000 
+Number of Transactions = 10","All fields (Account Number, From Date, To Date, Amount Lower Limit, and Number of Transactions) are cleared, the date pickers are reset, and all displayed error messages are removed.",__,In Review,,SIQ_CS_30,Functional,Habiba,,,,,,,,,,,,,

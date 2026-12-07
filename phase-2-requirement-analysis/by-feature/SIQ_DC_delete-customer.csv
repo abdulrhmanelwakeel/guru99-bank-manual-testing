@@ -1,0 +1,13 @@
+SIQ ID,REQ,Question,Answer,Status,Tester name
+SIQ_DC_01,F23,what is the error message dispalyed when the customer id is invalid?,,Open,Mariam
+SIQ_DC_02,T45,what is the error message dispalyed when the cutomer id is blank ?,,Open,Mariam
+SIQ_DC_03,F24,what is the error message if the customer has a saving account or current account?,,Open,Mariam
+SIQ_DC_04,F25,what is the error message displayed when the customer no associated to the manager ?,,Open,Mariam
+SIQ_DC_05,Description,what happens when deleting the customer successfully?,,Open,Mariam
+SIQ_DC_06,Description,"What does ""active"" mean for an account? Do zero-balance, dormant, frozen, or closed accounts count?",,Open,Mariam
+SIQ_DC_07,Fields,"Are Customer Id, Submit, and Reset on one page? What are the field length and data type of Customer Id?",,Open,Mariam
+SIQ_DC_08,Fields,"Is Submit always enabled, and are validations done on blur or on Submit?",,Open,Mariam
+SIQ_DC_09,T47.1,What is the exact message for a leading space? How are middle or trailing spaces handled?,,Open,Mariam
+SIQ_DC_10,"T45, T46, T47, T47.1","If more than one rule is violated, which message is shown?",,Open,Mariam
+SIQ_DC_11,"F23, F24, F25","After an error, is the Customer Id retained or cleared, and does the customer remain unchanged?",,Open,Mariam
+SIQ_DC_12,F23–F25; SIQ_DC_01–DC_04; SIQ_GEN_08,"What is the exact text of the generic error message on the Delete Customer page (invalid, blank, not associated with the Manager, customer still has accounts)? Is it shown as a popup alert or as inline text under the Customer ID field?",,Open,Mariam
